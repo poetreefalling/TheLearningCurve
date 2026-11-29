@@ -1,0 +1,25 @@
+{
+  "title": "You don't have 100 billion neurons",
+  "series": "Brain Fact",
+  "published": "2026-12-06T12:00:00+11:00",
+  "teaser": "The famous 100 billion was repeated for decades, usually with no reference. The first direct count found about 86 billion, and only 19% of them in the cerebral cortex.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Fact. A giant 86. Billion neurons. Not the 100 billion you were told."
+    }
+  ],
+  "body": [
+    "You don't have 100 billion neurons.",
+    "\"100 billion neurons and 10 times more glial cells\" turned up in articles, reviews and textbooks, \"usually with no references cited\", as neuroscientist Suzana Herculano-Houzel wrote in 2009. Nobody had counted.",
+    "Then someone did. The first direct count, published in 2009, found that the adult male human brain has about 86 billion neurons and about 85 billion other cells: not ten times more.",
+    "The twist: the cerebral cortex is 82% of the brain's mass but holds only 19% of its neurons. Most of the rest, 69 billion, are in the cerebellum. Send this to whoever told you 100 billion."
+  ],
+  "forDesigners": "Even textbook numbers can rest on nothing. Teach learners to ask where a figure came from before they repeat it.",
+  "sources": [
+    {
+      "label": "Herculano-Houzel, S. (2009). The human brain in numbers: a linearly scaled-up primate brain. Frontiers in Human Neuroscience, 3:31. Reporting the count by Azevedo et al. (2009), Journal of Comparative Neurology, 513, 532–541.",
+      "url": "https://doi.org/10.3389/neuro.09.031.2009"
+    }
+  ],
+  "related": []
+}

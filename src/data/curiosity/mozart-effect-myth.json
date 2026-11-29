@@ -1,0 +1,51 @@
+{
+  "title": "\"Mozart makes you smarter\": myth or fact?",
+  "series": "Myth or Fact?",
+  "published": "2026-12-19T12:00:00+11:00",
+  "teaser": "One 1993 study launched the Mozart effect. Later work found any music that lifts your mood gives the same short boost, and a 40-study meta-analysis found nothing special about Mozart.",
+  "slides": [
+    {
+      "alt": "Cover: Myth or Fact? No. 04. 'Mozart makes you smarter.' Ten minutes of Mozart and your brain gets a boost. Myth or fact? Make your call, then swipe. A giant marigold question mark fills the top right."
+    },
+    {
+      "alt": "The claim: it started with one study in 1993. College students did better on tests of spatial ability after listening to 10 minutes of a Mozart sonata. The boost lasted 10 to 15 minutes. The idea lasted decades. Source: Rauscher, Shaw and Ky, 1993, Nature, as described by Thompson, Schellenberg and Husain, 2001."
+    },
+    {
+      "alt": "The test: in 2001, researchers added a sad song. Who: 24 university students. 10 minutes of Mozart's Sonata for Two Pianos (lively), Albinoni's Adagio (slow and sad), or silence. Then: paper folding and cutting puzzles, from an IQ test."
+    },
+    {
+      "alt": "The result: Mozart helped. The sad piece didn't. Mozart also left people more energised and in a better mood. When the researchers held arousal and enjoyment constant, the Mozart effect disappeared. '…the Mozart effect is an artifact of arousal and mood.'"
+    },
+    {
+      "alt": "The verdict: Myth. About 40 studies and more than 3,000 participants pooled in a 2010 meta-analysis. Its finding: no support for gains in spatial ability from listening to Mozart specifically. Pietschnig, Voracek and Formann, 2010, Intelligence."
+    },
+    {
+      "alt": "What is true: music you enjoy can give a short lift. Any music. In one study, 10- and 11-year-olds did better on a spatial test after listening to pop music than after Mozart: the 'Blur effect'. 'Listening to music composed by Mozart does not have unique or special consequences for spatial abilities.' Schellenberg, 2005."
+    },
+    {
+      "alt": "For teachers and designers: music that lifts the mood before a hard task is fine. Just don't sell it as a brain boost. Send this to someone who plays Mozart to their baby."
+    }
+  ],
+  "body": [
+    "\"Mozart makes you smarter.\" The idea: ten minutes of Mozart gives your brain a boost.",
+    "It began with a 1993 study in which college students did better on spatial-ability tests after 10 minutes of a Mozart sonata. The effect lasted 10 to 15 minutes.",
+    "In 2001, researchers tested 24 students after Mozart's Sonata for Two Pianos, after Albinoni's slow, sad Adagio, and after silence. Mozart helped on paper folding and cutting puzzles; Albinoni didn't. But Mozart also left people more energised and happier, and once the researchers held arousal and enjoyment constant, the effect disappeared. Their verdict: \"the Mozart effect is an artifact of arousal and mood.\"",
+    "A 2010 meta-analysis of about 40 studies and more than 3,000 people found no support for gains in spatial ability from listening to Mozart specifically. Verdict: myth. Music you enjoy can give a short lift, whoever wrote it. Send this to someone who plays Mozart to their baby."
+  ],
+  "forDesigners": "Music that lifts the mood before a hard task is fine. Just don't sell it as a brain boost.",
+  "sources": [
+    {
+      "label": "Thompson, W.F., Schellenberg, E.G. & Husain, G. (2001). Arousal, mood, and the Mozart effect. Psychological Science, 12(3), 248–251.",
+      "url": "https://doi.org/10.1111/1467-9280.00345"
+    },
+    {
+      "label": "Pietschnig, J., Voracek, M. & Formann, A.K. (2010). Mozart effect–Shmozart effect: A meta-analysis. Intelligence, 38(3), 314. Figures as reported by the University of Vienna (ScienceDaily, 10 May 2010).",
+      "url": "https://doi.org/10.1016/j.intell.2010.03.001"
+    },
+    {
+      "label": "Schellenberg, E.G. (2005). Music and cognitive abilities. Current Directions in Psychological Science, 14(6), 317–320.",
+      "url": "https://sites.utm.utoronto.ca/sites/sites.utm.utoronto.ca.glenn_website/files/download/SchellenbergCDPS2005.pdf"
+    }
+  ],
+  "related": []
+}
