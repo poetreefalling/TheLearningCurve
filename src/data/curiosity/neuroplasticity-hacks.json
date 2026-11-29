@@ -1,0 +1,37 @@
+{
+  "title": "How to activate neuroplasticity as an adult: 5 brain hacks",
+  "series": "Brain Fact",
+  "published": "2026-12-14T12:00:00+11:00",
+  "teaser": "Your brain doesn't stop changing when you grow up. Five things adults did in studies that changed their brains: learn, move, navigate, study a language, and keep going.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Fact, 5 hacks. How to activate neuroplasticity as an adult. A giant 5: brain hacks, each with a study."
+    }
+  ],
+  "body": [
+    "How to activate neuroplasticity as an adult: five brain hacks, each with a study behind it.",
+    "1. Learn something new. Twenty adults learning to juggle showed grey matter changes in a motion-sensitive area after seven days. Neither performance nor exercise alone explained it. 2. Move. In a trial with 120 older adults, aerobic exercise training grew the hippocampus by 2%, \"effectively reversing age-related loss in volume by 1 to 2 y.\"",
+    "3. Give your brain a map to learn. London taxi trainees spend three to four years learning about 25,000 streets. The 39 who qualified grew grey matter at the back of the hippocampus; the 20 who didn't showed no change. 4. Learn a language. Military interpreters who studied intensively for three months grew their hippocampus and thickened language areas of the cortex, compared with students who studied other subjects.",
+    "5. Keep going. The juggling gains faded once people stopped practising, even though they could still juggle. Send this to someone who thinks they're too old to learn."
+  ],
+  "forDesigners": "Adults can still build new skills, and their brains change while they learn them. Design for genuinely new challenges and sustained practice, not one-off exposure.",
+  "sources": [
+    {
+      "label": "Driemeyer, J., Boyke, J., Gaser, C., Büchel, C. & May, A. (2008). Changes in gray matter induced by learning—revisited. PLOS ONE, 3(7), e2669.",
+      "url": "https://doi.org/10.1371/journal.pone.0002669"
+    },
+    {
+      "label": "Erickson, K.I. et al. (2011). Exercise training increases size of hippocampus and improves memory. PNAS, 108(7), 3017–3022. Abstract.",
+      "url": "https://doi.org/10.1073/pnas.1015950108"
+    },
+    {
+      "label": "Woollett, K. & Maguire, E.A. (2011). Acquiring \"the Knowledge\" of London's layout drives structural brain changes. Current Biology, 21(24), 2109–2114.",
+      "url": "https://www.fil.ion.ucl.ac.uk/Maguire/WoollettMaguireCBDec2011.pdf"
+    },
+    {
+      "label": "Mårtensson, J. et al. (2012). Growth of language-related brain areas after foreign language learning. NeuroImage, 63(1), 240–244. Abstract.",
+      "url": "https://lup.lub.lu.se/record/2834960"
+    }
+  ],
+  "related": []
+}
