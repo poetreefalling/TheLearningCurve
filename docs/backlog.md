@@ -131,8 +131,8 @@ don't use a queue row.
 | 67 | What Is Thinkific? A Learning Designer's Overview | what is thinkific | 210 · 21 | review | todo |
 | 68 | Working as an Instructional Design Consultant | instructional design consultant | 170 · 25 | guide | todo |
 | 69 | Differentiation and Scaffolding in Online Courses | differentiation and scaffolding in education | 30 · 23 | library | todo |
-| 70 | An Instructional Design Template for Your Next Course | instructional design template | 70 · 27 | guide | todo |
-| 71 | Instructional Design Resume Examples | instructional design resume examples | 70 · 21 | guide | todo |
+| 70 | An Instructional Design Template for Your Next Course (published as "Instructional Design Template: Layout Didn't Predict Grades") | instructional design template (secondary: instructional design document template 30 · 25, instructional design document 30 · 25, course design template 40 · 30, instructional design document examples 20 · 11; AU 10 · 13; checked 30 Nov 2026) | 70 · 27 | guide | in PR (Thu 3 Dec 00:00) |
+| 71 | Instructional Design Resume Examples | instructional design resume examples | 70 · 21 | guide | next |
 | 72 | Microcredentials for Teachers: The Latest Programs | microcredentials for teachers | 90 · 28 | trends | todo |
 | 73 | Creating Digital Badges for Your Course | create digital badges | 50 · 11 | guide | todo |
 | 74 | Project Management for Instructional Design | project management instructional design | 70 · 18 | guide | todo |
