@@ -1,0 +1,20 @@
+{
+  "title": "In primary schools, ability grouping alone had no effect; computer-based and whole-school differentiation did best, d = 0.29 to 0.30",
+  "subtitle": "Average effect on achievement by kind of differentiation, with 95% confidence intervals, from a meta-analysis of 21 studies (six each, except three for between-class grouping). Zero means no difference from usual teaching.",
+  "type": "dotRange",
+  "unit": "effect size (Cohen's d)",
+  "highlight": "Computer-based systems (6 studies)",
+  "series": [
+    { "label": "Broader programme or school reform (6 studies)", "value": 0.296, "low": 0.197, "high": 0.395 },
+    { "label": "Computer-based systems (6 studies)", "value": 0.29, "low": 0.206, "high": 0.373 },
+    { "label": "Within-class ability grouping (6 studies)", "value": -0.007, "low": -0.146, "high": 0.132 },
+    { "label": "Between-class ability grouping (3 studies)", "value": -0.065, "low": -0.169, "high": 0.038 }
+  ],
+  "source": {
+    "authors": "Deunk, M. I., Smale-Jacobse, A. E., de Boer, H., Doolaard, S., & Bosker, R. J.",
+    "year": 2018,
+    "doi": "10.1016/j.edurev.2018.02.002",
+    "url": "https://core.ac.uk/download/518737032.pdf",
+    "figureOrTable": "Table 3"
+  }
+}
