@@ -1,0 +1,31 @@
+{
+  "title": "Cramming works. Until next week",
+  "series": "Memory Lab",
+  "published": "2026-12-01T12:00:00+11:00",
+  "teaser": "A 2006 review of 317 experiments compared cramming with spacing the same study out. Only 12 of 271 comparisons found spacing didn't help.",
+  "slides": [
+    {
+      "alt": "Reel cover: Memory Lab. Cramming works. Until next week."
+    }
+  ],
+  "body": [
+    "Cramming works. Until next week.",
+    "In 1880, Hermann Ebbinghaus timed his own forgetting: he learned lists of nonsense syllables and measured how much faster he relearned them after gaps from 20 minutes to 31 days. In 2015, two researchers in Amsterdam repeated it, with one person putting in 70 hours of learning and relearning. The forgetting curve held.",
+    "The fix is spacing. A 2006 review pulled together 317 experiments that compared massed study (cramming) with the same study spread out. Only 12 of 271 comparisons found spacing made no difference or did worse. And the gap that worked best grew as the test got further away.",
+    "Send this to someone cramming tonight."
+  ],
+  "forDesigners": "Don't teach it once and test it at the end. Bring each key idea back after a gap, and make the gap longer the further off the assessment is.",
+  "sources": [
+    {
+      "label": "Murre, J.M.J. & Dros, J. (2015). Replication and analysis of Ebbinghaus' forgetting curve. PLOS ONE, 10(7), e0120644.",
+      "url": "https://doi.org/10.1371/journal.pone.0120644"
+    },
+    {
+      "label": "Cepeda, N.J., Pashler, H., Vul, E., Wixted, J.T. & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin, 132(3), 354–380. Abstract; p. 357 and Table 1.",
+      "url": "https://doi.org/10.1037/0033-2909.132.3.354"
+    }
+  ],
+  "related": [
+    "/library/retrieval-practice/"
+  ]
+}

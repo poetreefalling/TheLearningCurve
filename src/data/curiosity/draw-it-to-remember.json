@@ -1,0 +1,25 @@
+{
+  "title": "Need to remember a word? Draw it",
+  "series": "Memory Lab",
+  "published": "2026-12-05T12:00:00+11:00",
+  "teaser": "Students who spent 40 seconds drawing a word recalled more than twice as many words as when they spent the time writing it out, again and again.",
+  "slides": [
+    {
+      "alt": "Reel cover: Memory Lab. Need to remember a word? Draw it."
+    }
+  ],
+  "body": [
+    "Need to remember a word? Draw it.",
+    "In a 2016 study, students saw a list of words and had 40 seconds for each one. Some words they drew; the rest they wrote out, over and over. They weren't told there would be a memory test. When it came, they recalled more than twice as many of the words they had drawn.",
+    "Later experiments in the same paper pitted drawing against listing what a word means, picturing it in your head, and looking at a picture of it. Drawing still came out ahead.",
+    "Send this to someone with a test this week."
+  ],
+  "forDesigners": "Swap a copy-it-out task for a quick sketch. Drawing an idea makes learners decide what it looks like, which copying never does.",
+  "sources": [
+    {
+      "label": "Wammes, J.D., Meade, M.E. & Fernandes, M.A. (2016). The drawing effect: Evidence for reliable and robust memory benefits in free recall. Quarterly Journal of Experimental Psychology, 69(9). Abstract and Experiment 1.",
+      "url": "https://doi.org/10.1080/17470218.2015.1094494"
+    }
+  ],
+  "related": []
+}
