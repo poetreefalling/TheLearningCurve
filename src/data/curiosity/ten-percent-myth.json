@@ -1,0 +1,51 @@
+{
+  "title": "\"We only use 10% of our brain\": myth or fact?",
+  "series": "Myth or Fact?",
+  "published": "2026-12-05T12:00:00+11:00",
+  "teaser": "The other 90% is waiting to be unlocked? Brain damage, brain scans and the brain's energy bill all say no.",
+  "slides": [
+    {
+      "alt": "Cover: Myth or Fact? No. 03. 'We only use 10% of our brain.' The other 90% is just sitting there, waiting to be unlocked. Myth or fact? Make your call, then swipe. A giant marigold question mark fills the top right."
+    },
+    {
+      "alt": "The claim: most of your brain is idle. It's been around since at least the early 1900s, and self-help has kept it alive ever since: unlock the rest and you'll be smarter. Source: Radford, 1999, Skeptical Inquirer, citing Beyerstein."
+    },
+    {
+      "alt": "The test: if 90% were spare, three things would be true. Damage: losing most of it would barely matter. Scans: imaging would find big quiet areas. Cost: evolution would put up with a costly organ doing nothing. None of them is."
+    },
+    {
+      "alt": "The verdict: Myth. Damage: 'Losing far less than 90 percent of the brain to accident or disease has catastrophic consequences.' Scans: '…no quiet areas awaiting new assignments have emerged.' Barry Beyerstein, Simon Fraser University, in Scientific American."
+    },
+    {
+      "alt": "Where it came from: a misquote that grew. Brain researcher Barry Beyerstein traced one stream back to the psychologist William James, but never found James giving a percentage. Over time, in his words, '10 percent of our capacity' morphed into '10 percent of our brain'."
+    },
+    {
+      "alt": "What is true: your brain is expensive to run. Roughly 2% of your body weight, 20% of the oxygen your body uses. An organ that costly doesn't sit 90% idle. In Beyerstein's words: 'there is no cerebral spare tire'. Source: Raichle and Gusnard, 2002, PNAS."
+    },
+    {
+      "alt": "For teachers and designers: no one has a hidden 90% to unlock. Learning grows from practice, not from a switch. Send this to someone who still believes it."
+    }
+  ],
+  "body": [
+    "\"We only use 10% of our brain.\" The idea: the other 90% sits idle, waiting to be unlocked.",
+    "If that were true, losing most of your brain wouldn't matter much. It does: as brain researcher Barry Beyerstein put it, \"Losing far less than 90 percent of the brain to accident or disease has catastrophic consequences.\" Brain imaging and stimulation have mapped the brain in detail, and \"no quiet areas awaiting new assignments have emerged.\"",
+    "Your brain is also expensive to run: about 2% of your body weight, but about 20% of the oxygen your body uses. An organ that costly doesn't sit 90% idle. Verdict: myth.",
+    "Where did it come from? Beyerstein traced one stream back to William James, but never found James giving a percentage. Somewhere along the way, \"10 percent of our capacity\" became \"10 percent of our brain\". Send this to someone who still believes it."
+  ],
+  "forDesigners": "No one has a hidden 90% to unlock. Learning grows from practice, not from a switch.",
+  "sources": [
+    {
+      "label": "Beyerstein, B.L. Do we really use only 10 percent of our brains? Scientific American (Ask the Experts).",
+      "url": "https://www.scientificamerican.com/article/do-we-really-use-only-10/"
+    },
+    {
+      "label": "Radford, B. (1999). The ten-percent myth. Skeptical Inquirer, March 1999 (reproduced in a course reader, with Beyerstein's Scientific American answer).",
+      "url": "https://cmsc.gcccd.edu/people/jr-jones/intro-psych/10_Percent_Myth_Articles.pdf"
+    },
+    {
+      "label": "Raichle, M.E. & Gusnard, D.A. (2002). Appraising the brain's energy budget. Proceedings of the National Academy of Sciences, 99(16), 10237–10239.",
+      "url": "https://doi.org/10.1073/pnas.172399499"
+    }
+  ],
+  "related": []
+}

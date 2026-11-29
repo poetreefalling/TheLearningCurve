@@ -1,0 +1,40 @@
+{
+  "title": "The Linda problem",
+  "series": "Can You Solve It?",
+  "published": "2026-12-07T12:00:00+11:00",
+  "teaser": "Linda is a bright philosophy graduate who cares about social justice. Is she more likely a bank teller, or a bank teller and a feminist? Most people get it wrong.",
+  "slides": [
+    {
+      "alt": "Puzzle: Can You Solve It? No. 03. Linda is 31, single, outspoken and very bright. She studied philosophy, cares deeply about discrimination and social justice, and has marched against nuclear weapons. Which is more likely? A: Linda is a bank teller. B: Linda is a bank teller and a feminist activist. Comment A or B before you swipe."
+    },
+    {
+      "alt": "A hint: which group is bigger? All bank tellers, or bank tellers who are also feminist activists?"
+    },
+    {
+      "alt": "The answer: A. Diagram: a small circle of feminist bank tellers sits inside a large circle of all bank tellers. Every feminist bank teller is a bank teller, so B can never be more likely than A."
+    },
+    {
+      "alt": "How many get it: most people pick B. 85% of 142 university students said B was more likely. 36% of 64 social science graduate students at Berkeley and Stanford did too. Source: Tversky and Kahneman, 1983, Psychological Review."
+    },
+    {
+      "alt": "Why your brain slips: B fits the story better, so it feels more likely. Tversky and Kahneman called it the conjunction fallacy. 'A conjunction cannot be more probable than one of its constituents.'"
+    },
+    {
+      "alt": "For teachers and designers: a vivid, detailed option feels more likely. Teach learners to check the logic, not the fit. Tag a friend and see if they pick B."
+    }
+  ],
+  "body": [
+    "Linda is 31, single, outspoken and very bright. She studied philosophy, cares deeply about discrimination and social justice, and has marched against nuclear weapons. Which is more likely: (A) Linda is a bank teller, or (B) Linda is a bank teller and a feminist activist?",
+    "The answer is A. Every feminist bank teller is a bank teller, so B can never be the more likely of the two.",
+    "When Amos Tversky and Daniel Kahneman gave a version of this to 142 university students in 1983, 85% said B. Among 64 social science graduate students at Berkeley and Stanford, 36% still did. B matches the picture the description paints, and that fit feels like probability. They called it the conjunction fallacy.",
+    "Tag a friend and see if they pick B."
+  ],
+  "forDesigners": "A vivid, detailed option feels more likely. Teach learners to check the logic, not the fit.",
+  "sources": [
+    {
+      "label": "Tversky, A. & Kahneman, D. (1983). Extensional versus intuitive reasoning: The conjunction fallacy in probability judgment. Psychological Review, 90(4), 293–315, pp. 294, 297–300.",
+      "url": "https://doi.org/10.1037/0033-295X.90.4.293"
+    }
+  ],
+  "related": []
+}
