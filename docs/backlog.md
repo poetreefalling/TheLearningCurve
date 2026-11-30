@@ -57,6 +57,7 @@ don't use a queue row.
 |---|---|---|---|---|---|
 | Wed 11 Nov 00:00 (Tue 10 Nov 08:00 New York) | The Workplace Learning Paradox: More Training, Less Time to Learn | workplace learning | 140 · 23 | trends (feature) | in PR |
 | Mon 16 Nov 00:00 | Microlearning: Why Two-Minute Videos Miss the Point | microlearning | 4,400 · 17 | guide (data) | in PR |
+| Fri 4 Dec 12:00 | Purpose of Education After AI: Feng Ji Is Right About Exams (Jim's take, on Feng Ji's essay "The Most Important Question of the Post-AI Era") | purpose of education (secondary: what is the purpose of education 1,000 · 39 US, 70 · 18 AU; ai dividend 170 · 29; feng ji 140 · 43; universal basic income ai 170 · 47; checked 1 Dec 2026) | 1,600 · 39 | trends (opinion) | in PR |
 
 ## Queue
 
