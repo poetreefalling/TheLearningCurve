@@ -1,0 +1,203 @@
+---
+// <AxisSwap title="…" sub="…" items={[{ label, x, before, after }]} beforeAxis="…" afterAxis="…" source="…" href="…" />
+// A 2x2 whose vertical axis is swapped: roles sit on the grid as it was ("before"), then slide to
+// where they sit on the new grid ("after") when it scrolls into view or the reader toggles it. A
+// "Place your own work" pair of sliders drops a You dot on the new grid. x, before and after run
+// 0-100. Positions are an editorial reading and the caption says so. Nothing is stored or sent.
+// Without JavaScript the grid shows the "after" positions and the table underneath has both.
+interface Item { label: string; x: number; before: number; after: number }
+interface Props {
+  title: string;
+  sub?: string;
+  items: Item[];
+  xAxis: string;
+  beforeAxis: string;
+  afterAxis: string;
+  beforeLabel: string;
+  afterLabel: string;
+  source: string;
+  href?: string;
+  note?: string;
+}
+const { title, sub, items, xAxis, beforeAxis, afterAxis, beforeLabel, afterLabel, source, href, note } = Astro.props;
+
+// Plot area inside a 640 x 460 viewBox
+const L = 64, R = 616, T = 24, B = 404;
+const px = (v: number) => L + (v / 100) * (R - L);
+const py = (v: number) => B - (v / 100) * (B - T);
+const band = (v: number) => (v >= 67 ? 'High' : v >= 34 ? 'Middle' : 'Low');
+const moveOf = (it: Item) => (it.after - it.before <= -20 ? 'falls' : it.after - it.before >= 20 ? 'rises' : 'holds');
+---
+
+<figure class="fw fw-axis" data-axis-swap data-pagefind-ignore>
+  <div class="fw-label">The grid, redrawn</div>
+  <h3 class="fw-title">{title}</h3>
+  {sub && <p class="fw-sub">{sub}</p>}
+
+  <div class="ax-toggle" role="group" aria-label="Which version of the grid">
+    <button type="button" data-ax-set="before" aria-pressed="false">{beforeLabel}</button>
+    <button type="button" data-ax-set="after" aria-pressed="true">{afterLabel}</button>
+  </div>
+
+  <svg class="ax-svg" viewBox="0 0 640 460" role="img" aria-label={`${title}. The table below lists every role's position on both versions of the grid.`}>
+    <rect class="ax-q ax-q-safe" x={px(50)} y={T} width={R - px(50)} height={py(50) - T} />
+    <rect class="ax-q ax-q-risk" x={L} y={py(50)} width={px(50) - L} height={B - py(50)} />
+    <line class="ax-mid" x1={px(50)} y1={T} x2={px(50)} y2={B} />
+    <line class="ax-mid" x1={L} y1={py(50)} x2={R} y2={py(50)} />
+    <line class="ax-axis" x1={L} y1={B} x2={R} y2={B} />
+    <line class="ax-axis" x1={L} y1={T} x2={L} y2={B} />
+    <text class="ax-qlab" x={R - 8} y={T + 18} text-anchor="end">Hardest to automate</text>
+    <text class="ax-qlab ax-qlab-risk" x={L + 8} y={py(50) + 18}>Most exposed</text>
+    <text class="ax-tick" x={L} y={B + 20}>Low</text>
+    <text class="ax-tick" x={R} y={B + 20} text-anchor="end">High</text>
+    <text class="ax-xlab" x={(L + R) / 2} y={B + 44} text-anchor="middle">{xAxis} →</text>
+    <g transform={`translate(22 ${(T + B) / 2}) rotate(-90)`}>
+      <text class="ax-ylab" text-anchor="middle"><tspan data-ax-ylab>{afterAxis}</tspan> →</text>
+    </g>
+
+    {items.map((it) => {
+      const flip = it.x > 72;
+      return (
+        <g class:list={['ax-dot', `ax-${moveOf(it)}`]} data-y-before={py(it.before)} data-y-after={py(it.after)} style={`transform: translate(${px(it.x)}px, ${py(it.after)}px)`}>
+          <circle r="7" />
+          <text x={flip ? -12 : 12} y="4" text-anchor={flip ? 'end' : 'start'}>{it.label}</text>
+        </g>
+      );
+    })}
+
+    <g class="ax-you" data-ax-you hidden style={`transform: translate(${px(50)}px, ${py(50)}px)`}>
+      <circle r="11" />
+      <text y="4" text-anchor="middle">You</text>
+    </g>
+  </svg>
+
+  <div class="ax-key" aria-hidden="true">
+    <span><i class="k k-falls"></i>Falls on the new grid</span>
+    <span><i class="k k-rises"></i>Rises</span>
+    <span><i class="k k-holds"></i>Stays put</span>
+  </div>
+
+  <fieldset class="ax-place" data-ax-place hidden>
+    <legend>Place your own work on the new grid</legend>
+    <label>How much does your work depend on human trust and connection?
+      <input type="range" min="0" max="100" value="50" data-ax-x />
+    </label>
+    <label>How open is it: new problems, no playbook, little past data to learn from?
+      <input type="range" min="0" max="100" value="50" data-ax-y />
+    </label>
+    <p class="ax-read" data-ax-read aria-live="polite">Move the sliders to place yourself.</p>
+  </fieldset>
+
+  <details class="ax-data">
+    <summary>Show the data</summary>
+    <table>
+      <thead><tr><th scope="col">Role</th><th scope="col">{xAxis}</th><th scope="col">{beforeAxis}</th><th scope="col">{afterAxis}</th></tr></thead>
+      <tbody>
+        {items.map((it) => (
+          <tr><th scope="row">{it.label}</th><td>{band(it.x)}</td><td>{band(it.before)}</td><td>{band(it.after)}</td></tr>
+        ))}
+      </tbody>
+    </table>
+  </details>
+
+  <figcaption class="fw-note">
+    {note ? `${note} ` : ''}Source: {href ? <a href={href}>{source}</a> : source}
+  </figcaption>
+</figure>
+
+<style>
+  .fw-axis .ax-toggle { display: inline-flex; margin-top: 14px; border: 1px solid var(--rule-strong); }
+  .fw-axis .ax-toggle button { font: 600 13px/1 var(--sans); padding: 9px 14px; background: transparent; color: var(--ink); border: 0; cursor: pointer; }
+  .fw-axis .ax-toggle button[aria-pressed='true'] { background: var(--ink); color: var(--paper); }
+  .fw-axis .ax-toggle button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .fw-axis .ax-svg { width: 100%; height: auto; display: block; margin-top: 12px; background: var(--paper); }
+  .fw-axis .ax-q-safe { fill: var(--band); opacity: 0.16; }
+  .fw-axis .ax-q-risk { fill: var(--kicker); opacity: 0.07; }
+  .fw-axis .ax-mid { stroke: var(--rule); stroke-dasharray: 3 4; }
+  .fw-axis .ax-axis { stroke: var(--ink); stroke-width: 1.2; }
+  .fw-axis .ax-qlab { font: 800 11px/1 var(--label); letter-spacing: 0.08em; text-transform: uppercase; fill: var(--ink-2); }
+  .fw-axis .ax-qlab-risk { fill: var(--kicker); }
+  .fw-axis .ax-tick { font: 400 12px var(--sans); fill: var(--muted); }
+  .fw-axis .ax-xlab, .fw-axis .ax-ylab { font: 600 13px var(--sans); fill: var(--ink); }
+  .fw-axis .ax-dot circle { stroke: var(--paper); stroke-width: 2; }
+  .fw-axis .ax-dot text { font: 600 12.5px var(--sans); fill: var(--ink); paint-order: stroke; stroke: var(--paper); stroke-width: 4px; stroke-linejoin: round; }
+  .fw-axis .ax-falls circle, .fw-axis .k-falls { fill: var(--kicker); background: var(--kicker); }
+  .fw-axis .ax-rises circle, .fw-axis .k-rises { fill: var(--dv-1); background: var(--dv-1); }
+  .fw-axis .ax-holds circle, .fw-axis .k-holds { fill: var(--chart-base); background: var(--chart-base); }
+  .fw-axis .ax-you[hidden] { display: none; }
+  .fw-axis .ax-you circle { fill: var(--band); stroke: var(--ink); stroke-width: 2; }
+  .fw-axis .ax-you text { font: 800 9px var(--sans); fill: var(--band-ink); }
+  .fw-axis .ax-key { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 10px; font: 400 13px var(--sans); color: var(--muted); }
+  .fw-axis .k { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: -1px; }
+  .fw-axis .ax-place { border: 1px solid var(--rule); background: var(--paper); margin: 16px 0 0; padding: 12px 14px; display: grid; gap: 12px; }
+  .fw-axis .ax-place legend { font: 600 1.05rem/1.3 var(--display); color: var(--ink); padding: 0 4px; }
+  .fw-axis .ax-place label { display: grid; gap: 6px; font: 400 14.5px/1.4 var(--sans); color: var(--ink-2); }
+  .fw-axis .ax-place input { width: 100%; accent-color: var(--accent); }
+  .fw-axis .ax-read { font: 400 15px/1.5 var(--sans); color: var(--ink); margin: 0; }
+  .fw-axis .ax-data { margin-top: 12px; font: 400 14px var(--sans); }
+  .fw-axis .ax-data summary { cursor: pointer; color: var(--muted); }
+  .fw-axis .ax-data table { width: 100%; border-collapse: collapse; margin-top: 8px; }
+  .fw-axis .ax-data th, .fw-axis .ax-data td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--rule); font-weight: 400; }
+  .fw-axis .ax-data thead th { font-weight: 600; }
+  @media (prefers-reduced-motion: no-preference) {
+    .fw-axis.ax-js .ax-dot { transition: transform 1.1s cubic-bezier(0.65, 0, 0.35, 1); }
+    .fw-axis.ax-js .ax-you { transition: transform 0.2s ease-out; }
+  }
+</style>
+
+<script>
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  for (const root of document.querySelectorAll<HTMLElement>('[data-axis-swap]')) {
+    const dots = [...root.querySelectorAll<SVGGElement>('.ax-dot')];
+    const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-ax-set]')];
+    const ylab = root.querySelector<SVGTSpanElement>('[data-ax-ylab]')!;
+    const labels = { before: root.querySelector('thead th:nth-child(3)')!.textContent!, after: root.querySelector('thead th:nth-child(4)')!.textContent! };
+    const you = root.querySelector<SVGGElement>('[data-ax-you]')!;
+    const place = root.querySelector<HTMLFieldSetElement>('[data-ax-place]')!;
+    const sx = root.querySelector<HTMLInputElement>('[data-ax-x]')!;
+    const sy = root.querySelector<HTMLInputElement>('[data-ax-y]')!;
+    const read = root.querySelector<HTMLElement>('[data-ax-read]')!;
+    let state: 'before' | 'after' = 'after';
+
+    const show = (s: 'before' | 'after') => {
+      state = s;
+      for (const d of dots) {
+        const m = /translate\(([\d.]+)px/.exec(d.style.transform);
+        d.style.transform = `translate(${m ? m[1] : 0}px, ${d.dataset[s === 'before' ? 'yBefore' : 'yAfter']}px)`;
+      }
+      ylab.textContent = labels[s];
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.axSet === s)));
+      you.toggleAttribute('hidden', s === 'before' || !you.dataset.placed);
+    };
+
+    root.classList.add('ax-js');
+    place.hidden = false;
+    buttons.forEach((b) => b.addEventListener('click', () => show(b.dataset.axSet as 'before' | 'after')));
+
+    const verdict = (x: number, y: number) => {
+      if (x >= 50 && y >= 50) return 'Top right: open problems and human trust. On Lee\'s reading, the hardest work to hand to AI.';
+      if (y >= 50) return 'Open work with less human contact. Lee\'s plumber sits here: the problem is new every time.';
+      if (x >= 50) return 'Human connection carries this work, but much of it follows a playbook. The open parts are worth growing.';
+      return 'Bottom left: closed, data-rich, low on human contact. This is the work Lee expects AI to take first.';
+    };
+    const placeYou = () => {
+      const x = Number(sx.value), y = Number(sy.value);
+      you.style.transform = `translate(${64 + (x / 100) * 552}px, ${404 - (y / 100) * 380}px)`;
+      you.dataset.placed = '1';
+      if (state === 'before') show('after');
+      you.hidden = false;
+      read.textContent = verdict(x, y);
+    };
+    sx.addEventListener('input', placeYou);
+    sy.addEventListener('input', placeYou);
+
+    if (reduce || !('IntersectionObserver' in window)) continue;
+    show('before');
+    const io = new IntersectionObserver((es) => {
+      if (!es.some((e) => e.isIntersecting)) return;
+      io.disconnect();
+      setTimeout(() => { if (state === 'before') show('after'); }, 1400);
+    }, { threshold: 0.5 });
+    io.observe(root);
+  }
+</script>
