@@ -129,12 +129,16 @@ const socials = [
     <section class="press-sec press-founder" aria-labelledby="founder-h">
       <div class="section-head"><h2 id="founder-h">The founder</h2></div>
       <div class="press-founder-grid">
+        <figure class="press-portrait">
+          <img src="/press/jim-lounsbury-800.webp" alt="Jim Lounsbury in a black long-sleeved top, one hand at his chin, against a dark grey wall" width="800" height="800" loading="lazy" />
+          <figcaption><a href="/press/jim-lounsbury.jpg" download>Download high-resolution headshot (JPG)</a></figcaption>
+        </figure>
         <div>
           <h3 class="press-name">Jim Lounsbury</h3>
           <p class="press-role">Founder and editor, The Learning Curve</p>
           <p>Jim Lounsbury is a learning designer and documentary filmmaker based in Sydney. He works in educational development at Avondale University, designing course content, microcredentials and short courses. Before that, he spent his career making documentaries and factual television in more than 20 countries, with work on Apple TV, Prime Video, Stan and National Geographic. He is the author of <em>Storification</em>, a book on storytelling as a way to create value.</p>
           <p>He founded The Learning Curve in 2026 with Dr Lynnette Lounsbury, Head of Arts and Business at Avondale University, who leads its academic quality assurance.</p>
-          <p class="press-small">Headshot and a longer bio on request: <a href="mailto:jim@thelearningcurve.net">jim@thelearningcurve.net</a></p>
+          <p class="press-small">A longer bio on request: <a href="mailto:jim@thelearningcurve.net">jim@thelearningcurve.net</a></p>
         </div>
         <div class="press-topics">
           <h3>Topics Jim speaks on</h3>
@@ -251,7 +255,11 @@ const socials = [
   .press-card-title { font: 800 21px/1.15 var(--display); letter-spacing: -0.01em; }
   .press-plain li, .press-plain > div { border-top: 1px solid var(--rule); padding-top: 14px; }
 
-  .press-founder-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 40px; align-items: start; }
+  .press-founder-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 2.6fr) minmax(0, 1.9fr); gap: 36px; align-items: start; }
+  .press-portrait { margin: 0; }
+  .press-portrait img { display: block; width: 100%; height: auto; border-radius: 2px; }
+  .press-portrait figcaption { margin-top: 10px; font: 400 13.5px/1.4 var(--sans); }
+  .press-portrait a { color: var(--accent); }
   .press-name { font: 800 30px/1.1 var(--display) !important; letter-spacing: -0.015em; }
   .press-role { font: 400 italic 17px/1.4 var(--serif) !important; color: var(--muted) !important; margin-bottom: 18px !important; }
   .press-topics { background: var(--band); color: #16181d; padding: 24px 26px; }
@@ -277,8 +285,13 @@ const socials = [
   .press-list { list-style: none; margin: 0; padding: 0; }
   .press-list li { font: 400 16px/1.5 var(--serif); color: var(--ink-2); margin: 0 0 8px; }
 
+  @media (max-width: 1040px) and (min-width: 761px) {
+    .press-founder-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); }
+    .press-topics { grid-column: 1 / -1; }
+  }
   @media (max-width: 760px) {
     .press-founder-grid { grid-template-columns: 1fr; gap: 24px; }
+    .press-portrait { max-width: 360px; }
     .press-logo { min-height: 120px; }
   }
 </style>
