@@ -1,0 +1,284 @@
+---
+// /press: the press and partnerships kit. Who we are, copy-ready boilerplate, what we publish, why
+// we're credible, notable work, the founder, ways to work with us, brand assets and contacts.
+// Linked from the footer and from the Facebook Page (About section, Page button and pinned post).
+// The downloadable PDF and logo pack live in public/press/. No audience or traffic figures here:
+// those go to advertisers one-to-one in the media kit (/advertising/).
+import Base from '../layouts/Base.astro';
+import { SITE } from '../site.config';
+import { getProducts } from '../lib/directory';
+
+const profiled = (await getProducts()).length;
+
+const shortBoilerplate = SITE.description;
+const longBoilerplate = `The Learning Curve (thelearningcurve.net) is an independent media and intelligence platform exploring the technologies, ideas, research and innovations transforming how the world learns. It connects the people shaping learning (learning designers, L&D leaders, educators, academics and learning entrepreneurs) with the insights, evidence and tools to make better decisions. Founded in Sydney in 2026 by learning designer and filmmaker Jim Lounsbury and Dr Lynnette Lounsbury, it publishes a research library on how people learn, practical course-design guides, platform reviews judged on how well they support learning, dated trends analysis, and an independent directory of learning technologies in which every fact is sourced and dated. It is funded by affiliate links and clearly labelled advertising, which never decide what it covers, how a product is scored or which products are listed.`;
+
+const streams = [
+  ['Library', 'One evergreen page per learning principle, from retrieval practice to cognitive load, grounded in primary research and re-checked every year.', '/library/'],
+  ['Guides', 'Practical course building and instructional design, step by step, with an example at every step.', '/guides/'],
+  ['Reviews', 'Course platforms judged on how well they help people learn, using one published method.', '/how-we-review/'],
+  ['Trends', 'Dated news on where online education is going, built from primary sources and shown as data wherever we can.', '/insights/'],
+  ['Discover', `An independent directory of ${profiled} learning technologies, with the source and date checked on every fact.`, '/discover/'],
+  ['Evidence map', 'Every learning principle we cover, rated strong, moderate or emerging, plus the popular claims the research doesn’t support.', '/library/evidence-map/'],
+  ['Reports', 'Longer intelligence reports, such as our field guide to AI tools for learning design.', '/reports/ai-tools-for-learning-design/'],
+  ['Curiosity Corner', 'Short puzzles, brain facts and myths, for anyone curious about how we learn.', '/curiosity/'],
+];
+
+const credibility = [
+  ['Primary sources, opened and linked', 'Every research claim links to the study, review or report it comes from, and research quotes are copied word for word.'],
+  ['One published method', `Platforms are scored on seven criteria, weighted 60% learning design and 40% business tools. The method is public at /how-we-review/.`],
+  ['Money never buys a verdict', 'Advertisers and affiliate partners never decide what we cover, how a product scores, or whether it appears in the directory.'],
+  ['Calibrated, not breathless', 'We say how strong the evidence is, name its limits and correct mistakes in the open.'],
+];
+
+const notable = [
+  ['Trends', 'The AI tutor trial that lowered grades', 'What a university trial of an AI tutor found, and what it means for anyone adding AI to a course.', '/trends/online-learning-research-ai-tutor-trial/'],
+  ['Report', '25 AI tools for learning design', 'A field guide to the AI tools learning designers are using, what each is good for and what to watch for.', '/reports/ai-tools-for-learning-design/'],
+  ['Library', 'The evidence map', 'Every learning principle we cover, rated by the strength of its evidence, on one page.', '/library/evidence-map/'],
+];
+
+const topics = [
+  'Designing courses that work: what the learning research says',
+  'AI in learning design, and the checking it still needs',
+  'Microcredentials and short courses in universities',
+  'Video and storytelling for learning, from documentary practice',
+  'Choosing learning technology without the hype',
+];
+
+const ways = [
+  ['Write about us or quote us', 'Use the boilerplate below, or ask for a comment on learning research, AI in education or learning technology.', 'hello@thelearningcurve.net', 'mailto:hello@thelearningcurve.net'],
+  ['Interview or podcast', 'Jim is available for interviews and podcasts on the topics above.', 'jim@thelearningcurve.net', 'mailto:jim@thelearningcurve.net'],
+  ['Speaking', 'Conference talks, panels and workshops for educators and L&D teams.', 'jim@thelearningcurve.net', 'mailto:jim@thelearningcurve.net'],
+  ['Contribute', 'Practitioners and researchers: pitch an evidence-based piece or a practitioner’s view.', 'hello@thelearningcurve.net', 'mailto:hello@thelearningcurve.net'],
+  ['Submit a platform', 'Put your product forward for the directory or a review. We reply within three working days.', 'thelearningcurve.net/submit', '/submit/'],
+  ['Partner or advertise', 'Research partnerships, sponsorship and clearly labelled advertising.', 'advertising@thelearningcurve.net', 'mailto:advertising@thelearningcurve.net'],
+];
+
+const colours = [
+  ['Marigold', '#F6C847', 'The brand colour, used as a full band or block', '#16181d'],
+  ['Paper', '#F7F4EE', 'The page: warm off-white, never pure white', '#16181d'],
+  ['Ink', '#16181D', 'Text, headlines and the wordmark', '#f7f4ee'],
+  ['Tomato', '#C0391B', 'Small uppercase labels only', '#ffffff'],
+];
+
+const socials = [
+  ['Website', 'thelearningcurve.net', 'https://thelearningcurve.net/'],
+  ['Facebook', 'The Learning Curve', 'https://www.facebook.com/profile.php?id=1517972354726216'],
+  ['Instagram', '@learn1ng.curve', 'https://www.instagram.com/learn1ng.curve/'],
+  ['Newsletter', 'thelearningcurve.net/newsletter', '/newsletter/'],
+  ['RSS', 'thelearningcurve.net/rss.xml', '/rss.xml'],
+];
+---
+
+<Base
+  title="Press and partnerships"
+  description="The Learning Curve press kit: who we are, copy-ready boilerplate, what we publish, our founder, brand assets and how to write about us or work with us."
+>
+  <section class="ink-band press-hero" aria-labelledby="press-h">
+    <div class="wrap">
+      <p class="ink-kicker">Press and partnerships</p>
+      <h1 id="press-h" class="press-title">Writing about The Learning Curve, or working with us?</h1>
+      <p class="press-lede">Everything you need in one place: who we are, copy you can use word for word, our founder, brand assets and the right person to contact.</p>
+      <p class="press-actions">
+        <a class="pill-btn pill-marigold" href="/press/the-learning-curve-press-kit.pdf" download>Download the press kit (PDF) →</a>
+        <a class="pill-btn press-ghost" href="/press/the-learning-curve-logos.zip" download>Logo pack (ZIP)</a>
+      </p>
+    </div>
+  </section>
+
+  <div class="wrap press">
+    <section class="press-sec" aria-labelledby="who-h">
+      <div class="section-head"><h2 id="who-h">Who we are</h2></div>
+      <p class="press-big">{SITE.motto}</p>
+      <div class="press-copy">
+        <div class="press-copy-head"><h3>Short description</h3><button type="button" class="press-copybtn" data-copy="short">Copy</button></div>
+        <p id="short">{shortBoilerplate}</p>
+      </div>
+      <div class="press-copy">
+        <div class="press-copy-head"><h3>Long description</h3><button type="button" class="press-copybtn" data-copy="long">Copy</button></div>
+        <p id="long">{longBoilerplate}</p>
+      </div>
+    </section>
+
+    <section class="press-sec" aria-labelledby="what-h">
+      <div class="section-head"><h2 id="what-h">What we publish</h2></div>
+      <ul class="press-grid press-grid-4">
+        {streams.map(([name, text, href]) => (
+          <li><a class="press-card" href={href}><span class="kicker">{name}</span><span class="press-card-text">{text}</span></a></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="press-sec" aria-labelledby="why-h">
+      <div class="section-head"><h2 id="why-h">Why readers trust it</h2></div>
+      <ul class="press-grid press-grid-2 press-plain">
+        {credibility.map(([title, text]) => (<li><h3>{title}</h3><p>{text}</p></li>))}
+      </ul>
+      <p class="press-small">Read more in <a href="/how-we-review/">how we evaluate</a> and our <a href="/disclosure/">disclosure</a>.</p>
+    </section>
+
+    <section class="press-sec" aria-labelledby="notable-h">
+      <div class="section-head"><h2 id="notable-h">Notable work</h2></div>
+      <ul class="press-grid press-grid-3">
+        {notable.map(([kicker, title, text, href]) => (
+          <li><a class="press-card press-card-feature" href={href}><span class="kicker">{kicker}</span><span class="press-card-title">{title}</span><span class="press-card-text">{text}</span></a></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="press-sec press-founder" aria-labelledby="founder-h">
+      <div class="section-head"><h2 id="founder-h">The founder</h2></div>
+      <div class="press-founder-grid">
+        <div>
+          <h3 class="press-name">Jim Lounsbury</h3>
+          <p class="press-role">Founder and editor, The Learning Curve</p>
+          <p>Jim Lounsbury is a learning designer and documentary filmmaker based in Sydney. He works in educational development at Avondale University, designing course content, microcredentials and short courses. Before that, he spent his career making documentaries and factual television in more than 20 countries, with work on Apple TV, Prime Video, Stan and National Geographic. He is the author of <em>Storification</em>, a book on storytelling as a way to create value.</p>
+          <p>He founded The Learning Curve in 2026 with Dr Lynnette Lounsbury, Head of Arts and Business at Avondale University, who leads its academic quality assurance.</p>
+          <p class="press-small">Headshot and a longer bio on request: <a href="mailto:jim@thelearningcurve.net">jim@thelearningcurve.net</a></p>
+        </div>
+        <div class="press-topics">
+          <h3>Topics Jim speaks on</h3>
+          <ul>{topics.map((t) => <li>{t}</li>)}</ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-sec" aria-labelledby="ways-h">
+      <div class="section-head"><h2 id="ways-h">Ways to work with us</h2></div>
+      <ul class="press-ways">
+        {ways.map(([title, text, label, href]) => (
+          <li><h3>{title}</h3><p>{text}</p><a href={href}>{label}</a></li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="press-sec" aria-labelledby="brand-h">
+      <div class="section-head"><h2 id="brand-h">Brand assets</h2></div>
+      <div class="press-logos">
+        <div class="press-logo press-logo-paper"><img src="/press/the-learning-curve-wordmark-ink.svg" alt="The Learning Curve wordmark, ink on paper" width="784" height="111" loading="lazy" /></div>
+        <div class="press-logo press-logo-band"><img src="/press/the-learning-curve-wordmark-ink.svg" alt="The Learning Curve wordmark, ink on marigold" width="784" height="111" loading="lazy" /></div>
+        <div class="press-logo press-logo-ink"><img src="/press/the-learning-curve-wordmark-white.svg" alt="The Learning Curve wordmark, white on ink" width="784" height="111" loading="lazy" /></div>
+      </div>
+      <p class="press-small"><a href="/press/the-learning-curve-logos.zip" download>Download the logo pack</a>: the wordmark in ink and white (SVG and PNG) and the curve mark for avatars and icons.</p>
+      <ul class="press-swatches">
+        {colours.map(([name, hex, use, fg]) => (
+          <li><span class="press-swatch" style={`background:${hex};color:${fg}`}>{hex}</span><strong>{name}</strong><span>{use}</span></li>
+        ))}
+      </ul>
+      <div class="press-grid press-grid-2 press-plain">
+        <div>
+          <h3>Writing the name</h3>
+          <p>Write it in full as The Learning Curve, with a capital T, and link to thelearningcurve.net. Our type is Fraunces for headlines, Newsreader for reading and Inter for labels.</p>
+        </div>
+        <div>
+          <h3>Using the logo</h3>
+          <p>Ink on paper, ink on marigold, or light on near-black. Please don't stretch, recolour or outline it, add effects, or set it on a photograph.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="press-sec" aria-labelledby="contact-h">
+      <div class="section-head"><h2 id="contact-h">Contacts</h2></div>
+      <div class="press-grid press-grid-2 press-plain">
+        <div>
+          <h3>Email</h3>
+          <ul class="press-list">
+            <li>Press and general: <a href="mailto:hello@thelearningcurve.net">hello@thelearningcurve.net</a></li>
+            <li>Interviews and speaking: <a href="mailto:jim@thelearningcurve.net">jim@thelearningcurve.net</a></li>
+            <li>Advertising and partnerships: <a href="mailto:advertising@thelearningcurve.net">advertising@thelearningcurve.net</a></li>
+            <li>Platform submissions: <a href="/submit/">thelearningcurve.net/submit</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Follow</h3>
+          <ul class="press-list">
+            {socials.map(([name, label, href]) => (<li>{name}: <a href={href} rel={href.startsWith('http') ? 'noopener' : undefined}>{label}</a></li>))}
+          </ul>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  document.querySelectorAll<HTMLButtonElement>('.press-copybtn').forEach((btn) => {
+    btn.addEventListener('click', async () => {
+      const el = document.getElementById(btn.dataset.copy || '');
+      if (!el) return;
+      try {
+        await navigator.clipboard.writeText(el.textContent || '');
+        btn.textContent = 'Copied';
+        setTimeout(() => (btn.textContent = 'Copy'), 2000);
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        const sel = window.getSelection();
+        sel?.removeAllRanges();
+        sel?.addRange(range);
+      }
+    });
+  });
+</script>
+
+<style>
+  .press-hero { padding: 72px 0 64px; }
+  .press-title { font: 800 clamp(2rem, 4.6vw, 3.2rem)/1.06 var(--display); letter-spacing: -0.02em; color: #f7f4ee; max-width: 820px; }
+  .press-lede { margin: 18px 0 0; max-width: 640px; font: 400 19px/1.55 var(--serif); color: #e3ded4; }
+  .press-actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 0; }
+  .press-ghost { background: transparent; color: #f7f4ee; border: 1.5px solid rgba(247, 244, 238, 0.5); }
+  .press-ghost:hover { border-color: var(--band); color: var(--band); }
+
+  .press { padding-bottom: 72px; }
+  .press-sec { margin-top: 56px; }
+  .press-sec h3 { font: 700 19px/1.2 var(--display); margin: 0 0 6px; }
+  .press-sec p { font: 400 17px/1.6 var(--serif); color: var(--ink-2); margin: 0 0 12px; }
+  .press-big { font: 400 italic clamp(1.4rem, 2.6vw, 1.9rem)/1.3 var(--serif) !important; color: var(--ink) !important; max-width: 760px; margin: 8px 0 28px !important; }
+  .press-small { font: 400 14px/1.5 var(--sans) !important; color: var(--muted) !important; }
+
+  .press-copy { background: var(--surface); border: 1px solid var(--rule); border-top: 2px solid var(--rule-strong); padding: 20px 22px 8px; margin-bottom: 16px; max-width: 860px; }
+  .press-copy-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 8px; }
+  .press-copy-head h3 { font: 800 12px/1 var(--label) !important; letter-spacing: 0.1em; text-transform: uppercase; margin: 0 !important; }
+  .press-copybtn { font: 600 13px/1 var(--sans); padding: 9px 14px; min-height: 36px; border: 1px solid var(--rule-strong); background: transparent; color: var(--ink); border-radius: 999px; cursor: pointer; }
+  .press-copybtn:hover { background: var(--band); color: #16181d; border-color: var(--band); }
+
+  .press-grid { list-style: none; margin: 0; padding: 0; display: grid; gap: 20px; }
+  .press-grid-4 { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); }
+  .press-grid-3 { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  .press-grid-2 { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px 40px; }
+  .press-card { display: flex; flex-direction: column; gap: 10px; height: 100%; padding: 18px 20px 20px; background: var(--surface); border: 1px solid var(--rule); border-top: 2px solid var(--rule-strong); text-decoration: none; color: var(--ink); }
+  .press-card:hover { border-top-color: var(--band); }
+  .press-card-text { font: 400 15.5px/1.5 var(--serif); color: var(--ink-2); }
+  .press-card-title { font: 800 21px/1.15 var(--display); letter-spacing: -0.01em; }
+  .press-plain li, .press-plain > div { border-top: 1px solid var(--rule); padding-top: 14px; }
+
+  .press-founder-grid { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 40px; align-items: start; }
+  .press-name { font: 800 30px/1.1 var(--display) !important; letter-spacing: -0.015em; }
+  .press-role { font: 400 italic 17px/1.4 var(--serif) !important; color: var(--muted) !important; margin-bottom: 18px !important; }
+  .press-topics { background: var(--band); color: #16181d; padding: 24px 26px; }
+  .press-topics h3 { font: 800 12px/1 var(--label) !important; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 14px !important; }
+  .press-topics ul { margin: 0; padding-left: 18px; }
+  .press-topics li { font: 400 16.5px/1.45 var(--serif); margin: 0 0 10px; }
+
+  .press-ways { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 0 40px; }
+  .press-ways li { border-top: 1px solid var(--rule); padding: 16px 0 18px; }
+  .press-ways p { font-size: 16px !important; margin-bottom: 8px !important; }
+  .press-ways a { font: 600 14.5px/1.4 var(--sans); color: var(--accent); }
+
+  .press-logos { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; margin-bottom: 14px; }
+  .press-logo { display: flex; align-items: center; justify-content: center; min-height: 150px; padding: 24px; border: 1px solid var(--rule); }
+  .press-logo img { width: 84%; height: auto; }
+  .press-logo-paper { background: #f7f4ee; color: #16181d; }
+  .press-logo-band { background: #f6c847; color: #16181d; border-color: #f6c847; }
+  .press-logo-ink { background: #16181d; color: #f7f4ee; border-color: #16181d; }
+  .press-swatches { list-style: none; margin: 24px 0 28px; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 16px; }
+  .press-swatches li { display: flex; flex-direction: column; gap: 4px; font: 400 14px/1.4 var(--sans); color: var(--muted); }
+  .press-swatches strong { font: 700 15px/1.3 var(--sans); color: var(--ink); }
+  .press-swatch { display: flex; align-items: flex-end; height: 84px; padding: 10px 12px; font: 600 13px/1 var(--sans); letter-spacing: 0.04em; border: 1px solid var(--rule); margin-bottom: 6px; }
+  .press-list { list-style: none; margin: 0; padding: 0; }
+  .press-list li { font: 400 16px/1.5 var(--serif); color: var(--ink-2); margin: 0 0 8px; }
+
+  @media (max-width: 760px) {
+    .press-founder-grid { grid-template-columns: 1fr; gap: 24px; }
+    .press-logo { min-height: 120px; }
+  }
+</style>
