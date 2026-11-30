@@ -1,0 +1,30 @@
+{
+  "title": "80% say AI makes them more productive. About 6% report significant bottom-line value",
+  "subtitle": "Share of respondents to McKinsey's global survey, May–June 2026 (1,719 participants in 97 countries)",
+  "type": "bar",
+  "format": "percent",
+  "yMax": 100,
+  "categories": [
+    "AI has improved my own productivity",
+    "AI is scaling across our enterprise",
+    "AI contributes at least some EBIT",
+    "High performers: 5%+ of EBIT from AI, impact significant"
+  ],
+  "series": [
+    { "id": "share", "label": "Share of respondents", "values": [80, 44, 37, 6] }
+  ],
+  "views": {
+    "all": {},
+    "me": { "focus": [0] },
+    "scale": { "focus": [1] },
+    "ebit": { "focus": [2] },
+    "high": { "focus": [3] }
+  },
+  "notes": [
+    "High performers are respondents who attribute at least 5% of EBIT to their use of AI and describe its impact as significant. The share was about 6% in both 2025 and 2026.",
+    "Nearly nine in ten respondents report regular use of AI in at least one business function (no exact figure given, so not charted)."
+  ],
+  "sources": [
+    { "label": "McKinsey, The state of AI in 2026: On the road to ROI (25 August 2026)", "url": "https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai", "figureOrTable": "Key takeaways; Exhibits 1 and 5" }
+  ]
+}

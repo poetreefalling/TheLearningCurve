@@ -29,6 +29,7 @@ import EvidenceMap from '../../components/feature/EvidenceMap.astro';
 import Milestones from '../../components/feature/Milestones.astro';
 import DotField from '../../components/feature/DotField.astro';
 import ListeningLoop from '../../components/feature/ListeningLoop.astro';
+import AxisSwap from '../../components/feature/AxisSwap.astro';
 import VideoTimeline from '../../components/story/VideoTimeline.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import { adsAllowedFor, pickAd, pickHouse } from '../../lib/ads';
@@ -121,7 +122,7 @@ const adsOk = adsAllowedFor(d.kind);
 const rail = adsOk && (!!pickAd('halfpage', 'article') || !!pickHouse('halfpage', Astro.url.pathname));
 const layout = rail ? 'article-layout has-rail' : 'article-layout';
 
-const components = { ResearchCard, Chart, Callout, Figure, PlatformLink, ComparisonTable, PriceTable, DataChart, Scrolly, Step, StatGrid, Stat, VideoTimeline, ReaderPoll, DayBudget, ConditionsCheck, EvidenceMap, Milestones, DotField, ListeningLoop, FeatureLadder, PlanCalculator };
+const components = { ResearchCard, Chart, Callout, Figure, PlatformLink, ComparisonTable, PriceTable, DataChart, Scrolly, Step, StatGrid, Stat, VideoTimeline, ReaderPoll, DayBudget, ConditionsCheck, EvidenceMap, Milestones, DotField, ListeningLoop, AxisSwap, FeatureLadder, PlanCalculator };
 ---
 
 <Base title={d.title} description={d.description} jsonLd={jsonLd} ogImage={heroSrc(a, '-og')} ogType="article" current={d.section} masthead="slim" ads={adsOk}>
