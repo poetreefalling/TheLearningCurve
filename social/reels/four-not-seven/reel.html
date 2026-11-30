@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><style><!--FONTS-->*{box-sizing:border-box} body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Newsreader,serif}
+.sc{position:absolute;inset:0;padding:240px 96px 0;display:flex;flex-direction:column;opacity:0}
+.disp{font-family:Fraunces,serif;font-weight:800;letter-spacing:-.025em;font-variation-settings:'opsz' 144;line-height:1}
+.lab{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.12em;font-size:30px}
+.ui{font-family:Inter,sans-serif}
+.num{font-family:Fraunces,serif;font-weight:900;letter-spacing:-.05em;line-height:.85;font-variation-settings:'opsz' 144;color:#f6c847}
+.src{position:absolute;left:96px;bottom:400px;font-family:Inter,sans-serif;font-size:28px;color:#6a6660;line-height:1.4;right:150px}
+.grid{background:#f7f4ee;background-image:linear-gradient(#e3ded4 2px,transparent 2px),linear-gradient(90deg,#e3ded4 2px,transparent 2px);background-size:90px 90px}
+mark{background:linear-gradient(#f6c847,#f6c847) no-repeat 0 60%/0% 92%;color:inherit;padding:0 .06em}
+.mid{justify-content:center;padding-bottom:300px}
+.w{position:absolute;font-family:Fraunces,serif;font-weight:800;font-size:76px;padding:26px 34px;border:4px solid #16181d;background:#fff;white-space:nowrap}
+</style></head><body>
+
+<div id="s1" class="sc mid" style="background:#16181d;color:#f7f4ee">
+ <div class="lab" style="color:#f6c847;margin-bottom:40px" data-at="0" data-dist="30">BRAIN FACT</div>
+ <div class="disp" data-at="0.1" style="font-size:130px;line-height:.98">Your mind can juggle seven things?</div>
+ <div class="disp" data-at="1.2" style="font-size:190px;line-height:.98;margin-top:40px;color:#f6c847">Try four.</div>
+</div>
+<div id="s2" class="sc grid mid" style="color:#16181d">
+ <div class="lab" style="color:#c0391b" data-at="0" data-dist="30">THE FAMOUS NUMBER</div>
+ <div class="disp" data-at="0.15" style="font-size:300px;line-height:.9;margin-top:30px">Seven.</div>
+ <div class="ui" data-at="0.9" style="font-size:44px;line-height:1.35;margin-top:50px;font-weight:500">George Miller showed people could repeat back a list of no more than about seven items.</div>
+</div>
+<div id="s3" class="sc mid" style="background:#16181d;color:#f7f4ee">
+ <div class="lab" style="color:#f6c847;margin-bottom:40px" data-at="0" data-dist="30">BUT STOP PEOPLE REHEARSING</div>
+ <div class="num" data-at="0.3" style="font-size:420px">3&ndash;5</div>
+ <div class="disp" data-at="1.0" style="font-size:76px;margin-top:40px;line-height:1.08;font-weight:700">chunks. That&rsquo;s the real limit for young adults.</div>
+ <div class="src" style="color:#a39f98" data-at="0.6" data-dist="20">Cowan (2010), The magical mystery four, <i>Current Directions in Psychological Science</i> 19(1)</div>
+</div>
+<div id="s4" class="sc grid" style="color:#16181d">
+ <div class="lab" style="color:#c0391b" data-at="0" data-dist="30">THE WORKAROUND: CHUNK IT</div>
+ <div class="disp" data-at="0.15" style="font-size:96px;margin-top:36px;line-height:1.03">Need to buy bread, milk and pepper?</div>
+ <div style="position:relative;height:520px;margin-top:60px">
+  <div class="w" id="w1" style="left:0;top:0">bread</div><div class="w" id="w2" style="left:300px;top:0">milk</div><div class="w" id="w3" style="left:560px;top:0">pepper</div>
+  <div class="w" id="w4" style="left:0;top:180px;width:888px;background:#f6c847;opacity:0;white-space:normal;line-height:1.05">bread floating in peppery milk</div>
+ </div>
+ <div class="src" data-at="0.6" data-dist="20">Three items become one image. Example from Cowan (2010)</div>
+</div>
+<div id="s5" class="sc mid" style="background:#f6c847;color:#16181d">
+ <div class="disp" data-at="0" style="font-size:130px;line-height:.98">Fewer things.</div>
+ <div class="disp" data-at="0.6" style="font-size:130px;line-height:.98;margin-top:14px">Bigger chunks.</div>
+ <div class="ui" data-at="1.3" style="font-size:46px;font-weight:600;margin-top:70px;line-height:1.3">Send this to someone with<br>30 tabs open.</div>
+ <div class="wmk" data-at="1.8" style="position:absolute;left:96px;bottom:400px;display:flex;align-items:flex-end;gap:8px;font-family:Fraunces,serif;font-weight:900;font-size:56px;letter-spacing:-.02em;font-variation-settings:'opsz' 144;padding-top:22px">
+  <span style="position:absolute;left:34px;top:0;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:15px;letter-spacing:.41em;font-variation-settings:normal">THE</span>
+  <span>Learning</span><svg width="52" height="39" viewBox="0 0 46 34" style="margin-bottom:4px"><path d="M3 31 C 12 31, 14 6, 43 4" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg><span>Curve</span>
+ </div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,s,d)=>cl((t-s)/d);
+const out=x=>1-Math.pow(1-x,3); const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const SC=[{"name": "s1", "start": 0.0, "end": 3.0}, {"name": "s2", "start": 3.0, "end": 7.4}, {"name": "s3", "start": 7.4, "end": 12.2}, {"name": "s4", "start": 12.2, "end": 17.0}, {"name": "s5", "start": 17.0, "end": 20.2}];
+// Every element with data-at="<seconds into scene>" rises in; data-mark="<s>" sweeps a highlighter.
+window.renderAt=function(t){
+ let cur=SC.length-1; for(let i=0;i<SC.length;i++){ if(t<SC[i].end){cur=i;break;} }
+ SC.forEach((s,i)=>{ $(s.name).style.opacity = i===cur?1:0; });
+ const s=SC[cur], u=t-s.start, el=$(s.name);
+ el.querySelectorAll('[data-at]').forEach(e=>{ const a=+e.dataset.at, d=+(e.dataset.d||.45), dist=+(e.dataset.dist||50);
+   const k=out(p(u,a,d)); e.style.opacity=k; e.style.transform=`translateY(${(1-k)*dist}px)`; });
+ el.querySelectorAll('[data-mark]').forEach(e=>{ const k=out(p(u,+e.dataset.mark,.5)); e.style.backgroundSize=(k*100)+'% 92%';
+   if(e.dataset.dark) e.style.color = k>0.55?'#16181d':'#f7f4ee'; });
+ if(window.custom) window.custom(s.name,u,t);
+};
+</script>
+<script>
+window.custom=function(n,u){
+ if(n==='s4'){const a=out(p(u,0.6,.4)),b=out(p(u,0.9,.4)),c=out(p(u,1.2,.4));
+  $('w1').style.opacity=a;$('w2').style.opacity=b;$('w3').style.opacity=c;
+  const m=io(p(u,2.2,.9));['w1','w2','w3'].forEach((id,i)=>{const e=$(id);e.style.transform=`translate(${(444-[130,410,690][i])*m}px,${180*m}px) scale(${1-0.4*m})`;if(u>2.2)e.style.opacity=1-m;});
+  $('w4').style.opacity=out(p(u,2.9,.5));}
+};
+</script></body></html>

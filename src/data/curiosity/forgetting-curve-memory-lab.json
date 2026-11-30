@@ -1,0 +1,49 @@
+{
+  "title": "You forget on a schedule. Here's how to plan around it",
+  "series": "Memory Lab",
+  "published": "2026-12-03T12:00:00+11:00",
+  "teaser": "Ebbinghaus charted forgetting in 1880 and a 2015 replication confirmed it. A review of 317 experiments shows the fix: space your study out.",
+  "slides": [
+    {
+      "alt": "Cover: Memory Lab No. 02. You forget on a schedule. So you can plan around it. What forgetting research since 1880 says about when to study."
+    },
+    {
+      "alt": "The first experiment: in 1880, Hermann Ebbinghaus tested his own memory. He learned lists of nonsense syllables, then waited from 20 minutes to 31 days, and timed how much faster he relearned each list."
+    },
+    {
+      "alt": "The 2015 repeat: two researchers ran it again. 70 hours of learning and relearning, by one person. 104 nonsense syllables in each list. 7 gaps, from 20 minutes to 31 days, as in 1880. 'We conclude that the Ebbinghaus forgetting curve has indeed been replicated.' Murre and Dros, 2015, PLOS ONE."
+    },
+    {
+      "alt": "The fix: spread it out. A 2006 review pulled together 317 experiments that compared cramming with the same study spaced out. 12 of 271 comparisons found spacing made no difference, or did worse. The other 259 favoured spacing. Cepeda and colleagues, 2006, Psychological Bulletin."
+    },
+    {
+      "alt": "Bar chart: spaced came out ahead in every band. Average percent recalled on the final test. Tested after 1 to 59 seconds: crammed 41.2, spaced 50.1. 1 to under 10 minutes: crammed 33.8, spaced 44.8. 1 day: crammed 32.9, spaced 43. 2 to 7 days: crammed 31.1, spaced 45.4. Averages across studies, Cepeda and colleagues 2006, Table 1; not every gap was statistically significant."
+    },
+    {
+      "alt": "The gap rule: the further away the test, the longer the gap. In the review, the gap between study sessions that worked best grew as the time until the test grew. Our routine: today, learn it. Tomorrow, close the book and recall it. Next week, recall it again, then check."
+    },
+    {
+      "alt": "For teachers and designers: spread practice across the unit. A revision week at the end is cramming with a timetable. Save this for your next study plan."
+    }
+  ],
+  "body": [
+    "You forget on a schedule, which means you can plan around it.",
+    "In 1880, Hermann Ebbinghaus learned lists of nonsense syllables, waited anywhere from 20 minutes to 31 days, and timed how much faster he relearned each one. In 2015, Jaap Murre and Joeri Dros repeated the experiment: 70 hours, lists of 104 syllables, the same seven gaps. Their verdict: the forgetting curve \"has indeed been replicated\".",
+    "The fix is spacing. A 2006 review of 317 experiments compared cramming with the same amount of study spread out. Only 12 of 271 comparisons found no benefit from spacing, or a negative one. And the best gap between sessions grew as the time until the test grew.",
+    "Our routine, built on that: learn it today, recall it tomorrow with the book shut, recall it again next week. Save this for your next study plan."
+  ],
+  "forDesigners": "Spread practice across the unit. A revision week at the end is cramming with a timetable.",
+  "sources": [
+    {
+      "label": "Murre, J.M.J. & Dros, J. (2015). Replication and analysis of Ebbinghaus' forgetting curve. PLOS ONE, 10(7), e0120644.",
+      "url": "https://doi.org/10.1371/journal.pone.0120644"
+    },
+    {
+      "label": "Cepeda, N.J., Pashler, H., Vul, E., Wixted, J.T. & Rohrer, D. (2006). Distributed practice in verbal recall tasks: A review and quantitative synthesis. Psychological Bulletin, 132(3), 354–380. Abstract; p. 357 and Table 1.",
+      "url": "https://doi.org/10.1037/0033-2909.132.3.354"
+    }
+  ],
+  "related": [
+    "/library/retrieval-practice/"
+  ]
+}

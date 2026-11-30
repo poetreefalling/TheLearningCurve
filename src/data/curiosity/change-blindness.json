@@ -1,0 +1,25 @@
+{
+  "title": "One thing changes. Can you find it?",
+  "series": "Brain Glitch",
+  "published": "2026-12-02T12:00:00+11:00",
+  "teaser": "Put a blank flash between two versions of a picture and people can stare for seconds without seeing what changed. In a 1997 study, background changes took 10.9 seconds on average.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. One thing changes. Can you find it?"
+    }
+  ],
+  "body": [
+    "One thing changes. Did you find it?",
+    "This is the flicker test from a 1997 study: a picture shows for 240 milliseconds, then a blank grey screen for 80, then the changed picture, and round again. Without the blank, people spotted a change in under a second. With it, changes to background details took 10.9 seconds on average, and some took more than 50. Changes to the things people found interesting were found faster.",
+    "The researchers concluded that you only see a change when your attention lands on it, and that \"observers never form a complete, detailed representation of their surroundings.\"",
+    "The scene in the reel is ours, not one from the study. Send this to someone who swears they'd notice."
+  ],
+  "forDesigners": "Learners won't notice a change on a busy screen just because it's there. If something has changed, point to it.",
+  "sources": [
+    {
+      "label": "Rensink, R.A., O'Regan, J.K. & Clark, J.J. (1997). To see or not to see: The need for attention to perceive changes in scenes. Psychological Science, 8(5). General Method and Experiment 1.",
+      "url": "https://doi.org/10.1111/j.1467-9280.1997.tb00427.x"
+    }
+  ],
+  "related": []
+}

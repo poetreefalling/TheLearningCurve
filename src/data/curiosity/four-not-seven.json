@@ -1,0 +1,25 @@
+{
+  "title": "Your mind can't juggle seven things. Try four",
+  "series": "Brain Fact",
+  "published": "2026-12-07T12:00:00+11:00",
+  "teaser": "The famous limit is seven items. Stop people rehearsing and young adults hold about 3 to 5 chunks. The workaround is to make bigger chunks.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Fact. A giant 4. Not seven. How many things your mind can really hold at once."
+    }
+  ],
+  "body": [
+    "Your mind can juggle seven things? Try four.",
+    "The famous number comes from George Miller, who showed people could repeat back a list of no more than about seven items. But people can quietly rehearse a list to themselves. Stop that, and psychologist Nelson Cowan argues the real limit of the mind's central store in young adults is about 3 to 5 chunks.",
+    "The workaround is chunking: turn several things into one. Cowan's example: to remember bread, milk and pepper, picture bread floating in peppery milk. Three items, one image.",
+    "Send this to someone with 30 tabs open."
+  ],
+  "forDesigners": "Don't ask learners to hold more than three or four new things at once. Group new ideas into chunks before you add more.",
+  "sources": [
+    {
+      "label": "Cowan, N. (2010). The magical mystery four: How is working memory capacity limited, and why? Current Directions in Psychological Science, 19(1), 51–57.",
+      "url": "https://doi.org/10.1177/0963721409359277"
+    }
+  ],
+  "related": []
+}

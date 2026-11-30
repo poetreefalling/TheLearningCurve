@@ -1,0 +1,25 @@
+{
+  "title": "Tonight, your brain replays today",
+  "series": "Memory Lab",
+  "published": "2026-12-04T12:00:00+11:00",
+  "teaser": "More than a century of research says sleep helps you keep what you learned. In deep sleep, new memories are reactivated and reshaped for the long term.",
+  "slides": [
+    {
+      "alt": "Reel cover: Memory Lab. Tonight, your brain replays today."
+    }
+  ],
+  "body": [
+    "Tonight, your brain replays today.",
+    "In a classic test, people learned lists of syllables and then either slept or stayed awake. Whether they were tested 1, 2, 4 or 8 hours later, the sleepers recalled more.",
+    "A major 2013 review explains why: during deep, slow-wave sleep, recently learned memories are reactivated and reshaped so they fit into long-term memory. In the review's words, more than a century of research \"has established the fact that sleep benefits the retention of memory.\"",
+    "Study, then sleep. Send this to someone planning an all-nighter."
+  ],
+  "forDesigners": "Sleep is part of learning, not time away from it. Schedule review before a night's sleep, and don't set work that needs an all-nighter.",
+  "sources": [
+    {
+      "label": "Rasch, B. & Born, J. (2013). About sleep's role in memory. Physiological Reviews, 93(2), 681–766. Abstract; Section II.A and Fig. 2.",
+      "url": "https://doi.org/10.1152/physrev.00032.2012"
+    }
+  ],
+  "related": []
+}
