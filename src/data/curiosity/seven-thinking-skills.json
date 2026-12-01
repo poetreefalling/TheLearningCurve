@@ -1,0 +1,80 @@
+{
+  "title": "7 thinking skills you can build, and the study behind each",
+  "series": "Brain Fact",
+  "published": "2026-12-06T12:00:00+11:00",
+  "teaser": "Metacognition, explaining why, spotting the deep pattern, curiosity, admitting you were wrong, stepping back and naming the feeling: what each is, and a studied way to build it.",
+  "slides": [
+    {
+      "alt": "Cover: Brain Fact, 7 skills. A giant marigold 7 above the words: thinking skills you can build. Each one with the study that shows how."
+    },
+    {
+      "alt": "Skill 1 of 7: Metacognition, thinking about your own thinking. Evidence: teaching pupils to plan, monitor and evaluate their learning adds about eight months' progress in a year, on average, across 355 studies. Build it: before a task, what's my plan? During, is it working? After, what would I change? Source: Education Endowment Foundation Toolkit."
+    },
+    {
+      "alt": "Skill 2 of 7: Explaining why, telling yourself why something works, not just that it does. Evidence: a 2018 meta-analysis pooled 69 results from 5,917 learners; prompting self-explanation gave a medium-sized boost (g = 0.55). Build it: after each step or paragraph, stop and say why it works, out loud or on paper. Source: Bisra and colleagues, 2018."
+    },
+    {
+      "alt": "Skill 3 of 7: Spotting the deep pattern, seeing the principle under the surface details. Evidence: people learning negotiation who compared two cases side by side had 'a marked advantage' over people who studied the same cases separately. Build it: put two examples side by side and write down what they have in common. Source: Gentner, Loewenstein and Thompson, 2003."
+    },
+    {
+      "alt": "Skill 4 of 7: Curiosity, wanting to know the answer. Evidence: people recalled 71% of trivia answers they were curious about and 54% of the ones they weren't; a day later, 46% against 28%. Build it: ask the question before you give or look up the answer, and leave a beat before the reveal. Source: Gruber, Gelman and Ranganath, 2014."
+    },
+    {
+      "alt": "Skill 5 of 7: Admitting you were wrong, recognising that your beliefs might be wrong. Evidence: people high in intellectual humility were 'more attuned to the strength of persuasive arguments' than people low in it. Build it: rate how sure you are, then check; errors made with high confidence are the ones people correct most readily. Sources: Leary et al. 2017; Butterfield and Metcalfe 2006."
+    },
+    {
+      "alt": "Skill 6 of 7: Stepping back, looking at your own problem as if it were someone else's. Evidence: people reasoned more wisely about a friend's relationship problem than their own; thinking about their own in the third person shrank the gap. Build it: ask yourself by name, 'Why is [your name] feeling this way?' Source: Grossmann and Kross, 2014."
+    },
+    {
+      "alt": "Skill 7 of 7: Naming the feeling, putting a precise word to what you feel. Evidence: in a brain-scanning study of 30 people, choosing a word for the emotion on a face led to less amygdala activity than choosing a name to match the face's gender. Build it: when a reaction hits, name it in one word before you respond. Source: Lieberman and colleagues, 2007."
+    },
+    {
+      "alt": "For teachers and designers: build these into the subject itself, not a separate 'thinking skills' lesson. Save this, and send it to someone who thinks you're either smart or you're not."
+    }
+  ],
+  "body": [
+    "7 thinking skills you can build, and the study behind each.",
+    "1. Metacognition: plan, monitor, evaluate. Teaching it adds about eight months' progress in a year, on average, across 355 studies. 2. Explaining why: after each step, say why it works. A meta-analysis of 69 results found a medium-sized boost. 3. Spotting the deep pattern: compare two examples side by side. It beat studying the same two cases separately.",
+    "4. Curiosity: ask the question before the answer. People recalled 71% of trivia answers they were curious about, against 54%. 5. Admitting you were wrong: rate how sure you are, then check. Confident errors are the ones people correct most readily. 6. Stepping back: ask yourself about your problem by name, in the third person. People reason more wisely about a friend's problem than their own, and distancing shrank the gap.",
+    "7. Naming the feeling: put one precise word to it. Labelling the emotion on a face meant less amygdala activity than labelling its gender.",
+    "Send this to someone who thinks you're either smart or you're not."
+  ],
+  "forDesigners": "Build these into the subject itself, not a separate 'thinking skills' lesson: prompt the plan, the explanation, the comparison and the confidence check inside the content you already teach.",
+  "sources": [
+    {
+      "label": "Education Endowment Foundation. Metacognition and self-regulation. Teaching and Learning Toolkit (reviewed May 2025).",
+      "url": "https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/metacognition-and-self-regulation"
+    },
+    {
+      "label": "Bisra, K., Liu, Q., Nesbit, J.C., Salimi, F. & Winne, P.H. (2018). Inducing self-explanation: A meta-analysis. Educational Psychology Review. Abstract and Results.",
+      "url": "https://doi.org/10.1007/s10648-018-9434-x"
+    },
+    {
+      "label": "Gentner, D., Loewenstein, J. & Thompson, L. (2003). Learning and transfer: A general role for analogical encoding. Journal of Educational Psychology, 95(2), 393–408. Abstract.",
+      "url": "https://www.kellogg.northwestern.edu/academics-research/research/detail/2003/learning-and-transfer-a-general-role-for-analogical-encoding"
+    },
+    {
+      "label": "Gruber, M.J., Gelman, B.D. & Ranganath, C. (2014). States of curiosity modulate hippocampus-dependent learning via the dopaminergic circuit. Neuron, 84(2), 486–496. Figures 3A and 5A.",
+      "url": "https://doi.org/10.1016/j.neuron.2014.08.060"
+    },
+    {
+      "label": "Leary, M.R. et al. (2017). Cognitive and interpersonal features of intellectual humility. Personality and Social Psychology Bulletin. Abstract.",
+      "url": "https://doi.org/10.1177/0146167217697695"
+    },
+    {
+      "label": "Butterfield, B. & Metcalfe, J. (2006). The correction of errors committed with high confidence. Metacognition and Learning, 1, 69–84. Abstract.",
+      "url": "https://doi.org/10.1007/s11409-006-6894-z"
+    },
+    {
+      "label": "Grossmann, I. & Kross, E. (2014). Exploring Solomon's paradox: Self-distancing eliminates the self-other asymmetry in wise reasoning about close relationships in younger and older adults. Psychological Science.",
+      "url": "https://doi.org/10.1177/0956797614535400"
+    },
+    {
+      "label": "Lieberman, M.D., Eisenberger, N.I., Crockett, M.J., Tom, S.M., Pfeifer, J.H. & Way, B.M. (2007). Putting feelings into words: Affect labeling disrupts amygdala activity in response to affective stimuli. Psychological Science, 18(5), 421–428.",
+      "url": "https://doi.org/10.1111/j.1467-9280.2007.01916.x"
+    }
+  ],
+  "related": [
+    "/library/elaborative-interrogation/"
+  ]
+}
