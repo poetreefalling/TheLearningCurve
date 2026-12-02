@@ -4,7 +4,8 @@ The ranked queue for the twice-daily routine. Statuses: `done`, `in PR`, `next` 
 `todo`, `blocked` (with a reason).
 
 Volume · SD are Ubersuggest US figures pulled 29 October 2026 (rows 1–40) and 1 November 2026
-(rows 41–101, the November keyword refresh). "check" means the routine
+(rows 41–101, the November keyword refresh) and 2 December 2026 (rows 106–166, the December
+keyword refresh). "check" means the routine
 looks the keyword up before writing and records the figures in the PR.
 
 ## Rules
@@ -134,8 +135,8 @@ don't use a queue row.
 | 69 | Differentiation and Scaffolding in Online Courses (published as "Scaffolding vs Differentiation: Grouping Can Hurt Strugglers") | scaffolding vs differentiation (row keyword "differentiation and scaffolding in education" 30 · 23 US, 10 · 5 AU kept as secondary with differentiation and scaffolding 90 · 23, difference between differentiation and scaffolding 30 · 24, scaffolding vs differentiation examples 10 · 5; checked 29 Nov 2026) | 260 · 21 | library | in PR (Wed 2 Dec 12:00) |
 | 70 | An Instructional Design Template for Your Next Course (published as "Instructional Design Template: Layout Didn't Predict Grades") | instructional design template (secondary: instructional design document template 30 · 25, instructional design document 30 · 25, course design template 40 · 30, instructional design document examples 20 · 11; AU 10 · 13; checked 30 Nov 2026) | 70 · 27 | guide | in PR (Thu 3 Dec 00:00) |
 | 71 | Instructional Design Resume Examples (published as "Instructional Design Resume Examples: Typos Cost Interviews") | instructional design resume examples (secondary: instructional designer resume 140 · 21, instructional designer resume examples 140 · 20, instructional designer resume samples 110 · 21, instructional design resume keywords 50 · 21, instructional designer resume summary 10 · 12, entry level instructional design resume 10 · 5; AU no data; checked 30 Nov 2026) | 70 · 21 | guide | in PR (Thu 3 Dec 12:00) |
-| 72 | Microcredentials for Teachers: The Latest Programs | microcredentials for teachers | 90 · 28 | trends | next |
-| 73 | Creating Digital Badges for Your Course | create digital badges | 50 · 11 | guide | todo |
+| 72 | Microcredentials for Teachers: The Latest Programs (published as "Microcredentials for Teachers: In One Trial, 83% Earned None") | microcredentials for teachers (secondary: micro credentials for teachers 90 · 30, free micro credentials for teachers 20 · 19, what are micro credentials for teachers 0 · 4; AU 10 · 22; checked 2 Dec 2026). Angle: the free 12-hour Scale AI, UMSL and Lindbergh AI microcredential (30 Oct 2026) and the NEA AI stack, against RAND's Louisiana trial where 83% of treatment teachers earned none | 90 · 28 | trends | in PR (Sat 5 Dec 00:00) |
+| 73 | Creating Digital Badges for Your Course | create digital badges | 50 · 11 | guide | next |
 | 74 | Project Management for Instructional Design | project management instructional design | 70 · 18 | guide | todo |
 | 75 | Instructional Design Jobs in Higher Education | instructional design jobs in higher education | 70 · 26 | guide | todo |
 | 76 | Thinkific Alternatives, Judged on Learning | thinkific alternative | 140 · 30 | comparison | todo |
@@ -168,6 +169,67 @@ don't use a queue row.
 | 103 | The Learning Curve: Where It Came From and What the Research Shows | learning curve (secondary: learning curve theory 140 · 40, ebbinghaus learning curve 110 · 34, steep learning curve meaning). Brief: `docs/briefs/learning-curve.md` | 8,100 · 35 | library | todo |
 | 104 | Popular LMS Platforms, Mapped by Who Uses Them | popular lms platforms (secondary: list of lms platforms 50 · 19, examples of lms platforms 40 · 27, learning management system lms platforms 50 · 12; checked 8 Nov 2026). Data story, not a ranking: an animated, interactive wheel whose segments are markets (higher education, schools, corporate, government and VET, open source), with 10–15 platforms placed in the markets they serve; tapping one opens a card with its directory facts (pricing model, deployment, standards, status) and later its Discover profile. No rank numbers; higher-ed market share only as a cited figure on cards, from a source opened and dated. Reads from the directory records, never hand-copied. Needs: (1) directory PR #63 merged with the chosen profiles filled (pricing model, standards, primaryMarket for SAP and Workday); (2) a new wheel chart type in the story components (draws in on scroll, tap for a card, own design). | 50 · 16 | guide | blocked: waiting on the LMS profiles (PR #63) and the wheel chart component |
 | 105 | Constructivist Learning Theory: Why Unguided Discovery Falls Short | constructivist learning theory (secondary: constructive learning theory 6,600 · 14, what is the constructivist learning theory 1,900 · 5, theory of constructivism in education 5,400 · 26, learning theory of vygotsky 590 · 6; AU constructive learning theory 1,300 · 37; checked 15 Nov 2026). Added at Jim's request outside the routine | 5,400 · 25 | library | in PR (Sun 15 Nov 12:00) |
+| 106 | Social Learning Theory: What Bandura's Research Means for Online Courses | social learning theory of learning (secondary: observational learning theory 260 · 38, example of social learning theory 880 · 33) | 22,200 · 25 | library | todo |
+| 107 | How to Become an Instructional Designer: The Routes That Actually Lead to Jobs | how to become an instructional designer | 260 · 26 | guide | todo |
+| 108 | AI in Education: What the Latest Evidence Shows | ai in education (secondary: positive effects of ai in education 50 · 25, the rise of ai in education 30 · 25). Check against /trends/ai-in-elearning-this-term/ and re-angle | 12,100 · 29 | trends | todo |
+| 109 | Cognitive Learning Theory in Education: What Course Designers Can Use | cognitive learning theory education (secondary: cognitive learning theory 1,900 · 34, what is the cognitive learning theory 210 · 30) | 8,100 · 30 | library | todo |
+| 110 | eLearning Authoring Tools Compared, Judged on Learning | authoring tool elearning (secondary: elearning authoring 3,600 · 25, free authoring tools for elearning 170 · 25) | 3,600 · 27 | comparison | todo |
+| 111 | What Is eLearning? A Definition, and What the Research Says About It | what is elearning (secondary: what is an elearning 1,000 · 28, elearning meaning 590 · 41) | 1,000 · 25 | guide | todo |
+| 112 | Learning Theories in Education: A Map for Course Designers | educational learning theory | 5,400 · 28 | library | todo |
+| 113 | Generative AI Guidance for Education: What Regulators Updated | guidance for generative ai in education and research | 110 · 28 | trends | todo |
+| 114 | Instructional Design Certificates: Which Ones Hiring Managers Notice | certificate of instructional design (secondary: atd instructional design certificate 590 · 29, instructional design certificate programs 260 · 28). Check against the 25 Jan flagship on instructional design courses before writing; re-angle or block as a duplicate | 1,900 · 28 | guide | todo |
+| 115 | What Is Kajabi? A Learning Designer's Overview | what's kajabi (secondary: what is kajabi used for 90 · 20, is kajabi worth it 40 · 13) | 880 · 28 | review | todo |
+| 116 | Adult Learning Theory: What Knowles Got Right and What the Evidence Adds | adult learning theory (secondary: learning theory for adults 4,400 · 36, adult learning theory pdf 70 · 26) | 3,600 · 26 | library | todo |
+| 117 | eLearning vs LMS: What Each One Does | elearning and lms | 880 · 28 | guide | todo |
+| 118 | Ethical AI in Education: The Policies Schools and Universities Adopted | ethical ai in education (secondary: the ethics of ai in education 40 · 26) | 50 · 23 | trends | todo |
+| 119 | Skool vs Kajabi | skool vs kajabi (secondary: kajabi vs skool 110 · 16) | 170 · 15 | comparison | todo |
+| 120 | Online Course Design: What the Research Says Matters Most | online course design (secondary: designing elearning 170 · 17, elearning design 140 · 25). Check against /guides/online-course-design-checklist/ before writing; re-angle or block as a duplicate | 1,600 · 27 | guide | todo |
+| 121 | Behaviourism in Learning: Where Reinforcement Still Fits a Course | behaviour learning theory (secondary: behavior learning theory 1,900 · 29, what is behavioral learning theory 140 · 28) | 2,400 · 13 | library | todo |
+| 122 | Digital Credentials Summit: What Was Announced | digital credentials summit 2026 (secondary: 1edtech digital credentials summit 40 · 24) | 40 · 22 | trends | todo |
+| 123 | Senior Instructional Designer: What Changes at the Next Level | senior instructional designer (secondary: senior instructional designer salary 140 · 24) | 320 · 25 | guide | todo |
+| 124 | Kajabi Communities Review | kajabi communities (secondary: kajabi community 390 · 25) | 480 · 25 | review | todo |
+| 125 | eLearning Developer Jobs: How the Role Differs From Instructional Design | elearning developer jobs (secondary: elearning remote jobs 320 · 25, remote elearning developer jobs 110 · 8) | 320 · 25 | guide | todo |
+| 126 | Transformative Learning Theory: Mezirow's Idea in Adult Courses | transformational learning theory (secondary: transformative learning theory 720 · 27) | 880 · 13 | library | todo |
+| 127 | Kajabi News: What Changed for Course Creators | kajabi news | 140 · 23 | trends | todo |
+| 128 | How to Build an eLearning Module, Step by Step | elearning module (secondary: build elearning course 170 · 25) | 140 · 20 | guide | todo |
+| 129 | The Best Online Course Platform, Judged on Learning | best online course platform (secondary: online course platform comparison 40 · 26; SD has fallen from 34 to 22 since October) | 90 · 22 | comparison | todo |
+| 130 | Instructional Design Master's Degrees Online: What to Check | instructional design master's online (secondary: master of science in instructional design and technology 260 · 18) | 260 · 20 | guide | todo |
+| 131 | Humanist Learning Theory: Maslow, Rogers and the Evidence | humanist learning theory (secondary: humanism learning theory 880 · 31, learning theory humanism 720 · 23) | 880 · 13 | library | todo |
+| 132 | Pros and Cons of Using AI in Education: The New Studies | pros and cons of using ai in education | 50 · 24 | trends | todo |
+| 133 | eLearning Platforms for Companies Compared | elearning platform for companies (secondary: corporate elearning platform 210 · 23) | 390 · 23 | comparison | todo |
+| 134 | Interactive eLearning Courses: Which Interactions Actually Teach | interactive elearning course | 110 · 26 | guide | todo |
+| 135 | eLearning Examples Worth Studying, Annotated | example of elearning. Check against /guides/instructional-design-examples/ before writing; re-angle or block as a duplicate | 170 · 28 | guide | todo |
+| 136 | Agentic AI in Education: What Platforms Shipped | agentic ai in education | 40 · 26 | trends | todo |
+| 137 | Instructional Designer Interview Questions, and What They're Testing | interview questions instructional designer (secondary: interview questions for an instructional designer 50 · 6) | 70 · 25 | guide | todo |
+| 138 | Kajabi vs ClickFunnels | kajabi vs clickfunnels (secondary: clickfunnels vs kajabi 70 · 21) | 110 · 14 | comparison | todo |
+| 139 | Brain-Based Learning: What Holds Up and What Doesn't | brain based learning theory | 50 · 23 | library | todo |
+| 140 | eLearning Localisation: Designing a Course for Translation | elearning localization (secondary: elearning translation service 170 · 22) | 140 · 27 | guide | todo |
+| 141 | Verified Digital Credentials: The Latest Moves | verified digital credentials | 50 · 20 | trends | todo |
+| 142 | Instructional Design Manager: The Job, the Skills, the Path | instructional design manager (secondary: director of instructional design 50 · 23, instructional design manager job 90 · 26) | 70 · 22 | guide | todo |
+| 143 | Podia vs Kajabi | podia vs kajabi (secondary: kajabi vs podia 30 · 18) | 70 · 16 | comparison | todo |
+| 144 | Corporate eLearning: What Works for Workplace Courses | elearning corporate | 320 · 25 | guide | todo |
+| 145 | Instructional Design Skills Employers Actually List | instructional design skills | 50 · 20 | guide | todo |
+| 146 | Trends and Issues in Instructional Design and Technology | trends & issues in instructional design & technology | 70 · 28 | trends | todo |
+| 147 | Circle vs Kajabi | circle vs kajabi (secondary: kajabi vs circle 50 · 13) | 70 · 10 | comparison | todo |
+| 148 | Healthcare Instructional Design Jobs: Where They Are and What They Ask | healthcare instructional design jobs | 50 · 22 | guide | todo |
+| 149 | Storytelling in Instructional Design: When Scenarios Help Learning | storytelling instructional design | 50 · 20 | guide | todo |
+| 150 | AI in Education Jobs: Who's Hiring and for What | ai in education jobs | 70 · 20 | trends | todo |
+| 151 | eLearning Production: Roles, Workflow and Timelines | elearning production | 140 · 19 | guide | todo |
+| 152 | eLearning Platforms Compared: Which Fit Which Course | platform for elearning | 2,400 · 7 | comparison | todo |
+| 153 | Custom eLearning Development: How Projects Run and What They Cost | custom elearning development (secondary: elearning development company 260 · 27, custom elearning solutions 170 · 27) | 210 · 27 | guide | todo |
+| 154 | Using ChatGPT for Instructional Design: Where It Helps and Where It Doesn't | chatgpt for instructional design. Check against /trends/ai-tools-for-instructional-design/ before writing; re-angle or block as a duplicate | 50 · 21 | guide | todo |
+| 155 | Kajabi Layoffs: What They Mean for Creators | kajabi layoffs | 30 · 26 | trends | todo |
+| 156 | Kajabi Course Examples Worth Studying | kajabi course example | 30 · 17 | guide | todo |
+| 157 | Teachable vs Thinkific vs Kajabi | teachable vs thinkific vs kajabi | 30 · 15 | comparison | todo |
+| 158 | Online Course Design Courses: What to Look For | online course design course (secondary: free online course design 210 · 18). Check against the 25 Jan flagship on instructional design courses before writing | 1,900 · 8 | guide | todo |
+| 159 | Instructional Design Bachelor's Degrees: Are They Worth It? | bachelor degree in instructional design | 210 · 28 | guide | todo |
+| 160 | AI in Education Research: The Studies Worth Reading This Term | scholarly articles on ai in education | 30 · 23 | trends | todo |
+| 161 | Kajabi Payments: Fees and What You Get | kajabi payments | 110 · 18 | review | todo |
+| 162 | Kajabi AI: What Shipped and What It Does for Learning | kajabi ai | 50 · 25 | trends | todo |
+| 163 | LinkedIn Learning Review for L&D Teams | linkedin elearning | 390 · 19 | review | todo |
+| 164 | Kajabi vs Mighty Networks | kajabi vs mighty networks | 30 · 25 | comparison | todo |
+| 165 | Kajabi vs Squarespace for Selling Courses | kajabi vs squarespace | 40 · 13 | comparison | todo |
+| 166 | Kajabi Mobile App Review | kajabi mobile app | 70 · 30 | review | todo |
 
 Row 102 brief (from an idea Jim sent, 4 Nov 2026): a vendor-neutral guide for course designers whose learners have slow, costly or patchy connections. Cover what goes wrong (buffering video, large downloads, dropped live sessions, assessments that need a connection), then the design responses: lightweight pages and media, offline downloads with sync, adaptive or low-resolution video with audio, transcript and slide alternatives, mobile-first layouts, and what to check in a platform (offline apps, PWA support, download options) with `[TO VERIFY]` on every platform claim. Find primary sources on connectivity and mobile learning (for example ITU or GSMA data, and studies of low-bandwidth or offline course delivery). Write it fresh: don't reuse wording from the source article.
 
