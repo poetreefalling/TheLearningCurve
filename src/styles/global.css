@@ -1383,6 +1383,11 @@ main > .ink-band:first-child, main > .hwe-band:first-child { margin-top: 0; }
 .rf-note { font: 400 13px/1.45 var(--sans); margin: 10px 0 0; opacity: 0.85; }
 .rf-note a { color: inherit; }
 .rf-done { margin: 14px 0 0; }
+.rf-upsell { font: 400 15px/1.5 var(--sans); margin: 14px 0 0; padding: 14px 16px; border-radius: 8px; background: rgba(255, 255, 255, 0.55); color: var(--band-ink); max-width: 520px; }
+.rf-page .rf-upsell { background: var(--surface); border: 1px solid var(--rule); color: var(--ink); }
+.rf-upsell a { font-weight: 700; color: inherit; }
+.rf-upsell-page { background: var(--surface); border: 1px solid var(--rule); border-left: 6px solid var(--band); color: var(--ink); max-width: none; margin: 24px 0; }
+.rf-upsell-page p { margin: 0 0 8px; }
 .rf-download, .rl-mid-btn { display: inline-flex; align-items: center; gap: 10px; font: 700 14px/1 var(--label); letter-spacing: 0.06em; text-transform: uppercase; padding: 16px 22px; border-radius: 6px; background: var(--band-ink); color: var(--band) !important; text-decoration: none; }
 .rf-download::before { content: '↓'; font-size: 16px; }
 .rf.is-done .rf-row { display: none; }

@@ -1,0 +1,274 @@
+---
+// Sales page for the paid career kit "Make the Jump" (US$7, sold as a Beehiiv digital product).
+// It is the follow-on to the free guide on /reports/classroom-to-instructional-design/ and is
+// offered after sign-up, in the welcome emails and from this page. Facts are copied from the kit.
+// Built on the report landing page pattern. Design: docs/design.md.
+import Base from '../../../layouts/Base.astro';
+import { KIT, COMPARE, PARTS, SAMPLE_TRANSLATE, SAMPLE_BULLET } from '../../../data/reports/teacher-career-kit';
+import { REPORT as FREE } from '../../../data/reports/classroom-to-instructional-design';
+
+const on = KIT.checkout !== '';
+const FAQ = [
+  { q: 'Is this a course?', a: 'No. It is a downloadable PDF: a short book by Jim Lounsbury, then a toolkit of nine parts, worksheets and templates you work through at your own pace. There are no videos, no cohort and no certificate.' },
+  { q: 'How is it different from the free guide?', a: 'The free guide shows you what employers want and why teachers fit. The kit is the toolkit for proving it: the 90-day plan, the CV and LinkedIn rewrites, portfolio blueprints, outreach scripts and interview answers. The table above sets out exactly what each includes.' },
+  { q: 'Does it cover Australia and New Zealand?', a: 'Yes. Pay, job titles and job boards are given for the US, Canada, Australia and New Zealand. The job-ad research it draws on is from the US, and the kit says so.' },
+  { q: 'Why US dollars?', a: 'Most of our readers are in the US and Canada. Your card provider converts the price to your currency at checkout.' },
+  { q: 'Can it guarantee me a job?', a: 'No, and you should be wary of anyone who promises one. The kit removes the guesswork so the hours you put in go into what hiring managers actually look at.' },
+];
+const jsonLd = [
+  {
+    '@context': 'https://schema.org', '@type': 'Product', name: `${KIT.title}: ${KIT.subtitle}`,
+    description: 'A career kit for teachers moving into instructional design: a 90-day plan, CV and LinkedIn rewrites, portfolio blueprints, outreach scripts and interview answers.',
+    brand: { '@type': 'Organization', name: 'The Learning Curve' },
+    offers: { '@type': 'Offer', price: '7.00', priceCurrency: 'USD', availability: on ? 'https://schema.org/InStock' : 'https://schema.org/PreOrder' },
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'FAQPage',
+    mainEntity: FAQ.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+const tick = (v: boolean | string) => (v === true ? 'Yes' : v === false ? '' : v);
+---
+<Base
+  title="Make the Jump: the teacher's career kit for instructional design"
+  description="A US$7 career kit for teachers moving into instructional design: a 90-day plan, CV and LinkedIn rewrites, portfolio blueprints, outreach scripts and interview answers."
+  ogImage={`/images/reports/${FREE.slug}/og.jpg`}
+  jsonLd={jsonLd}
+  current="resources"
+>
+  <div class="rl ck">
+    <!-- 1. Hero -->
+    <section class="band rl-hero" aria-labelledby="ck-h">
+      <div class="wrap rl-hero-grid">
+        <div class="rl-hero-copy">
+          <p class="kicker">The career kit for teachers · {KIT.researched}</p>
+          <h1 id="ck-h">Make the Jump</h1>
+          <p class="rl-stand">You already know teachers can do this work. Here's the toolkit to prove it: the words, the portfolio, the scripts and a 90-day plan that fits around a teaching load.</p>
+          <ul class="rl-ticks">
+            <li><b>Book One, The Jump</b>: a short, honest book on making the move, from someone who made it</li>
+            <li><b>A week-by-week 90-day plan</b>, from first job ad to first application</li>
+            <li><b>Your CV and LinkedIn, rewritten</b>: a 24-task translation bank, 12 bullet rewrites and a full sample CV</li>
+            <li><b>Three portfolio blueprints</b> built from material you already have</li>
+            <li><b>Scripts and answers</b>: outreach messages and 20 interview questions</li>
+          </ul>
+          <div id="buy" class="ck-buy">
+            {on
+              ? <a class="ck-btn" href={KIT.checkout} data-buy>Get the kit · {KIT.price}</a>
+              : <span class="ck-btn" aria-disabled="true">Coming soon</span>}
+            <p class="ck-note">Instant PDF download · {KIT.parts} parts and {KIT.templates} templates · Secure checkout with Stripe</p>
+          </div>
+        </div>
+        <div class="ck-cover-wrap" aria-hidden="true">
+          <div class="ck-cover">
+            <span class="ck-cover-kicker">The Learning Curve</span>
+            <span class="ck-cover-title">Make the Jump</span>
+            <span class="ck-cover-sub">The Teacher's Career Kit for Instructional Design</span>
+            <svg class="ck-cover-curve" viewBox="0 0 46 34"><path d="M3 31 C 12 31, 14 6, 43 4" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" /></svg>
+            <span class="ck-cover-foot">90-day plan · CV · Portfolio · Interviews</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <ul class="rl-trust">
+        <li>Every figure sourced</li>
+        <li>US, Canada, Australia and NZ</li>
+        <li>Checked {KIT.researched}</li>
+        <li>No hype, no job guarantees</li>
+      </ul>
+
+      <!-- 2. Book One -->
+      <section class="rl-sec" aria-labelledby="b1-h">
+        <div class="section-head"><h2 id="b1-h">Book One: The Jump</h2></div>
+        <div class="rl-profile ck-author">
+          <div class="rl-pull">
+            <p>“If someone who started out knowing almost nothing about learning design can end up running a university microcredential programme, a teacher can make this jump.”</p>
+            <span>Jim Lounsbury, Book One</span>
+          </div>
+          <div class="rl-lead">
+            <h3 class="rl-h3">From documentary maker to university microcredential manager.</h3>
+            <p>Jim Lounsbury made documentaries and factual television in more than 20 countries, for National Geographic, Stan and Universal Pictures. Then he lectured on film, moved into learning design, and now runs microcredentials at Avondale University. Book One is 21 short chapters on what that taught him: why teachers are closer than they think, why competence comes after the jump, and how to take it one step at a time.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Free guide vs kit -->
+      <section class="rl-sec" aria-labelledby="cmp-h">
+        <div class="section-head"><h2 id="cmp-h">The free guide, and what the kit adds</h2></div>
+        <div class="rl-lead">
+          <h3 class="rl-h3">The guide shows you can. The kit shows you how.</h3>
+          <p>If you've read <a href={`/reports/${FREE.slug}/`}>{FREE.title}</a>, you know employers want what teachers do. The kit is everything you need to make them see it.</p>
+        </div>
+        <div class="ck-table-wrap">
+          <table class="ck-table">
+            <thead><tr><th scope="col">What you get</th><th scope="col">Free guide</th><th scope="col">Career kit</th></tr></thead>
+            <tbody>
+              {COMPARE.map((r) => (
+                <tr>
+                  <th scope="row">{r.what}</th>
+                  <td class:list={[{ 'ck-yes': r.free === true }]}>{tick(r.free) || <span class="visually-hidden">No</span>}</td>
+                  <td class:list={[{ 'ck-yes': r.kit === true }]}>{tick(r.kit)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- 4. What's inside -->
+      <section class="rl-sec" aria-labelledby="in-h">
+        <div class="section-head"><h2 id="in-h">What's inside</h2></div>
+        <ol class="ck-parts">
+          {PARTS.map((p, i) => <li style={`--i:${i}`}><span class="rl-step-n">{String(p.n).padStart(2, '0')}</span><div><b>{p.title}</b><p>{p.body}</p></div></li>)}
+        </ol>
+        <p class="rl-small">Book Two, the toolkit. Plus five templates to copy: the 20-ad audit, a portfolio project brief, a case study, an application tracker and the outreach scripts.</p>
+      </section>
+
+      <!-- 5. A look inside -->
+      <section class="rl-sec" aria-labelledby="look-h">
+        <div class="section-head"><h2 id="look-h">A look inside</h2></div>
+        <div class="ck-samples">
+          <div class="rl-prompt">
+            <span>From the translation bank, Part 3</span>
+            <dl class="ck-dl">
+              {SAMPLE_TRANSLATE.map((t) => <div><dt>{t.did}</dt><dd>{t.says}</dd></div>)}
+            </dl>
+            <small>Three of 24 entries.</small>
+          </div>
+          <div class="rl-prompt">
+            <span>A CV bullet, before and after</span>
+            <p><s>{SAMPLE_BULLET.before}</s></p>
+            <p><mark>{SAMPLE_BULLET.after}</mark></p>
+            <small>One of 12 rewrites, plus a full sample CV.</small>
+          </div>
+          <div class="rl-prompt">
+            <span>A LinkedIn headline formula, Part 4</span>
+            <p>Educator moving into instructional design · E-learning · Assessment design · Articulate Rise</p>
+            <small>Avoid "aspiring". It tells a recruiter you are not ready yet.</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Who it's for -->
+      <section class="rl-sec" aria-labelledby="for-h">
+        <div class="section-head"><h2 id="for-h">Who it's for</h2></div>
+        <div class="ck-for">
+          <div>
+            <h3 class="rl-h3">For you if</h3>
+            <ul class="rl-ticks rl-ticks-ink">
+              <li>You teach primary, secondary, tertiary or vocational, or recently left</li>
+              <li>You're exploring a move, or already applying and hearing nothing back</li>
+              <li>You can find a few hours a week for the next three months</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="rl-h3">Not for you if</h3>
+            <ul class="ck-cross">
+              <li>You want a certificate or a taught course</li>
+              <li>You already work as an instructional designer</li>
+              <li>You're looking for a promise of a job</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- 7. Final call to action -->
+    <section class="band rl-final" aria-labelledby="final-h">
+      <div class="wrap rl-final-grid">
+        <div class="ck-cover ck-cover-sm" aria-hidden="true">
+          <span class="ck-cover-kicker">The Learning Curve</span>
+          <span class="ck-cover-title">Make the Jump</span>
+          <span class="ck-cover-sub">The Teacher's Career Kit for Instructional Design</span>
+        </div>
+        <div>
+          <h2 id="final-h">Get the career kit</h2>
+          <p>Book One, The Jump, then the toolkit: the 90-day plan, your CV and LinkedIn rewritten, three portfolio blueprints, the scripts and the interview answers. All for {KIT.price}.</p>
+          <div class="ck-buy">
+            {on
+              ? <a class="ck-btn" href={KIT.checkout} data-buy>Get the kit · {KIT.price}</a>
+              : <span class="ck-btn" aria-disabled="true">Coming soon</span>}
+            <p class="ck-note">Instant PDF download · Secure checkout with Stripe</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <section class="rl-about tg-faq" aria-labelledby="faq-h">
+        <h2 id="faq-h">Questions</h2>
+        {FAQ.map((f) => <details><summary>{f.q}</summary><p>{f.a}</p></details>)}
+      </section>
+      <section class="rl-about" aria-labelledby="about-h">
+        <h2 id="about-h">About the kit</h2>
+        <p>Written by The Learning Curve and checked in {KIT.researched}. Figures come from published job-ad studies (Wang et al., 2021; Weber et al., 2024), a hiring-manager survey (Peck, 2023), 2026 salary data from Payscale and Indeed, and Teamed's 2026 L&amp;D skills data. Every source is listed in the kit. The kit is general career information, not personal career advice.</p>
+        <p>Not ready to buy? Start with the free guide: <a href={`/reports/${FREE.slug}/`}>{FREE.title}</a> · <a href="/disclosure/">How we're funded</a></p>
+      </section>
+    </div>
+
+    {on && <a class="rl-sticky" href={KIT.checkout} data-sticky data-buy>Get the kit · {KIT.price}</a>}
+  </div>
+</Base>
+
+<style>
+  .ck-buy { margin-top: 4px; }
+  .ck-author { grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); align-items: center; margin-top: 16px; }
+  @media (max-width: 800px) { .ck-author { grid-template-columns: 1fr; } }
+  .ck-btn { display: inline-flex; align-items: center; font: 700 15px/1 var(--label); letter-spacing: 0.06em; text-transform: uppercase; padding: 18px 28px; border-radius: 999px; background: var(--band-ink); color: var(--band) !important; text-decoration: none; transition: transform 0.15s; }
+  .ck-btn:hover { transform: translateY(-1px); }
+  .ck-btn[aria-disabled='true'] { opacity: 0.6; cursor: default; transform: none; }
+  .ck-note { font: 400 13px/1.45 var(--sans); margin: 10px 0 0; opacity: 0.85; }
+
+  .ck-cover-wrap { display: flex; justify-content: center; }
+  .ck-cover { position: relative; display: flex; flex-direction: column; width: min(340px, 80%); aspect-ratio: 1 / 1.414; padding: 28px 26px; background: #16181d; color: #f7f4ee; border-radius: 3px; box-shadow: 0 22px 48px rgba(22, 24, 29, 0.35); transform: rotate(-2deg); }
+  .ck-cover-kicker { font: 700 10.5px/1 var(--label); letter-spacing: 0.12em; text-transform: uppercase; color: #f6c847; }
+  .ck-cover-title { font: 800 clamp(2.2rem, 4.2vw, 3.1rem)/1 var(--display); letter-spacing: -0.02em; margin: auto 0 12px; }
+  .ck-cover-sub { font: italic 400 1.05rem/1.35 var(--serif); color: #cfcbc3; max-width: 240px; }
+  .ck-cover-curve { width: 64px; color: #f6c847; margin: 22px 0 auto; }
+  .ck-cover-foot { font: 700 10px/1.3 var(--label); letter-spacing: 0.1em; text-transform: uppercase; color: #a39f98; border-top: 1px solid #3a3c42; padding-top: 12px; }
+  .ck-cover-sm { width: 200px; padding: 20px 18px; }
+  .ck-cover-sm .ck-cover-title { font-size: 1.8rem; margin-top: auto; }
+  .ck-cover-sm .ck-cover-sub { font-size: 0.9rem; margin-bottom: auto; }
+
+  .ck-table-wrap { overflow-x: auto; margin-top: 20px; }
+  .ck-table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; font: 400 15px/1.45 var(--sans); }
+  .ck-table th, .ck-table td { padding: 12px 16px; border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; }
+  .ck-table thead th { font: 700 11.5px/1.2 var(--label); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); border-bottom: 2px solid var(--rule-strong); }
+  .ck-table thead th:last-child { color: var(--ink); background: var(--band); }
+  .ck-table tbody th { font-weight: 400; color: var(--ink); }
+  .ck-table td { width: 120px; color: var(--muted); font-size: 13.5px; }
+  .ck-table td:last-child { background: color-mix(in srgb, var(--band) 14%, transparent); }
+  .ck-yes { color: var(--ink) !important; font-weight: 700; }
+  .ck-yes::before { content: '✓ '; }
+
+  .ck-parts { list-style: none; margin: 24px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
+  .ck-parts li { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 12px; background: var(--surface); border: 1px solid var(--rule); border-top: 4px solid var(--rule-strong); border-radius: 0 0 10px 10px; padding: 16px 18px; }
+  .ck-parts b { display: block; font: 800 1.1rem/1.2 var(--display); margin-bottom: 6px; }
+  .ck-parts p { font: 400 14px/1.5 var(--sans); color: var(--ink-2); margin: 0; }
+
+  .ck-samples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+  .ck-samples s { color: var(--muted); }
+  .ck-dl { margin: 10px 0; display: grid; gap: 10px; }
+  .ck-dl dt { font: 600 13.5px/1.35 var(--sans); color: var(--muted); }
+  .ck-dl dd { margin: 2px 0 0; font: 400 1.02rem/1.4 var(--serif); }
+
+  .ck-for { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; margin-top: 16px; }
+  .ck-cross { list-style: none; padding: 0; margin: 0; display: grid; gap: 9px; font: 400 15.5px/1.45 var(--sans); }
+  .ck-cross li { position: relative; padding-left: 28px; color: var(--ink-2); }
+  .ck-cross li::before { content: '×'; position: absolute; left: 3px; top: -3px; font: 700 20px/1 var(--sans); color: var(--muted); }
+
+  @media (max-width: 900px) { .ck-parts, .ck-samples { grid-template-columns: 1fr 1fr; } }
+  @media (max-width: 700px) {
+    .ck-parts, .ck-samples, .ck-for { grid-template-columns: 1fr; }
+    .ck-cover { width: 220px; }
+    .ck-table td { width: 84px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .ck-btn { transition: none; } }
+</style>
+
+<script>
+  // Count checkout clicks (site analytics), same hook the report forms use.
+  document.querySelectorAll<HTMLAnchorElement>('[data-buy]').forEach((a) =>
+    a.addEventListener('click', () => (window as any).tlcTrack?.('Career kit checkout click')));
+</script>
