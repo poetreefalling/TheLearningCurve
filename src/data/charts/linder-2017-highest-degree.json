@@ -1,0 +1,22 @@
+{
+  "title": "Nine in ten university instructional designers surveyed held a master's (64%) or a doctorate (26.4%)",
+  "subtitle": "Highest degree completed, 311 instructional designers working in US higher education, national survey, 2017",
+  "type": "bar",
+  "unit": "% of respondents",
+  "highlight": "Master's degree",
+  "series": [
+    { "label": "Bachelor's degree", "value": 1.6 },
+    { "label": "Some graduate coursework", "value": 3.9 },
+    { "label": "Master's degree", "value": 64.0 },
+    { "label": "Doctoral candidate", "value": 1.9 },
+    { "label": "Doctorate or JD", "value": 26.4 },
+    { "label": "Other terminal degree", "value": 1.9 }
+  ],
+  "yMax": 100,
+  "source": {
+    "authors": "Linder, K., & Dello Stritto, M. E.",
+    "year": 2017,
+    "url": "https://ecampus.oregonstate.edu/research/study/research-instructional-designers/research-instructional-designers-study.pdf",
+    "figureOrTable": "Table 19, p. 40"
+  }
+}
