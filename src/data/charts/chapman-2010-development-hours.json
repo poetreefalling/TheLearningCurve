@@ -1,0 +1,19 @@
+{
+  "title": "One finished hour of interactive e-learning averaged 184 development hours in Chapman's 2010 survey; classroom training averaged 43",
+  "subtitle": "Average development hours per finished hour of learning, with the reported range, by format. Self-reported by 249 organisations in 2010; Level 3 includes simulations and games",
+  "type": "dotRange",
+  "unit": "development hours per finished hour",
+  "highlight": "Level 2 e-learning",
+  "series": [
+    { "label": "Instructor-led training", "value": 43, "low": 22, "high": 82 },
+    { "label": "Level 1 e-learning", "value": 79, "low": 49, "high": 125 },
+    { "label": "Level 2 e-learning", "value": 184, "low": 127, "high": 267 },
+    { "label": "Level 3 e-learning", "value": 490, "low": 217, "high": 716 }
+  ],
+  "source": {
+    "authors": "Chapman, B.",
+    "year": 2010,
+    "url": "https://www.slideshare.net/slideshow/how-long-does-it-take-to-create-learning/5198860",
+    "figureOrTable": "Slides 5–6 (ILT), 11–12 (Level 1), 17–18 (Level 2), 23–24 (Level 3)"
+  }
+}
