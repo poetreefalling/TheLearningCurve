@@ -143,8 +143,8 @@ don't use a queue row.
 | 77 | Is Instructional Design a Good Career? | is instructional design a good career | 50 · 28 | guide | todo |
 | 78 | Instructional Design Job Descriptions, Decoded | instructional design job description | 50 · 27 | guide | todo |
 | 79 | Thinkific Course Examples Worth Studying | thinkific courses examples | 30 · 23 | guide | todo |
-| 80 | Freelance Instructional Design: Finding Your First Clients | freelance instructional design | 70 · 25 | guide | todo |
-| 81 | Tech-Industry Microcredentials: AWS and the Latest Moves | aws microcredentials | 140 · 30 | trends | todo |
+| 80 | Freelance Instructional Design: Finding Your First Clients | freelance instructional design | 70 · 25 | guide | blocked: duplicate of /guides/instructional-design-contract-work/ (targets "freelance instructional design" and "freelance instructional design work" as secondary keywords); Jim to decide whether a client-finding angle deserves its own keyword |
+| 81 | Tech-Industry Microcredentials: AWS and the Latest Moves (published as "AWS Microcredentials: You Either Fix the Problem or You Don't") | aws microcredentials (secondary: what is aws microcredentials 10 · 5, are aws microcredentials free 0 · 4, are aws microcredentials worth it 0 · 4; AU 20 · 19; checked 6 Dec 2026). Angle: AWS's ten free lab-based microcredentials and the 29 November Forward Deployed Engineering Competency built on its new FDE credentials, against Sackett et al.'s revised validity estimates (job knowledge 0.40, work samples 0.33) and the Athey & Palikot Coursera trial | 140 · 30 | trends | in PR (Wed 9 Dec 00:00; taken because row 76 is a comparison without testing notes, rows 77–79 are in PRs #275, #277 and #278, and row 80 is a duplicate) |
 | 82 | Instructional Design Strategies That Hold Up in the Research | instructional design strategies | 50 · 26 | guide | todo |
 | 83 | LearnWorlds Alternatives | learnworlds alternative | 40 · 10 | comparison | todo |
 | 84 | Digital Promise Microcredentials: What's New | digital promise microcredentials | 140 · 29 | trends | todo |
