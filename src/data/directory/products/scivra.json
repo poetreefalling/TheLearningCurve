@@ -117,5 +117,12 @@
       "field": "integrations",
       "note": "None stated; no teacher or school features described."
     }
-  ]
+  ],
+  "media": {
+    "logo": {
+      "src": "/images/directory/scivra/logo.webp",
+      "alt": "Scivra logo",
+      "source": "https://scivra.com/"
+    }
+  }
 }
