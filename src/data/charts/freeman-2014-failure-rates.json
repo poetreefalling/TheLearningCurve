@@ -1,0 +1,19 @@
+{
+  "title": "A third of students failed lecture courses; with active learning it was about a fifth",
+  "subtitle": "Average failure rate in undergraduate science, engineering and maths courses, across the 67 studies reporting failure rates",
+  "type": "bar",
+  "unit": "% of students failing",
+  "highlight": "Active learning",
+  "series": [
+    { "label": "Traditional lecturing", "value": 33.8 },
+    { "label": "Active learning", "value": 21.8 }
+  ],
+  "yMax": 40,
+  "source": {
+    "authors": "Freeman, S., et al.",
+    "year": 2014,
+    "doi": "10.1073/pnas.1319030111",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4060654/",
+    "figureOrTable": "Results text, with Figure 1"
+  }
+}
