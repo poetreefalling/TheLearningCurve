@@ -1,0 +1,128 @@
+{
+  "name": "Scivra",
+  "vendor": "scivra",
+  "category": "video-interactive",
+  "secondaryCategories": [],
+  "website": "https://scivra.com/",
+  "summary": "Browser-based 3D science labs for high-school students, covering physics, chemistry, biology, Earth and environmental science. Each lab moves from a prediction to running the experiment to a claim backed by the student's own readings. Ten labs are free without an account.",
+  "primaryMarket": {
+    "value": [
+      "schools"
+    ],
+    "source": "https://scivra.com/about",
+    "checked": "2026-12-06",
+    "origin": "vendor-supplied"
+  },
+  "useCases": {
+    "value": [
+      "Running school science experiments in a browser when a real lab isn't available",
+      "Practising prediction, measurement and evidence-based claims",
+      "Independent study at home, with parents able to review the student's records"
+    ],
+    "source": "https://scivra.com/about",
+    "checked": "2026-12-06",
+    "origin": "vendor-supplied"
+  },
+  "keyFeatures": {
+    "value": [
+      "112 labs: 32 physics, 23 chemistry, 26 biology, 19 Earth science, 12 environmental science",
+      "Same three steps in every lab: predict, run the experiment, write a claim from the evidence",
+      "Notebook that fills in as the student measures",
+      "Runs in a current browser on laptops, tablets and phones, with nothing to install",
+      "11 interface languages, including Simplified Chinese, Japanese, Korean, Spanish, French, Arabic and Urdu",
+      "Lab work is stored in the student's own browser, not on Scivra's servers"
+    ],
+    "source": "https://scivra.com/",
+    "checked": "2026-12-06",
+    "origin": "vendor-supplied"
+  },
+  "pricing": {
+    "value": {
+      "public": true,
+      "from": "Free (10 labs, no account); Labs plan $7.99 a month",
+      "notes": "Pricing page, 6 Dec 2026: Free plan with 10 labs (two per subject) and 2 permanent Free Lab Passes after sign-up; Labs $7.99 a month or $34.90 a year; Lifetime $99.90 one-time. Prices are shown in $ without naming the currency. Up to 4 devices signed in at once; 7-day first-purchase refund. No school or teacher plans listed."
+    },
+    "source": "https://scivra.com/pricing",
+    "checked": "2026-12-06",
+    "origin": "verified"
+  },
+  "pricingModel": {
+    "value": {
+      "basis": "flat",
+      "freeTier": true
+    },
+    "source": "https://scivra.com/pricing",
+    "checked": "2026-12-06",
+    "origin": "verified"
+  },
+  "deployment": {
+    "value": [
+      "cloud"
+    ],
+    "source": "https://scivra.com/privacy",
+    "checked": "2026-12-06",
+    "origin": "vendor-supplied"
+  },
+  "dataPrivacy": {
+    "value": {
+      "dataResidency": [],
+      "notes": "Privacy policy (updated 17 Nov 2026): Cloudflare hosts the site and database; regions not named. Predictions, notebooks, answers and scores stay in the student's browser. Accounts from age 13; under-18 purchases need a parent or guardian's agreement. Payments by Stripe. Cookie-free Cloudflare Web Analytics on public and account pages, none on lab pages. Rights described for California, other US states and Canada; GDPR not mentioned."
+    },
+    "source": "https://scivra.com/privacy",
+    "checked": "2026-12-06",
+    "origin": "vendor-supplied"
+  },
+  "geographicAvailability": {
+    "value": [
+      "Worldwide"
+    ],
+    "source": "https://scivra.com/",
+    "checked": "2026-12-06",
+    "origin": "estimated"
+  },
+  "alternatives": [
+    "labster",
+    "voltlab"
+  ],
+  "evidence": [],
+  "commercialRelationship": {
+    "kind": "none"
+  },
+  "status": "active",
+  "lastVerified": "2026-12-06",
+  "draft": false,
+  "researchTasks": [
+    "Accepted from /submit (25 Nov 2026). Reviewer access: the 10 free labs need no account, so Jim can try them; it stays profiled, not evaluated, until tested. The vendor notes the course-platform review method doesn't fit a lab product.",
+    "Ask: which curriculum standards the labs map to (NGSS, AP, IB, GCSE), whether teachers or schools can assign labs and see results, LMS or Google Classroom integration, accessibility, data-storage regions and GDPR, which of the 11 languages are free, and confirm prices are in US dollars.",
+    "The homepage says '10 of them free' next to the language list; unclear whether that means labs or languages. Confirm."
+  ],
+  "dataGaps": [
+    {
+      "field": "standards",
+      "note": "No LTI, SCORM or classroom integrations stated."
+    },
+    {
+      "field": "accessibility",
+      "note": "No accessibility statement found."
+    },
+    {
+      "field": "security",
+      "note": "No certifications stated."
+    },
+    {
+      "field": "data residency",
+      "note": "Cloudflare hosting; regions not named."
+    },
+    {
+      "field": "integrations",
+      "note": "None stated; no teacher or school features described."
+    }
+  ],
+  "media": {
+    "logo": {
+      "src": "/images/directory/scivra/logo.webp",
+      "alt": "Scivra logo",
+      "source": "https://scivra.com/"
+    }
+  }
+}
