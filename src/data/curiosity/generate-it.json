@@ -1,0 +1,25 @@
+{
+  "title": "Reading it isn't enough. Fill the gap",
+  "series": "Memory Lab",
+  "published": "2026-12-12T12:00:00+11:00",
+  "teaser": "A review of 86 studies found that words people produced themselves were remembered better than words they simply read.",
+  "slides": [
+    {
+      "alt": "Reel cover: Memory Lab. Reading it isn't enough. Fill the gap."
+    }
+  ],
+  "body": [
+    "Reading it isn't enough. Make your brain fill the gap.",
+    "It's called the generation effect. Read the pair cold, hot and you'll remember it. Be shown cold and produce the opposite yourself, and you'll remember it better.",
+    "Bertsch and colleagues combined 445 results from 86 studies. Generating beat reading, with, in their words, a benefit of almost half a standard deviation of generation over reading.",
+    "Cover the answer and produce it yourself. Send this to someone highlighting a textbook."
+  ],
+  "forDesigners": "Turn some read-only moments into produce-it moments: gap-fills, predict the next step, write the opposite. A few seconds of effort pays off.",
+  "sources": [
+    {
+      "label": "Bertsch, S., Pesta, B.J., Wiscott, R. & McDaniel, M.A. (2007). The generation effect: A meta-analytic review. Memory & Cognition, 35(2), 201–210, p. 201.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17645161/"
+    }
+  ],
+  "related": []
+}

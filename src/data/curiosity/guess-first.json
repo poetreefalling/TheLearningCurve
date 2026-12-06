@@ -1,0 +1,25 @@
+{
+  "title": "Guess before you learn. Even if you're wrong",
+  "series": "Memory Lab",
+  "published": "2026-12-10T12:00:00+11:00",
+  "teaser": "Students who answered questions before reading got 95% of them wrong, then beat the students who simply read for longer: 75% to 56%.",
+  "slides": [
+    {
+      "alt": "Reel cover: Memory Lab. Guess before you learn. Even if you're wrong."
+    }
+  ],
+  "body": [
+    "Guess before you learn, even if you get it wrong.",
+    "Richland, Kornell and Kao gave university students 10 minutes with a text about colour blindness caused by brain damage. One group answered five questions about it first (2 minutes), then read for 8 minutes. The other group read for the full 10 minutes.",
+    "The guessers got about 95% of those first questions wrong. But on the final test they scored 75% on those questions, against 56% for the students who had just read. That counted only the questions each guesser had got wrong at first.",
+    "Send this to someone who hates pop quizzes."
+  ],
+  "forDesigners": "Open a topic with a few questions learners can't answer yet. Tell them wrong guesses are expected, then teach the answers.",
+  "sources": [
+    {
+      "label": "Richland, L.E., Kornell, N. & Kao, L.S. (2009). The pretesting effect: Do unsuccessful retrieval attempts enhance learning? Journal of Experimental Psychology: Applied, 15(3), 243–257, Experiment 1, pp. 245–246.",
+      "url": "https://doi.org/10.1037/a0016496"
+    }
+  ],
+  "related": []
+}

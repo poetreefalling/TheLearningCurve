@@ -1,0 +1,25 @@
+{
+  "title": "You've seen it thousands of times. Can you draw it?",
+  "series": "Brain Glitch",
+  "published": "2026-12-08T12:00:00+11:00",
+  "teaser": "In 1979, 20 American adults drew a penny from memory. The median person got 3 of its 8 features right and in the right place.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. You've seen it thousands of times. Can you draw it?"
+    }
+  ],
+  "body": [
+    "You've handled thousands of coins. Could you draw one from memory?",
+    "In 1979, psychologists Nickerson and Adams asked 20 American adults to draw a US penny. The coin has eight key features: the head, IN GOD WE TRUST, LIBERTY and the date on one side; the building, UNITED STATES OF AMERICA, E PLURIBUS UNUM and ONE CENT on the other. The median person recalled and placed just three of them correctly. Only one got all eight: an active penny collector.",
+    "Recognition wasn't much better. Shown 15 drawings of a penny, only 15 of 36 people picked the real one.",
+    "Seeing something often isn't the same as learning it. Send this to someone, and make them draw a coin first."
+  ],
+  "forDesigners": "Exposure isn't learning. If learners need to remember the details, ask them to recall or draw them, not just look again.",
+  "sources": [
+    {
+      "label": "Nickerson, R.S. & Adams, M.J. (1979). Long-term memory for a common object. Cognitive Psychology, 11, 287–307, pp. 288–300.",
+      "url": "https://www.gwern.net/doc/psychology/cognitive-bias/illusion-of-depth/1979-nickerson.pdf"
+    }
+  ],
+  "related": []
+}

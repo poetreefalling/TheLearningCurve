@@ -1,0 +1,74 @@
+<!doctype html><html><head><meta charset="utf-8"><style><!--FONTS-->*{box-sizing:border-box} body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Newsreader,serif}
+.sc{position:absolute;inset:0;padding:240px 150px 0 96px;display:flex;flex-direction:column;opacity:0}
+.disp{font-family:Fraunces,serif;font-weight:800;letter-spacing:-.025em;font-variation-settings:'opsz' 144;line-height:1}
+.lab{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.12em;font-size:30px}
+.ui{font-family:Inter,sans-serif}
+.num{font-family:Fraunces,serif;font-weight:900;letter-spacing:-.05em;line-height:.85;font-variation-settings:'opsz' 144;color:#f6c847}
+.src{position:absolute;left:96px;bottom:400px;font-family:Inter,sans-serif;font-size:28px;color:#6a6660;line-height:1.4;right:150px}
+.grid{background:#f7f4ee;background-image:linear-gradient(#e3ded4 2px,transparent 2px),linear-gradient(90deg,#e3ded4 2px,transparent 2px);background-size:90px 90px}
+mark{background:linear-gradient(#f6c847,#f6c847) no-repeat 0 60%/0% 92%;color:inherit;padding:0 .06em}
+.mid{justify-content:center;padding-bottom:300px}
+.ink{background:#16181d;color:#f7f4ee}
+.ink .src{color:#a39f98}
+.mari{background:#f6c847;color:#16181d}
+.q{font-family:Newsreader,serif;font-style:italic;font-size:64px;line-height:1.25}
+
+</style></head><body>
+
+<div id="s1" class="sc mid ink">
+ <div class="lab" style="color:#f6c847;margin-bottom:40px" data-at="0" data-dist="30">BRAIN GLITCH</div>
+ <div class="disp" data-at="0.1" style="font-size:120px;line-height:1">The mistakes you&rsquo;re surest of</div>
+ <div class="disp" data-at="1.2" style="font-size:120px;line-height:1;margin-top:30px;color:#f6c847">are the easiest to fix.</div>
+</div>
+<div id="s2" class="sc grid" style="color:#16181d">
+ <div class="lab" style="color:#c0391b" data-at="0" data-dist="30">A QUESTION FROM THE STUDY</div>
+ <div class="disp" data-at="0.15" style="font-size:88px;margin-top:30px;line-height:1.05">What igneous rock makes up the bulk of Devils Tower?</div>
+ <div class="ui" data-at="1.2" style="font-size:40px;margin-top:60px;font-weight:600">How sure are you?</div>
+ <div data-at="1.4" style="margin-top:30px;position:relative;width:800px;height:120px">
+  <div style="position:absolute;top:50px;left:0;right:0;height:10px;background:#16181d"></div>
+  <div id="knob" style="position:absolute;top:22px;left:370px;width:66px;height:66px;border-radius:50%;background:#c0391b"></div>
+  <div class="ui" style="position:absolute;top:96px;left:0;font-size:26px">sure incorrect</div><div class="ui" style="position:absolute;top:96px;right:0;font-size:26px">sure correct</div>
+ </div>
+</div>
+<div id="s3" class="sc mid ink">
+ <div class="lab" style="color:#f6c847" data-at="0" data-dist="30">THEN THEY SAW THE ANSWER</div>
+ <div class="num" data-at="0.2" style="font-size:250px;margin-top:40px;letter-spacing:-.04em">Basalt.</div>
+</div>
+<div id="s4" class="sc grid mid" style="color:#16181d">
+ <div class="lab" style="color:#c0391b" data-at="0" data-dist="30">TESTED AGAIN LATER</div>
+ <div class="q" data-at="0.2" style="margin-top:34px">&ldquo;Questions on which people had made <mark data-mark="1.4">high confidence errors were more (not less) likely to be answered correctly</mark> at retest&rdquo;</div>
+ <div class="src" data-at="0.6" data-dist="20">Butterfield &amp; Metcalfe (2006), <i>Metacognition and Learning</i> 1, p. 71</div>
+</div>
+<div id="s5" class="sc mid mari">
+ <div class="disp" data-at="0" style="font-size:132px;line-height:.98">Commit to an answer. Then check.</div>
+ <div class="ui" data-at="0.9" style="font-size:46px;font-weight:600;margin-top:70px;line-height:1.3">Send this to the friend<br>who&rsquo;s always sure.</div>
+ <div class="wmk" data-at="1.8" style="position:absolute;left:96px;bottom:400px;display:flex;align-items:flex-end;gap:8px;font-family:Fraunces,serif;font-weight:900;font-size:56px;letter-spacing:-.02em;font-variation-settings:'opsz' 144;padding-top:22px">
+  <span style="position:absolute;left:34px;top:0;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:15px;letter-spacing:.41em;font-variation-settings:normal">THE</span>
+  <span>Learning</span><svg width="52" height="39" viewBox="0 0 46 34" style="margin-bottom:4px"><path d="M3 31 C 12 31, 14 6, 43 4" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg><span>Curve</span>
+ </div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,s,d)=>cl((t-s)/d);
+const out=x=>1-Math.pow(1-x,3); const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const SC=[{"name": "s1", "start": 0.0, "end": 3.2}, {"name": "s2", "start": 3.2, "end": 8.2}, {"name": "s3", "start": 8.2, "end": 11.8}, {"name": "s4", "start": 11.8, "end": 17.0}, {"name": "s5", "start": 17.0, "end": 20.8}];
+// Every element with data-at="<seconds into scene>" rises in; data-mark="<s>" sweeps a highlighter.
+window.renderAt=function(t){
+ let cur=SC.length-1; for(let i=0;i<SC.length;i++){ if(t<SC[i].end){cur=i;break;} }
+ SC.forEach((s,i)=>{ $(s.name).style.opacity = i===cur?1:0; });
+ const s=SC[cur], u=t-s.start, el=$(s.name);
+ el.querySelectorAll('[data-at]').forEach(e=>{ const a=+e.dataset.at, d=+(e.dataset.d||.45), dist=+(e.dataset.dist||50);
+   const k=out(p(u,a,d)); e.style.opacity=k; e.style.transform=`translateY(${(1-k)*dist}px)`; });
+ el.querySelectorAll('[data-mark]').forEach(e=>{ const k=out(p(u,+e.dataset.mark,.5)); e.style.backgroundSize=(k*100)+'% 92%';
+   if(e.dataset.dark) e.style.color = k>0.55?'#16181d':'#f7f4ee'; });
+ if(window.custom) window.custom(s.name,u,t);
+};
+</script>
+<script>
+window.custom=function(n,u){
+
+ if(n==='s2'){ $('knob').style.left=(370+364*io(p(u,2.0,1.2)))+'px'; }
+
+};
+</script></body></html>

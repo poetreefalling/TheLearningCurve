@@ -1,0 +1,25 @@
+{
+  "title": "Pen or keyboard? Your brain can tell the difference",
+  "series": "Ripped from the research",
+  "published": "2026-12-12T12:00:00+11:00",
+  "teaser": "A 2024 EEG study recorded 36 students writing words by hand and typing them. Handwriting produced far more elaborate brain connectivity patterns.",
+  "slides": [
+    {
+      "alt": "A torn page with the title and abstract of Van der Weel and Van der Meer (2024), Handwriting but not typewriting leads to widespread brain connectivity, with the sentence 'When writing by hand, brain connectivity patterns were far more elaborate than when typewriting on a keyboard' marked in yellow highlighter. Below: Pen or keyboard? Your brain can tell the difference."
+    }
+  ],
+  "body": [
+    "Pen or keyboard? Your brain can tell the difference.",
+    "Ruud Van der Weel and Audrey Van der Meer at the Norwegian University of Science and Technology recorded brain activity with a 256-sensor EEG cap while university students wrote words by hand with a digital pen and typed them on a keyboard. Data from 36 of the 40 students who took part were analysed.",
+    "In their words: when writing by hand, brain connectivity patterns were far more elaborate than when typewriting on a keyboard. The authors point to earlier research linking these patterns to memory and learning.",
+    "One thing it didn't measure: test scores. This study is about what the brain does while writing, not about who remembered more afterwards."
+  ],
+  "forDesigners": "Keep some handwriting in the mix, especially for notes and first drafts. The evidence here is about brain activity, so don't oversell it as a test-score boost.",
+  "sources": [
+    {
+      "label": "Van der Weel, F.R. & Van der Meer, A.L.H. (2024). Handwriting but not typewriting leads to widespread brain connectivity: a high-density EEG study with implications for the classroom. Frontiers in Psychology, 14, 1219945. Title and abstract reproduced under the article's Creative Commons Attribution licence.",
+      "url": "https://doi.org/10.3389/fpsyg.2023.1219945"
+    }
+  ],
+  "related": []
+}

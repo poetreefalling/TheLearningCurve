@@ -1,0 +1,25 @@
+{
+  "title": "The mistakes you're surest of are the easiest to fix",
+  "series": "Brain Glitch",
+  "published": "2026-12-11T12:00:00+11:00",
+  "teaser": "People answered trivia questions and rated their confidence. The answers they'd been surest of, and got wrong, were the ones they most often fixed.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Sure you're right? Then your mistake is easier to fix."
+    }
+  ],
+  "body": [
+    "The mistakes you're surest of are the easiest to fix.",
+    "In studies by Butterfield and Metcalfe, people answered general-knowledge questions, such as which igneous rock makes up the bulk of Devils Tower, rated how sure they were, then saw the correct answer (basalt).",
+    "Tested again later, the confident mistakes were the ones that got fixed. In the authors' words, questions on which people had made high confidence errors were more (not less) likely to be answered correctly at retest. Their explanation is that a confident error grabs more attention when it's corrected.",
+    "Commit to an answer, then check. Send this to the friend who's always sure."
+  ],
+  "forDesigners": "Ask learners to commit to an answer and rate their confidence before you show feedback. Confident errors are a teaching moment, not a failure.",
+  "sources": [
+    {
+      "label": "Butterfield, B. & Metcalfe, J. (2006). The correction of errors committed with high confidence. Metacognition and Learning, 1, 69–84, pp. 71, 75–76.",
+      "url": "https://doi.org/10.1007/s11409-006-6894-z"
+    }
+  ],
+  "related": []
+}

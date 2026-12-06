@@ -1,0 +1,44 @@
+{
+  "title": "Practice that feels worse can work better",
+  "series": "Memory Lab",
+  "published": "2026-12-10T12:00:00+11:00",
+  "teaser": "Students who shuffled their maths problems did worse during practice, then scored 63% to the blockers' 20% a week later.",
+  "slides": [
+    {
+      "alt": "Memory Lab No. 03 cover: Practice that feels worse can work better. What happened a week later when students shuffled their maths problems instead of doing them in blocks."
+    },
+    {
+      "alt": "The experiment: 18 students, four shapes, two ways to practise. Students learned to find the volume of a wedge, a spherical cone, a spheroid and a half cone. Coloured tiles show blocked practice (all of one shape, then the next) and mixed practice (the same problems, shuffled)."
+    },
+    {
+      "alt": "During practice, blocking looked like the clear winner: blocked practice 89% correct, mixed practice 60%. Rohrer and Taylor (2007), Experiment 2, page 492."
+    },
+    {
+      "alt": "One week later, the test: mixed practice 63% correct, blocked practice 20%. The students who had struggled more during practice scored about three times higher. Rohrer and Taylor (2007), Experiment 2, page 492, Figure 4."
+    },
+    {
+      "alt": "Why mixing helps: blocks tell you which method to use; mixing makes you work it out. Quote: students learn to pair each kind of problem with the appropriate procedure. Yet most textbooks block practice problems by topic."
+    },
+    {
+      "alt": "Try it tonight, our suggestion: shuffle the deck. 1, pick three kinds of problem you've already learned. 2, do one of each, then repeat in a new order. 3, expect it to feel harder; that's not a sign it isn't working."
+    },
+    {
+      "alt": "For teachers and designers: once each type has been taught, mix problem types in practice sets. Lower practice scores are not the warning sign they look like. Save this for your next practice set."
+    }
+  ],
+  "body": [
+    "Practice that feels worse can work better.",
+    "Rohrer and Taylor taught 18 university students to find the volume of four solids: a wedge, a spherical cone, a spheroid and a half cone. Some did their practice problems in blocks, all of one shape before moving to the next. Others got the same kinds of problems shuffled together.",
+    "During practice, the blockers looked far better: 89% correct against 60%. A week later, the test flipped it. The mixers scored 63%; the blockers 20%.",
+    "The authors' explanation: when problems are mixed, students learn to pair each kind of problem with the right procedure. Blocks hand you the method before you start. Most maths textbooks still block practice by topic.",
+    "Save this for your next practice set."
+  ],
+  "forDesigners": "Once each type has been taught, mix problem types in practice sets. Lower practice scores are not the warning sign they look like.",
+  "sources": [
+    {
+      "label": "Rohrer, D. & Taylor, K. (2007). The shuffling of mathematics problems improves learning. Instructional Science, 35, 481–498, pp. 484–485, 490–493.",
+      "url": "https://doi.org/10.1007/s11251-007-9015-8"
+    }
+  ],
+  "related": []
+}
