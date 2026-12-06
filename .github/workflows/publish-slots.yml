@@ -1,10 +1,18 @@
-# Rebuilds the live site at each publishing slot (12:00 and 00:00 Sydney time), so
-# future-dated articles go live on time. Two of the four runs line up with the slots in
-# summer (AEDT, UTC+11) and the other two in winter (AEST, UTC+10); the extra builds are harmless.
+# Rebuilds the live site so future-dated articles go live on time.
+#
+# Articles publish once a day at a random time between 10:00 and 11:00 Sydney time. The first
+# schedule checks every 10 minutes from 23:00 to 01:59 UTC (10:00–12:59 AEDT, 09:00–11:59 AEST)
+# and triggers a build only when a non-draft article's `published` time passed in the last
+# 20 minutes, so a run that GitHub delays a little still catches it.
+#
+# The second schedule rebuilds at 00:00 and 12:00 Sydney (two of the four runs line up in summer,
+# AEDT, and the other two in winter, AEST). That switches ad campaigns on and off, publishes
+# articles from before the daily cadence, and catches any article a delayed check missed.
 name: Publish scheduled articles
 
 on:
   schedule:
+    - cron: '*/10 23,0,1 * * *'
     - cron: '1 1,2,13,14 * * *'
   workflow_dispatch:
 
@@ -12,7 +20,37 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     steps:
+      - name: Check out the articles
+        if: github.event.schedule == '*/10 23,0,1 * * *'
+        uses: actions/checkout@v4
+        with:
+          sparse-checkout: src/content/articles
+
+      - name: Is an article due?
+        id: due
+        env:
+          WINDOW_CHECK: ${{ github.event.schedule == '*/10 23,0,1 * * *' }}
+        run: |
+          if [ "$WINDOW_CHECK" != "true" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          node --input-type=module -e '
+            import fs from "node:fs";
+            import path from "node:path";
+            const now = Date.now(), since = now - 20 * 60 * 1000;
+            const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+              e.isDirectory() ? walk(path.join(d, e.name)) : e.name.endsWith(".mdx") ? [path.join(d, e.name)] : []);
+            const due = walk("src/content/articles").filter((f) => {
+              const fm = fs.readFileSync(f, "utf8").split(/^---\s*$/m)[1] ?? "";
+              if (/^draft:\s*true\b/m.test(fm)) return false;
+              const m = fm.match(/^published:\s*["\x27]?([^"\x27\s#]+)/m);
+              const t = m ? Date.parse(m[1]) : NaN;
+              return t > since && t <= now;
+            });
+            console.log(due.length ? `Due: ${due.join(", ")}` : "No article due.");
+            fs.appendFileSync(process.env.GITHUB_OUTPUT, `go=${due.length > 0}\n`);
+          '
+
       - name: Trigger Cloudflare Pages build
+        if: steps.due.outputs.go == 'true'
         env:
           HOOK: ${{ secrets.CF_DEPLOY_HOOK }}
         run: |

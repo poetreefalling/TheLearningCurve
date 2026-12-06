@@ -269,10 +269,13 @@ Plus:
 
 ## 8. Scheduled publishing
 
-Articles publish at 12:00 and 00:00 Sydney time. Because the site is static, add a GitHub
-Actions workflow that triggers the Cloudflare Pages deploy hook at 01:00, 02:00, 13:00 and
-14:00 UTC every day. Two of those four line up with the slots in summer (AEDT) and the other
-two in winter (AEST); the extra builds are harmless because future-dated posts stay hidden.
+Articles publish once a day at a random time between 10:00 and 11:00 Sydney time (before
+10 December 2026, at 12:00 and 00:00). Because the site is static, a GitHub Actions workflow
+(`.github/workflows/publish-slots.yml`) checks every 10 minutes from 23:00 to 01:59 UTC, which
+covers the window in both AEDT and AEST, and triggers the Cloudflare Pages deploy hook only when a
+non-draft article's `published` time has just passed. It also rebuilds at 01:01, 02:01, 13:01 and
+14:01 UTC (00:00 and 12:00 Sydney in summer and winter) for ad campaigns and older slots; those
+builds also catch any article a delayed check missed.
 Read the deploy hook URL from the repository secret `CF_DEPLOY_HOOK`.
 
 ## 9. Newsletter
