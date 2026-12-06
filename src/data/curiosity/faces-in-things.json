@@ -1,0 +1,25 @@
+{
+  "title": "Why does that power point look shocked?",
+  "series": "Brain Glitch",
+  "published": "2026-12-13T12:00:00+11:00",
+  "teaser": "Seeing faces in objects is called face pareidolia. Brain recordings show the brain treats them like real faces at first, then within about 250 ms like ordinary objects.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. A drawing of an Australian power point whose slots look like a shocked face. Why does it look shocked? Blame your face detector."
+    }
+  ],
+  "body": [
+    "Why does that power point look shocked?",
+    "Seeing faces in things that don't have them is called face pareidolia. Wardle and colleagues recorded the brain activity of 22 people with MEG as they looked at objects with illusory faces, such as bell peppers, a backpack or a coffee cup, alongside matched objects and real faces.",
+    "At first, the brain represented the illusory faces more like real faces than like the matched objects. Then, in the authors' words, within about 250 ms the representation transforms, and they become equivalent to ordinary objects.",
+    "Send this to someone whose toaster judges them."
+  ],
+  "forDesigners": "Faces grab attention fast, even fake ones. Use faces in visuals on purpose, and leave them out where they would pull eyes from the content.",
+  "sources": [
+    {
+      "label": "Wardle, S.G., Taubert, J., Teichmann, L. & Baker, C.I. (2020). Rapid and dynamic processing of face pareidolia in the human brain. Nature Communications, 11, 4518. CC BY 4.0.",
+      "url": "https://doi.org/10.1038/s41467-020-18325-8"
+    }
+  ],
+  "related": []
+}

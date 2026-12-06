@@ -1,0 +1,41 @@
+{
+  "title": "You have five seconds. Estimate 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1",
+  "series": "Can You Solve It?",
+  "published": "2026-12-14T12:00:00+11:00",
+  "teaser": "Two groups of students had five seconds to estimate the same product, written in opposite orders. Both guessed far too low, and the order changed their answers.",
+  "slides": [
+    {
+      "alt": "Puzzle: Can You Solve It? No. 04. You have five seconds. Estimate the answer: 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1. No calculator. Comment your guess before you swipe."
+    },
+    {
+      "alt": "The twist: another group saw it the other way round, 1 × 2 × 3 × 4 × 5 × 6 × 7 × 8. Same numbers, same answer. Did they guess the same? Both groups were high school students with five seconds."
+    },
+    {
+      "alt": "The answer: 40,320. Both rows multiply to the same number."
+    },
+    {
+      "alt": "What people guessed, bars to scale: those who started with 8 × 7 × 6 gave a median guess of 2,250; those who started with 1 × 2 × 3 gave 512; the real answer is 40,320. Tversky and Kahneman (1974), Science, page 1128."
+    },
+    {
+      "alt": "Why your brain slips: the first few numbers become an anchor. People may perform a few steps of computation and estimate the product by extrapolation or adjustment. Quote: Because adjustments are typically insufficient, this procedure should lead to underestimation."
+    },
+    {
+      "alt": "For teachers and designers: the first number learners see pulls every estimate after it. Ask for their own estimate before you show a figure. Tag a friend and see how close they get in five seconds."
+    }
+  ],
+  "body": [
+    "You have five seconds. Estimate 8 × 7 × 6 × 5 × 4 × 3 × 2 × 1. No calculator.",
+    "The answer is 40,320.",
+    "Amos Tversky and Daniel Kahneman gave this to two groups of high school students, one with the numbers going down and one with them going up (1 × 2 × 3…). The median guess from the 8-first group was 2,250. From the 1-first group: 512. Both were far too low.",
+    "Their explanation: in five seconds you do a few steps of the sum and adjust from there, and adjustments are typically too small. Start with 8 × 7 × 6 and the anchor is high; start with 1 × 2 × 3 and it's tiny. They called it anchoring.",
+    "Tag a friend and see how close they get in five seconds."
+  ],
+  "forDesigners": "The first number learners see pulls every estimate after it. Ask for their own estimate before you show a figure.",
+  "sources": [
+    {
+      "label": "Tversky, A. & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science, 185, 1124–1131, pp. 1128–1129.",
+      "url": "https://doi.org/10.1126/science.185.4157.1124"
+    }
+  ],
+  "related": []
+}
