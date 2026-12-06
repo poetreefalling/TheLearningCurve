@@ -1,0 +1,46 @@
+{
+  "name": "Scivra",
+  "website": "https://scivra.com/",
+  "headquarters": {
+    "value": "Taiwan",
+    "source": "https://scivra.com/terms",
+    "checked": "2026-12-06",
+    "origin": "vendor-supplied"
+  },
+  "ownership": {
+    "value": "independent",
+    "source": "https://scivra.com/privacy",
+    "checked": "2026-12-06",
+    "origin": "vendor-supplied"
+  },
+  "ownershipDetail": {
+    "value": "Operated by an individual based in Taiwan, according to its privacy policy and terms; no company is named",
+    "source": "https://scivra.com/privacy",
+    "checked": "2026-12-06",
+    "origin": "vendor-supplied"
+  },
+  "status": "active",
+  "lastVerified": "2026-12-06",
+  "draft": false,
+  "researchTasks": [
+    "Submitted to /submit on 25 Nov 2026 under the name 'John Smith, Founder' (support@scivra.com); accepted. The site names no founder, and the privacy policy and terms say it is run by an individual in Taiwan. Ask for the operator's name, or the legal entity if there is one, before recording either."
+  ],
+  "dataGaps": [
+    {
+      "field": "founded",
+      "note": "Not stated on the site; footer says © 2026."
+    },
+    {
+      "field": "size",
+      "note": "Run by one individual per the privacy policy; headcount not otherwise stated."
+    },
+    {
+      "field": "funding",
+      "note": "Not stated."
+    },
+    {
+      "field": "legal entity",
+      "note": "No company named; terms are governed by the laws of Taiwan."
+    }
+  ]
+}
