@@ -1,0 +1,20 @@
+{
+  "title": "Asked on the spot, 49% reported making a change. Asked a week later, 19% did",
+  "subtitle": "Clinicians reporting a change they had put into practice 30 days after the same lecture",
+  "type": "bar",
+  "format": "percent",
+  "yMax": 60,
+  "categories": ["Chose commitments straight after the lecture", "Emailed a week later and asked to write them"],
+  "series": [{ "id": "implemented", "label": "Reported an implemented change", "values": [49, 19] }],
+  "views": { "all": {} },
+  "notes": [
+    "39 of 80 and 12 of 64 enrolled clinicians. Change was self-reported, and the two groups differed in more than timing: one picked from a list, the other wrote their own."
+  ],
+  "sources": [
+    {
+      "label": "Domino et al. (2011), Medical Teacher, 33(9), e495–e500",
+      "url": "https://informahealthcare.com/doi/full/10.3109/0142159X.2011.599452",
+      "figureOrTable": "Results text, 30-day follow-up"
+    }
+  ]
+}
