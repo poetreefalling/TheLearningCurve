@@ -1,0 +1,19 @@
+{
+  "title": "Half of surveyed instructional designers were very satisfied with their role; 9% were not satisfied",
+  "subtitle": "How 615 instructional designers rated their satisfaction with their current role and their work-life balance, August to October 2021 (mostly full-time, US, corporate)",
+  "type": "groupedBar",
+  "unit": "% of respondents",
+  "highlight": "Current role",
+  "series": [
+    { "label": "Very satisfied", "values": { "Current role": 50, "Work-life balance": 61 } },
+    { "label": "Somewhat satisfied", "values": { "Current role": 41, "Work-life balance": 33 } },
+    { "label": "Not satisfied", "values": { "Current role": 9, "Work-life balance": 6 } }
+  ],
+  "yMax": 100,
+  "source": {
+    "authors": "Peck, D.",
+    "year": 2021,
+    "url": "https://www.devlinpeck.com/content/instructional-designer-report-2021",
+    "figureOrTable": "Job satisfaction section: charts for satisfaction with current role and with work-life balance"
+  }
+}
