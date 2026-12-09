@@ -147,7 +147,7 @@ don't use a queue row.
 | 81 | Tech-Industry Microcredentials: AWS and the Latest Moves | aws microcredentials | 140 · 30 | trends | todo |
 | 82 | Instructional Design Strategies That Hold Up in the Research | instructional design strategies | 50 · 26 | guide | todo |
 | 83 | LearnWorlds Alternatives | learnworlds alternative | 40 · 10 | comparison | todo |
-| 84 | Digital Promise Microcredentials: What's New | digital promise microcredentials | 140 · 29 | trends | todo |
+| 84 | Digital Promise Microcredentials: What's New | digital promise microcredentials | 140 · 29 | trends | todo (skipped 10 Dec 2026: no Digital Promise microcredential news in the last 60 days; check again) |
 | 85 | Teachable Cost: Plans and Fees Explained | teachable cost | 50 · 14 | review | todo |
 | 86 | University AI Microcredentials: Who's Launching What | purdue ai microcredentials | 50 · 28 | trends | todo |
 | 87 | Skool vs Teachable | skool vs teachable | 70 · 18 | comparison | todo |
@@ -157,7 +157,7 @@ don't use a queue row.
 | 91 | Podia vs Teachable | podia vs teachable | 40 · 25 | comparison | todo |
 | 92 | Instructional Design Conferences: What's Coming and What's Worth Attending | instructional design conferences | 110 · 20 | trends | todo |
 | 93 | Thinkific Course Builder Review | thinkific course builder | 50 · 22 | review | todo |
-| 94 | Google's Microcredentials and Career Certificates: Latest Moves | google microcredentials | 30 · 23 | trends | todo |
+| 94 | Google's Microcredentials and Career Certificates: Latest Moves (published as "Google Career Certificates: Only 1 in 4 Jobs Was in Tech") | google career certificates (row keyword "google microcredentials" 30 · 23 US kept as secondary with google career certificates program 320 · 29, google career certificates free 320 · 63, is google career certificates worth it 40 · 25, are google career certificates worth it 110 · 51; AU 1,000 · 64; checked 10 Dec 2026). Angle: the tenth free US state partnership (17 Nov) and South Africa's first Google Innovation Centre (4 Dec), against MDRC's July 2026 early findings on Google Career Certificates Fund learners | 33,100 · 28 | trends | in PR (Sun 13 Dec 10:37; taken because row 76 is a comparison without testing notes, rows 77–79, 81, 82, 86 and 92 are done or in PRs, row 80 is blocked in PR #279, row 84 still has no new Digital Promise news, and rows 83, 85, 87, 89, 91 and 93 are reviews or comparisons without testing notes) |
 | 95 | Teachable vs Udemy: Your Own School or a Marketplace? | teachable vs udemy | 40 · 16 | comparison | todo |
 | 96 | Microcredential Courses: What Universities Launched This Term | microcredentials course | 50 · 21 | trends | todo |
 | 97 | Accredible Digital Badges Review | accredible digital badges | 40 · 23 | review | todo |
