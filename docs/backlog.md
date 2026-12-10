@@ -154,9 +154,9 @@ don't use a queue row.
 | 87 | Skool vs Teachable | skool vs teachable | 70 · 18 | comparison | todo |
 | 88 | Online Learning Trends: What the Latest Data Shows | online learning trends | 50 · 23 | trends | in PR (Tue 1 Dec 12:00; ported from #39) |
 | 89 | Thinkific Plus: What It Costs and Who It's For | how much is thinkific plus | 50 · 19 | review | todo |
-| 90 | How Digital Badges Are Showing Up at Work | how are digital badges showing up in the workplace | 40 · 29 | trends | todo |
+| 90 | How Digital Badges Are Showing Up at Work | how are digital badges showing up in the workplace | 40 · 29 | trends | blocked: duplicate of /trends/digital-badges-examples/ (targets "how are digital badges showing up in the workplace" as a secondary keyword) |
 | 91 | Podia vs Teachable | podia vs teachable | 40 · 25 | comparison | todo |
-| 92 | Instructional Design Conferences: What's Coming and What's Worth Attending | instructional design conferences | 110 · 20 | trends | todo |
+| 92 | Instructional Design Conferences: What's Coming and What's Worth Attending (published as "Instructional Design Conferences: Commit Before You Leave") | instructional design conferences (secondary: instructional design conference 170 · 26, learning and development conferences 170 · 33, learning and development conferences 2027 10 · 21; AU 10 · 17; checked 9 Dec 2026) | 110 · 20 | trends | in PR (Sat 12 Dec 10:26) |
 | 93 | Thinkific Course Builder Review | thinkific course builder | 50 · 22 | review | todo |
 | 94 | Google's Microcredentials and Career Certificates: Latest Moves | google microcredentials | 30 · 23 | trends | todo |
 | 95 | Teachable vs Udemy: Your Own School or a Marketplace? | teachable vs udemy | 40 · 16 | comparison | todo |
