@@ -1,0 +1,49 @@
+{
+  "title": "Fewer than half earned the certificate, and a quarter of those in work had a tech job",
+  "subtitle": "Learners in Google Career Certificates Fund programmes at Merit America and Per Scholas, enrolled 2022–2025 (early findings, no comparison group)",
+  "type": "groupedBar",
+  "format": "percent",
+  "yMax": 100,
+  "categories": [
+    "Completed training",
+    "Earned a Google Career Certificate",
+    "Employed at the survey",
+    "In a tech job (of those employed)"
+  ],
+  "series": [
+    {
+      "id": "all",
+      "label": "All learners",
+      "values": [52.9, 44.8, 56.8, 24.9]
+    },
+    {
+      "id": "merit",
+      "label": "Merit America",
+      "values": [48.9, 47.4, 59.6, 16.7]
+    },
+    {
+      "id": "perscholas",
+      "label": "Per Scholas",
+      "values": [83.6, 28.9, 50.8, 45.7]
+    }
+  ],
+  "views": {
+    "all": {},
+    "tech": {
+      "focus": [3]
+    }
+  },
+  "notes": [
+    "The bars have different bases. Completion and certificates are shares of all 10,559 enrolled learners. Employment is a share of survey respondents, and the tech-job bar is a share of the 770 respondents who were employed.",
+    "The survey went to learners close to or shortly after their expected completion date; MDRC reports a response rate of about 26 per cent, so the employment figures may not represent everyone.",
+    "Per Scholas learners could also earn the CompTIA A+ certification, which 50.3 per cent did.",
+    "These are early descriptive findings from an ongoing evaluation. They show what happened to learners, not what the certificate caused."
+  ],
+  "sources": [
+    {
+      "label": "Yang et al. (2026), Expanding Access to Tech Careers, MDRC",
+      "url": "https://www.mdrc.org/sites/default/files/Expanding_Access_to_Tech_Careers_FIN.pdf",
+      "figureOrTable": "Table ES.2, p. ES-6 (completion and certificates); Table ES.4, p. ES-10 (employment and tech jobs); response rate in chapter 2, footnote 15, p. 18"
+    }
+  ]
+}
