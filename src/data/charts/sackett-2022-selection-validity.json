@@ -1,0 +1,23 @@
+{
+  "title": "Job knowledge tests (0.40) predicted job performance a little better than work sample tests (0.33)",
+  "subtitle": "Operational validity of common hiring methods in Sackett and colleagues' revised meta-analysis: 0 means no relationship with later job performance, 1 a perfect one",
+  "type": "bar",
+  "unit": "operational validity (ρ)",
+  "highlight": "Work sample tests",
+  "series": [
+    { "label": "Structured interviews", "value": 0.42 },
+    { "label": "Job knowledge tests", "value": 0.40 },
+    { "label": "Work sample tests", "value": 0.33 },
+    { "label": "Cognitive ability tests", "value": 0.31 },
+    { "label": "Unstructured interviews", "value": 0.19 },
+    { "label": "Years of job experience", "value": 0.07 }
+  ],
+  "yMax": 0.5,
+  "source": {
+    "authors": "Sackett, P. R., Zhang, C., Berry, C. M., & Lievens, F.",
+    "year": 2022,
+    "doi": "10.1037/apl0000994",
+    "url": "https://www.Gwern.net/doc/statistics/meta-analysis/2021-sackett.pdf",
+    "figureOrTable": "Table 3 (current meta-analysis column)"
+  }
+}
