@@ -1,0 +1,25 @@
+{
+  "title": "Your mind wanders almost half the time",
+  "series": "Brain Fact",
+  "published": "2026-12-09T12:00:00+11:00",
+  "teaser": "An iPhone app asked 2,250 adults, at random moments, what they were thinking about. Their minds were elsewhere in 46.9% of the samples.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Fact. 46.9% of the time, your mind is somewhere else."
+    }
+  ],
+  "body": [
+    "Still reading this? Your mind may have other plans.",
+    "Psychologists Matthew Killingsworth and Daniel Gilbert built an iPhone app that contacted people at random moments during their waking hours and asked what they were doing, how they felt, and whether they were thinking about something other than what they were doing. Across samples from 2,250 adults, mind wandering occurred in 46.9% of them.",
+    "It happened in at least 30% of the samples during every activity they asked about, except making love. And people were less happy when their minds were wandering than when they were not. The paper's last line: a wandering mind is an unhappy mind.",
+    "Send this to someone who zoned out halfway through."
+  ],
+  "forDesigners": "Expect attention to drift, even in good lessons. Short segments with a task to do bring wandering minds back.",
+  "sources": [
+    {
+      "label": "Killingsworth, M.A. & Gilbert, D.T. (2010). A wandering mind is an unhappy mind. Science, 330, 932.",
+      "url": "https://dash.harvard.edu/handle/1/33431727"
+    }
+  ],
+  "related": []
+}

@@ -1,0 +1,18 @@
+{
+  "title": "With AI's help, people scored 13 out of 20 and thought they'd scored 16.5",
+  "subtitle": "Average score on 20 logical reasoning problems solved with ChatGPT-4o, 246 US adults",
+  "type": "bar",
+  "format": "number",
+  "yMax": 20,
+  "categories": ["What they scored", "What they thought they'd scored"],
+  "series": [{ "id": "score", "label": "Problems correct, out of 20", "values": [12.98, 16.5] }],
+  "views": { "all": {}, "estimate": { "focus": [1] } },
+  "notes": ["An online sample solving law-school admission test problems, not students on an AI course."],
+  "sources": [
+    {
+      "label": "Fernandes et al. (2026), Computers in Human Behavior, 175 (preprint version read)",
+      "url": "https://arxiv.org/html/2409.16708v2",
+      "figureOrTable": "Table 1, Study 1"
+    }
+  ]
+}
