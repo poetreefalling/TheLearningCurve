@@ -59,6 +59,7 @@ don't use a queue row.
 | Wed 11 Nov 00:00 (Tue 10 Nov 08:00 New York) | The Workplace Learning Paradox: More Training, Less Time to Learn | workplace learning | 140 · 23 | trends (feature) | in PR |
 | Mon 16 Nov 00:00 | Microlearning: Why Two-Minute Videos Miss the Point | microlearning | 4,400 · 17 | guide (data) | in PR |
 | Fri 4 Dec 12:00 | Purpose of Education After AI: Feng Ji Is Right About Exams (Jim's take, on Feng Ji's essay "The Most Important Question of the Post-AI Era") | purpose of education (secondary: what is the purpose of education 1,000 · 39 US, 70 · 18 AU; ai dividend 170 · 29; feng ji 140 · 43; universal basic income ai 170 · 47; checked 1 Dec 2026) | 1,600 · 39 | trends (opinion) | in PR |
+| Wed 9 Dec 12:00 | Learning and Development Specialist: The Work Around the Course (from Jim's "Life in L&D" graphic, used as inspiration only) | learning and development specialist (secondary: learning and development specialists 1,300 · 18, learning and development specialist job 880 · 8, job description learning and development specialist 140 · 19, what is a learning and development specialist 50 · 18; AU 50 · 16; checked 6 Dec 2026) | 1,300 · 19 | guide | in PR |
 
 ## Queue
 
@@ -145,17 +146,17 @@ don't use a queue row.
 | 79 | Thinkific Course Examples Worth Studying (published as "Thinkific Course Examples: Sales Figures Don't Show Learning") | thinkific course examples (row keyword "thinkific courses examples" 30 · 23 US kept as secondary with thinkific examples 30 · 22; AU 10 · 26; checked 5 Dec 2026) | 30 · 24 | guide | in PR (Tue 8 Dec 12:00; taken because row 76 is a comparison without testing notes and rows 77–78 are in PRs #275 and #277) |
 | 80 | Freelance Instructional Design: Finding Your First Clients | freelance instructional design | 70 · 25 | guide | todo |
 | 81 | Tech-Industry Microcredentials: AWS and the Latest Moves | aws microcredentials | 140 · 30 | trends | todo |
-| 82 | Instructional Design Strategies That Hold Up in the Research | instructional design strategies | 50 · 26 | guide | todo |
+| 82 | Instructional Design Strategies That Hold Up in the Research (published as "Instructional Design Strategies: Polish Isn't Teaching") | instructional design strategies (secondary: instructional design strategies examples 30 · 37, instructional design strategies for elearning 10 · 31, what are instructional design strategies 0 · 4; AU 10 · 13; checked 7 Dec 2026) | 50 · 26 | guide | in PR (Thu 10 Dec 10:48) |
 | 83 | LearnWorlds Alternatives | learnworlds alternative | 40 · 10 | comparison | todo |
 | 84 | Digital Promise Microcredentials: What's New | digital promise microcredentials | 140 · 29 | trends | todo (skipped 10 Dec 2026: no Digital Promise microcredential news in the last 60 days; check again) |
 | 85 | Teachable Cost: Plans and Fees Explained | teachable cost | 50 · 14 | review | todo |
-| 86 | University AI Microcredentials: Who's Launching What | purdue ai microcredentials | 50 · 28 | trends | todo |
+| 86 | University AI Microcredentials: Who's Launching What (published as "Purdue AI Microcredentials: The Only Test Is Multiple Choice") | purdue ai microcredentials (secondary: purdue microcredentials 20 · 24, what are ai microcredentials 0 · 4; AU 0 · 12; checked 8 Dec 2026) | 50 · 28 | trends | in PR (Fri 11 Dec 10:26) |
 | 87 | Skool vs Teachable | skool vs teachable | 70 · 18 | comparison | todo |
 | 88 | Online Learning Trends: What the Latest Data Shows | online learning trends | 50 · 23 | trends | in PR (Tue 1 Dec 12:00; ported from #39) |
 | 89 | Thinkific Plus: What It Costs and Who It's For | how much is thinkific plus | 50 · 19 | review | todo |
-| 90 | How Digital Badges Are Showing Up at Work | how are digital badges showing up in the workplace | 40 · 29 | trends | todo |
+| 90 | How Digital Badges Are Showing Up at Work | how are digital badges showing up in the workplace | 40 · 29 | trends | blocked: duplicate of /trends/digital-badges-examples/ (targets "how are digital badges showing up in the workplace" as a secondary keyword) |
 | 91 | Podia vs Teachable | podia vs teachable | 40 · 25 | comparison | todo |
-| 92 | Instructional Design Conferences: What's Coming and What's Worth Attending | instructional design conferences | 110 · 20 | trends | todo |
+| 92 | Instructional Design Conferences: What's Coming and What's Worth Attending (published as "Instructional Design Conferences: Commit Before You Leave") | instructional design conferences (secondary: instructional design conference 170 · 26, learning and development conferences 170 · 33, learning and development conferences 2027 10 · 21; AU 10 · 17; checked 9 Dec 2026) | 110 · 20 | trends | in PR (Sat 12 Dec 10:26) |
 | 93 | Thinkific Course Builder Review | thinkific course builder | 50 · 22 | review | todo |
 | 94 | Google's Microcredentials and Career Certificates: Latest Moves (published as "Google Career Certificates: Only 1 in 4 Jobs Was in Tech") | google career certificates (row keyword "google microcredentials" 30 · 23 US kept as secondary with google career certificates program 320 · 29, google career certificates free 320 · 63, is google career certificates worth it 40 · 25, are google career certificates worth it 110 · 51; AU 1,000 · 64; checked 10 Dec 2026). Angle: the tenth free US state partnership (17 Nov) and South Africa's first Google Innovation Centre (4 Dec), against MDRC's July 2026 early findings on Google Career Certificates Fund learners | 33,100 · 28 | trends | in PR (Sun 13 Dec 10:37; taken because row 76 is a comparison without testing notes, rows 77–79, 81, 82, 86 and 92 are done or in PRs, row 80 is blocked in PR #279, row 84 still has no new Digital Promise news, and rows 83, 85, 87, 89, 91 and 93 are reviews or comparisons without testing notes) |
 | 95 | Teachable vs Udemy: Your Own School or a Marketplace? | teachable vs udemy | 40 · 16 | comparison | todo |
