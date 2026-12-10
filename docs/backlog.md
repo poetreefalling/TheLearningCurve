@@ -146,7 +146,7 @@ don't use a queue row.
 | 79 | Thinkific Course Examples Worth Studying (published as "Thinkific Course Examples: Sales Figures Don't Show Learning") | thinkific course examples (row keyword "thinkific courses examples" 30 · 23 US kept as secondary with thinkific examples 30 · 22; AU 10 · 26; checked 5 Dec 2026) | 30 · 24 | guide | in PR (Tue 8 Dec 12:00; taken because row 76 is a comparison without testing notes and rows 77–78 are in PRs #275 and #277) |
 | 80 | Freelance Instructional Design: Finding Your First Clients | freelance instructional design | 70 · 25 | guide | todo |
 | 81 | Tech-Industry Microcredentials: AWS and the Latest Moves | aws microcredentials | 140 · 30 | trends | todo |
-| 82 | Instructional Design Strategies That Hold Up in the Research | instructional design strategies | 50 · 26 | guide | todo |
+| 82 | Instructional Design Strategies That Hold Up in the Research (published as "Instructional Design Strategies: Polish Isn't Teaching") | instructional design strategies (secondary: instructional design strategies examples 30 · 37, instructional design strategies for elearning 10 · 31, what are instructional design strategies 0 · 4; AU 10 · 13; checked 7 Dec 2026) | 50 · 26 | guide | in PR (Thu 10 Dec 10:48) |
 | 83 | LearnWorlds Alternatives | learnworlds alternative | 40 · 10 | comparison | todo |
 | 84 | Digital Promise Microcredentials: What's New | digital promise microcredentials | 140 · 29 | trends | todo |
 | 85 | Teachable Cost: Plans and Fees Explained | teachable cost | 50 · 14 | review | todo |
