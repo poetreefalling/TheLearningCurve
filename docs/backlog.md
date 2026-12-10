@@ -148,9 +148,9 @@ don't use a queue row.
 | 81 | Tech-Industry Microcredentials: AWS and the Latest Moves | aws microcredentials | 140 · 30 | trends | todo |
 | 82 | Instructional Design Strategies That Hold Up in the Research (published as "Instructional Design Strategies: Polish Isn't Teaching") | instructional design strategies (secondary: instructional design strategies examples 30 · 37, instructional design strategies for elearning 10 · 31, what are instructional design strategies 0 · 4; AU 10 · 13; checked 7 Dec 2026) | 50 · 26 | guide | in PR (Thu 10 Dec 10:48) |
 | 83 | LearnWorlds Alternatives | learnworlds alternative | 40 · 10 | comparison | todo |
-| 84 | Digital Promise Microcredentials: What's New | digital promise microcredentials | 140 · 29 | trends | todo |
+| 84 | Digital Promise Microcredentials: What's New | digital promise microcredentials | 140 · 29 | trends | todo (skipped 8 Dec 2026: no microcredential news from Digital Promise in the last 60 days, and /trends/microcredentials-for-teachers/ covers the evidence; check again) |
 | 85 | Teachable Cost: Plans and Fees Explained | teachable cost | 50 · 14 | review | todo |
-| 86 | University AI Microcredentials: Who's Launching What | purdue ai microcredentials | 50 · 28 | trends | todo |
+| 86 | University AI Microcredentials: Who's Launching What (published as "Purdue AI Microcredentials: The Only Test Is Multiple Choice") | purdue ai microcredentials (secondary: purdue microcredentials 20 · 24, what are ai microcredentials 0 · 4; AU 0 · 12; checked 8 Dec 2026) | 50 · 28 | trends | in PR (Fri 11 Dec 10:26) |
 | 87 | Skool vs Teachable | skool vs teachable | 70 · 18 | comparison | todo |
 | 88 | Online Learning Trends: What the Latest Data Shows | online learning trends | 50 · 23 | trends | in PR (Tue 1 Dec 12:00; ported from #39) |
 | 89 | Thinkific Plus: What It Costs and Who It's For | how much is thinkific plus | 50 · 19 | review | todo |
