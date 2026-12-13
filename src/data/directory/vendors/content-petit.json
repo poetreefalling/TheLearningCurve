@@ -1,0 +1,36 @@
+{
+  "name": "Content Petit LLC",
+  "website": "https://www.aicoursify.com/",
+  "headquarters": {
+    "value": "Lewes, Delaware, United States",
+    "source": "https://www.aicoursify.com/terms",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "legalEntity": "Content Petit LLC",
+  "status": "active",
+  "lastVerified": "2026-12-13",
+  "draft": false,
+  "researchTasks": [
+    "Submitted AiCoursify to /submit on 6 Dec 2026 (Stefan Mitrović, Founder). Jim's questions of 12 Dec answered the same day: the terms name Content Petit LLC as operator; other answers left as research ongoing at the vendor's request.",
+    "Terms (effective 13 Dec 2026) give Lewes, Delaware as headquarters but Arizona as governing law."
+  ],
+  "dataGaps": [
+    {
+      "field": "founded",
+      "note": "Not stated."
+    },
+    {
+      "field": "size",
+      "note": "Not stated."
+    },
+    {
+      "field": "funding",
+      "note": "Not stated."
+    },
+    {
+      "field": "ownership",
+      "note": "Not stated."
+    }
+  ]
+}
