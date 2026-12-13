@@ -1,0 +1,26 @@
+{
+  "title": "The heaviest multitaskers were worse at switching tasks",
+  "series": "Brain Glitch",
+  "published": "2026-12-19T12:00:00+11:00",
+  "teaser": "In a Stanford study, students who juggled the most media at once lost an extra 167 milliseconds every time they switched tasks.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Heavy multitasker? Switching tasks cost them more, not less."
+    }
+  ],
+  "body": [
+    "Doing more at once didn't make them better at it.",
+    "Eyal Ophir, Clifford Nass and Anthony Wagner asked 262 students how often they use several media at once. They then tested the heaviest and the lightest media multitaskers.",
+    "On a task-switching test, the heavy multitaskers' switch cost was 167 milliseconds greater. The authors describe them as more susceptible to interference from irrelevant environmental stimuli.",
+    "It's one study with small groups (15 heavy and 15 light multitaskers in the switching test), and it shows a link, not that multitasking caused the difference.",
+    "Send this to someone with three screens open."
+  ],
+  "forDesigners": "Don't assume learners who juggle many media handle interruptions better. Keep task screens free of irrelevant pop-ups, feeds and alerts.",
+  "sources": [
+    {
+      "label": "Ophir, E., Nass, C. & Wagner, A.D. (2009). Cognitive control in media multitaskers. PNAS, 106(37), 15583–15587.",
+      "url": "https://doi.org/10.1073/pnas.0903620106"
+    }
+  ],
+  "related": []
+}

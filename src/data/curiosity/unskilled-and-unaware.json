@@ -1,0 +1,26 @@
+{
+  "title": "The lowest scorers thought they'd beaten most of the class",
+  "series": "Brain Glitch",
+  "published": "2026-12-17T12:00:00+11:00",
+  "teaser": "On a logic test, students in the bottom quarter scored at the 12th percentile on average but guessed their score ranked at the 62nd.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Scored lowest? They thought they'd beaten most of the class."
+    }
+  ],
+  "body": [
+    "Feeling sure isn't the same as being right.",
+    "Justin Kruger and David Dunning gave 45 Cornell students a logical reasoning test, then asked them to guess how their score ranked against their peers.",
+    "The bottom quarter of scorers ranked, on average, at the 12th percentile. They guessed their score sat at the 62nd. The top quarter went the other way: actual rank 86th percentile, their guess 68th.",
+    "The paper's title gives the authors' explanation: difficulties in recognising one's own incompetence lead to inflated self-assessments. These were small groups of university students, so it describes these tests rather than everyone, everywhere.",
+    "Send this to someone who's sure they aced it."
+  ],
+  "forDesigners": "Self-ratings of confidence are weakest where skill is weakest. Pair them with a quick check that shows learners how they actually did.",
+  "sources": [
+    {
+      "label": "Kruger, J. & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments. Journal of Personality and Social Psychology, 77(6), 1121–1134, Study 2, p. 1124.",
+      "url": "https://doi.org/10.1037/0022-3514.77.6.1121"
+    }
+  ],
+  "related": []
+}

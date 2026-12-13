@@ -1,0 +1,26 @@
+{
+  "title": "Unfinished tasks don't stick in memory better",
+  "series": "Brain Glitch",
+  "published": "2026-12-18T12:00:00+11:00",
+  "teaser": "A 2025 meta-analysis found no memory advantage for unfinished tasks, the famous Zeigarnik effect. What it did find: people tend to go back to them.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Unfinished tasks don't stick in memory better. Here's what does happen."
+    }
+  ],
+  "body": [
+    "You remember unfinished tasks better. Or do you?",
+    "The idea, called the Zeigarnik effect, dates from a 1927 study: interrupted tasks are supposed to stick in memory better than finished ones.",
+    "In 2025 Ghibellini and Meier pooled the research since, 59 publications in all. In their words: we found no memory advantage for unfinished tasks.",
+    "What they did find was a general tendency to resume tasks, known as the Ovsiankina effect. Unfinished things pull you back. They just don't stick better.",
+    "Send this to the person with 40 tabs open."
+  ],
+  "forDesigners": "An unfinished task can bring learners back, but it won't make them remember more. Use open loops to prompt a return, then build memory with retrieval.",
+  "sources": [
+    {
+      "label": "Ghibellini, R. & Meier, B. (2025). Interruption, recall and resumption: a meta-analysis of the Zeigarnik and Ovsiankina effects. Humanities and Social Sciences Communications, 12, 962 (open access, CC BY 4.0).",
+      "url": "https://doi.org/10.1057/s41599-025-05000-w"
+    }
+  ],
+  "related": []
+}

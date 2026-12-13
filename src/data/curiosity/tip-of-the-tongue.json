@@ -1,0 +1,25 @@
+{
+  "title": "On the tip of your tongue? You know more than you think",
+  "series": "Brain Glitch",
+  "published": "2026-12-21T12:00:00+11:00",
+  "teaser": "When people were stuck on a word, their guesses at its first letter were right 57% of the time, and at its number of syllables 60%.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Can't find the word? You already know its first letter. Probably."
+    }
+  ],
+  "body": [
+    "On the tip of your tongue? You know more than you think.",
+    "Name it: a small, flat-bottomed wooden boat used in China and Southeast Asia, often with a little roof. (Our definition.) The answer is sampan.",
+    "In Roger Brown and David McNeill's classic study, definitions of rare words put 47 of 56 people into a tip-of-the-tongue state at least once. While stuck, their guesses at the word's first letter were right 57% of the time, and at its number of syllables 60%.",
+    "The word is in there. You just can't reach it yet. Send this to someone who always says what's-his-name."
+  ],
+  "forDesigners": "A learner who can't produce a term often knows part of it. Accept partial answers and give a first-letter cue before you give the whole answer.",
+  "sources": [
+    {
+      "label": "Brown, A.S. (1991). A review of the tip-of-the-tongue experience. Psychological Bulletin, 109(2), 204–223, pp. 207–210, reporting Brown, R. & McNeill, D. (1966).",
+      "url": "https://doi.org/10.1037/0033-2909.109.2.204"
+    }
+  ],
+  "related": []
+}
