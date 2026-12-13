@@ -251,5 +251,12 @@
       "field": "security",
       "note": "No certifications claimed."
     }
-  ]
+  ],
+  "media": {
+    "logo": {
+      "src": "/images/directory/aicoursify/logo.webp",
+      "alt": "AiCoursify logo",
+      "source": "https://www.aicoursify.com/"
+    }
+  }
 }
