@@ -1,6 +1,6 @@
 # Backlog
 
-The ranked queue for the twice-daily routine. Statuses: `done`, `in PR`, `next` (exactly one),
+The ranked queue for the daily routine (one article a day, 10:00–11:00 Sydney). Statuses: `done`, `in PR`, `next` (exactly one),
 `todo`, `blocked` (with a reason).
 
 Volume · SD are Ubersuggest US figures pulled 29 October 2026 (rows 1–40) and 1 November 2026
@@ -13,7 +13,7 @@ looks the keyword up before writing and records the figures in the PR.
 1. **Flagships first.** A flagship is pinned to a week (Monday date, Sydney). If its week
    arrives and it isn't `done` or `in PR`, it takes the next slot that week.
 2. **Weekly mix:** about 8 library or guide pieces, 3 trends and 3 reviews or comparisons per
-   14 slots. When adding rows, keep the order close to that mix.
+   14 articles (two weeks). When adding rows, keep the order close to that mix.
 3. **Reviews wait for testing notes.** A review or comparison row is skipped (not blocked)
    until `docs/testing/<platform>.md` exists for every platform it covers.
 4. **No duplicates.** Before writing, check no published article already targets the keyword
@@ -27,8 +27,9 @@ looks the keyword up before writing and records the figures in the PR.
 
 ## Flagships (one per week)
 
-The twice-daily cadence started on Friday 30 October 2026 with the ADDIE article. Flagships keep
-their pinned weeks; the queue fills every other slot.
+The twice-daily cadence started on Friday 30 October 2026 with the ADDIE article and moved to one
+article a day, at a random time between 10:00 and 11:00 Sydney, from Thursday 10 December 2026.
+Flagships keep their pinned weeks; the queue fills every other day.
 
 | Week of | Title | Keyword | Vol · SD | Kind | Hero | Status |
 |---|---|---|---|---|---|---|

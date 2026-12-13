@@ -45,12 +45,14 @@ commissions pay its way; they never decide what gets written or how a platform s
   builds and the PR check (`npm run build:production`) fail while any non-draft article still
   has one, so Jim resolves them before merging. Drafts and future-dated articles appear only on
   preview builds (Cloudflare branch previews, `npm run dev`, or `SHOW_UNPUBLISHED=1`).
-- Set `published` with the Sydney offset, e.g. `2026-11-10T12:00:00+11:00` (AEDT, October to
+- Set `published` with the Sydney offset, e.g. `2026-12-10T10:37:00+11:00` (AEDT, October to
   April) or `+10:00` (AEST, April to October).
 - Images: `public/images/articles/`, made by `scripts/images.py` (needs Pillow). Originals in
   `brand/originals/` as WebP. Charts: `src/data/charts/<id>.json`, drawn at build time.
 - Deploys: Cloudflare Pages builds `main`; pull requests get a preview URL. A GitHub Action
-  rebuilds at each publishing slot so future-dated articles go live on time.
+  checks every 10 minutes around the 10:00–11:00 Sydney window and rebuilds when an article's time
+  arrives, and also rebuilds at 00:00 and 12:00 (ad campaigns, older slots), so future-dated
+  articles go live on time.
 - Ads: `src/data/ads.json`, managed by Jim in the Ads tab at /admin (`docs/ads.md`). Never add, edit
   or remove a campaign or the AdSense settings unless Jim asks; never put ads on reviews or comparisons.
 - `docs/design.md` is the design system: logo, colour, type, imagery, and how charts, data stories
@@ -67,17 +69,21 @@ commissions pay its way; they never decide what gets written or how a platform s
   flags with the same `[JIM: …]` / `[TO VERIFY: …]` pattern and publishes by merging the PR, so
   keep flags in that exact form and keep every article PR on an `article/` branch.
 
-## Twice-daily article (scheduled routine)
+## Daily article (scheduled routine)
 
-Articles publish at **12:00 and 00:00 Sydney time**, 14 a week. This routine runs twice a day
-(about 08:45 and 20:45 Sydney) and each run drafts **exactly one** article for the next slot at
-least 12 hours away, so Jim has a morning or an evening to review it, then opens a pull request. Jim's merge is the approval. If the draft isn't good enough, open no PR: an
+Articles publish **once a day, at a random time between 10:00 and 11:00 Sydney time**, 7 a week
+(from Thursday 10 December 2026; earlier articles used 12:00 and 00:00). This routine runs once a
+day (about 08:45 Sydney) and drafts **exactly one** article for the next free day, so Jim has at
+least a day to review it, then opens a pull request. Jim's merge is the approval. If the draft isn't good enough, open no PR: an
 empty slot is better than a weak article.
 
-1. **Pick the slot.** List the `published` datetimes of every article on `main` and in open
-   pull requests from `article/` branches. Take the earliest free 12:00 or 00:00 Sydney slot
-   that is at least 12 hours from now. If every slot in the next 72 hours is taken, stop and
-   report (Jim is behind on reviews; don't pile up more).
+1. **Pick the slot.** List the `published` datetimes of every article on `main` and in open pull
+   requests from `article/` branches. A Sydney day is taken if any article publishes on it (older
+   00:00 and 12:00 articles, pinned flagships and features included). Take the earliest free day
+   whose 10:00 is at least 12 hours from now, and give it a random minute between 10:00 and 10:59
+   (`python3 -c "import random; print(random.randint(0, 59))"`), e.g. `2026-12-10T10:37:00+11:00`.
+   If tomorrow and the two days after it are all taken, stop and report (Jim is behind on reviews;
+   don't pile up more).
 2. **Pick the article.** Read `docs/backlog.md`.
    - If a flagship is pinned to the week the slot falls in and isn't `done` or `in PR`, take it.
    - Otherwise take the row marked `next`.
@@ -166,7 +172,7 @@ empty slot is better than a weak article.
    build; they fail the PR check, which is expected until Jim resolves them.)
 9. **Open the pull request.**
    - Branch `article/<slug>`; commit; push.
-   - Title: `<slot, e.g. Tue 10 Nov 12:00> · <title>`.
+   - Title: `<slot, e.g. Thu 10 Dec 10:37> · <title>`.
    - Description:
      - target keyword with volume and SD
      - the angle in 2–3 lines, the hook the headline leads with, and what the ranking pages miss
@@ -179,7 +185,7 @@ empty slot is better than a weak article.
    - Never push to `main`, and never merge.
 10. **If anything blocks you** (build won't pass, a connector is down, no `next` row, nothing
     citable for a research claim), open no PR and
-    report what happened and which slot is now empty.
+    report what happened and which day is now empty.
 11. **After Jim edits the PR.** When Jim pushes to the article PR (review-desk edits, resolved
     flags), give his changes a flow pass in the same PR without being asked: merge what now
     repeats, smooth transitions, move a passage where it reads better, fix typos and spelling, and
