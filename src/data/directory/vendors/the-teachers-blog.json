@@ -1,0 +1,45 @@
+{
+  "name": "The Teachers' Blog",
+  "website": "https://teachers-blog.com/",
+  "ownership": {
+    "value": "independent",
+    "source": "https://literacycheck.teachers-blog.com/privacy",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "ownershipDetail": {
+    "value": "Owned and run personally by Dylan Callens, an English teacher, under The Teachers' Blog brand; the LiteracyCheck privacy policy names him as the operator",
+    "source": "https://literacycheck.teachers-blog.com/privacy",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "status": "active",
+  "lastVerified": "2026-12-13",
+  "draft": false,
+  "researchTasks": [
+    "Submitted LiteracyCheck to /submit on 11 Dec 2026 (Dylan Callens, English teacher and creator). Jim replied 12 Dec with four data and privacy questions; Dylan answered the same day.",
+    "By email (12 Dec 2026) Dylan said he owns and runs it personally, based in Ontario, Canada. The privacy policy names him as operator but gives no location, so headquarters is left out until a page states it."
+  ],
+  "dataGaps": [
+    {
+      "field": "headquarters",
+      "note": "Ontario, Canada by email from the vendor; not stated on a published page."
+    },
+    {
+      "field": "legal entity",
+      "note": "No company named; run by an individual under a brand name."
+    },
+    {
+      "field": "founded",
+      "note": "Not stated."
+    },
+    {
+      "field": "size",
+      "note": "One person, by email; not published."
+    },
+    {
+      "field": "funding",
+      "note": "Not stated."
+    }
+  ]
+}
