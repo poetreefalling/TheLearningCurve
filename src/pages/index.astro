@@ -10,12 +10,17 @@ import SectionBands from '../components/home/SectionBands.astro';
 import ReportCard from '../components/report/ReportCard.astro';
 import { REPORT } from '../data/reports/ai-tools-for-learning-design';
 import { SITE } from '../site.config';
-import { getArticles } from '../lib/articles';
+import { getArticles, slugOf } from '../lib/articles';
 import { pickAd } from '../lib/ads';
 
 const all = await getArticles();
 const lead = all.find((a) => a.data.featured) ?? all[0];
-const others = all.filter((a) => a !== lead);
+
+// Pinned for now to the first cards right under the hero, in this order. The hero is unchanged.
+// Empty the list to go back to newest first. A slug that isn't published, or is the hero, is skipped.
+const HOME_PINS = ['talentlms-circle-listening', 'teachable-vs-thinkific'];
+const pinned = HOME_PINS.map((s) => all.find((a) => slugOf(a) === s)).filter((a): a is (typeof all)[number] => !!a && a !== lead);
+const others = [...pinned, ...all.filter((a) => a !== lead && !pinned.includes(a))];
 
 // The grid under the lead: two rows of three. In the second row a sponsored card and a medium
 // The medium rectangle sits in the rail beside the section bands (SectionBands.astro), not here,

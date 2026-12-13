@@ -5,6 +5,12 @@ import distance from '../../data/stories/us-distance-ed.json';
 import ukAi from '../../data/stories/uk-students-ai.json';
 import creds from '../../data/stories/us-credentials.json';
 import vc from '../../data/stories/edtech-vc.json';
+import { getArticles, slugOf, urlOf } from '../../lib/articles';
+
+// The report this panel previews. If it's ever unpublished, the heading stays and the link drops.
+const REPORT_SLUG = 'online-learning-trends-2027';
+const report = (await getArticles('trends')).find((a) => slugOf(a) === REPORT_SLUG);
+const reportHref = report ? urlOf(report) : null;
 
 const last = <T,>(a: T[]) => a[a.length - 1];
 const pctOnline = Math.round(
@@ -32,7 +38,8 @@ const stats = [
   </div>
   <div class="intel-body">
     <p class="kicker">Report · Preview</p>
-    <h2 id="intel-h">Online Learning Trends for 2027: Seven Shifts in the Data</h2>
+    <h2 id="intel-h">{reportHref ? <a href={reportHref}>Online Learning Trends for 2027: Seven Shifts in the Data</a> : 'Online Learning Trends for 2027: Seven Shifts in the Data'}</h2>
+    {reportHref && <p class="intel-cta"><a href={reportHref}>Read the report →</a></p>}
     <div class="intel-stats">
       {stats.map((s) => (
         <div>
