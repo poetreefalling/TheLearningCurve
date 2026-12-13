@@ -1,0 +1,162 @@
+{
+  "name": "LiteracyCheck",
+  "vendor": "the-teachers-blog",
+  "category": "assessment-credentialing",
+  "secondaryCategories": [],
+  "website": "https://literacycheck.teachers-blog.com/",
+  "summary": "Classroom literacy assessments for Grades 2–12, made by Ontario English teacher Dylan Callens. Teachers assign short reading, writing and language tasks; students join with a class code and no account. Not LiteracyPlanet's similarly named Literacy Check.",
+  "primaryMarket": {
+    "value": [
+      "schools"
+    ],
+    "source": "https://literacycheck.teachers-blog.com/",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "useCases": {
+    "value": [
+      "Checking where a class's reading or writing breaks down before planning the next lesson",
+      "Tracking individual students' literacy skills across several short assessments",
+      "Supplementing, not replacing, standardised or diagnostic testing"
+    ],
+    "source": "https://literacycheck.teachers-blog.com/",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "keyFeatures": {
+    "value": [
+      "108 ready-made assessments in six areas: reading comprehension, writing, mechanics, vocabulary, media and information literacy, and foundational literacy",
+      "Grade 2 and paired grade bands from 3/4 to 11/12",
+      "Students join with one link and a class code, giving a first name and last initial only",
+      "Objective questions marked automatically; written responses get a suggested score the teacher reviews and adjusts",
+      "Results by class, student, category or skill, with progress across chosen assessments",
+      "Optional AI-assisted marking that teachers can switch off"
+    ],
+    "source": "https://literacycheck.teachers-blog.com/",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "pricing": {
+    "value": {
+      "public": true,
+      "from": "US$10 a year, renewing annually, or US$25 once for permanent access",
+      "notes": "Plus applicable tax. Both options include the same teacher features. A free demo is available before signing up."
+    },
+    "source": "https://literacycheck.teachers-blog.com/",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "pricingModel": {
+    "value": {
+      "basis": "flat",
+      "freeTier": false
+    },
+    "source": "https://literacycheck.teachers-blog.com/",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "deployment": {
+    "value": [
+      "cloud"
+    ],
+    "source": "https://literacycheck.teachers-blog.com/privacy",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "dataPrivacy": {
+    "value": {
+      "dataResidency": [],
+      "notes": "Students don't create accounts: the app keeps a first name and last initial, answers, scores, class and grade band, never a surname, email or date of birth. Names and written responses are encrypted (AES-256-GCM). Teachers choose a retention period (90 days, 180 days, 1 year by default, or 2 years), but cleanup is run manually in Settings, not automatically. Teachers can delete or export a student's records. The policy doesn't name the host or storage country; the vendor told us by email that it runs on Base44 (Wix), whose default storage location is the United States. The policy says it does not claim compliance with FERPA, COPPA or any provincial or state regulation."
+    },
+    "source": "https://literacycheck.teachers-blog.com/privacy",
+    "checked": "2026-12-13",
+    "origin": "vendor-supplied"
+  },
+  "aiDisclosure": {
+    "value": {
+      "models": [],
+      "trainsOnCustomerData": "not-disclosed",
+      "notes": "Optional AI-assisted marking: opening an unmarked written response sends the response, question, passage, rubric and marking notes to Base44's AI service, without the student's stored name (a response can still contain identifying details a student wrote). Teachers set the final mark and can switch the feature off in Settings. Whether the provider trains on this data isn't stated."
+    },
+    "source": "https://literacycheck.teachers-blog.com/privacy",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "alternatives": [
+    "exam-net"
+  ],
+  "evidence": [],
+  "commercialRelationship": {
+    "kind": "none"
+  },
+  "assurance": {
+    "dataResidency": {
+      "level": "research-ongoing",
+      "finding": "The privacy policy doesn't name the host or a storage country. The vendor told us by email (12 Dec 2026) that LiteracyCheck runs on Base44, operated by Wix, whose default location for app data is the United States. Backups follow the hosting platform's schedule.",
+      "caveat": "Email answer only; not yet stated on a published page.",
+      "sources": [
+        {
+          "title": "LiteracyCheck privacy policy",
+          "url": "https://literacycheck.teachers-blog.com/privacy"
+        }
+      ],
+      "checked": "2026-12-13"
+    },
+    "ai": {
+      "level": "vendor-disclosed",
+      "finding": "AI-assisted marking is optional and can be switched off by the teacher. When on, the written response, question, passage, rubric and marking notes go to Base44's AI service; the stored student name is left out. Teachers review and set the final marks. Training use and retention by the AI provider are not stated.",
+      "sources": [
+        {
+          "title": "LiteracyCheck privacy policy",
+          "url": "https://literacycheck.teachers-blog.com/privacy"
+        }
+      ],
+      "checked": "2026-12-13"
+    },
+    "procurementChecks": [
+      "Confirm in writing where student data and backups are stored, and whether that meets your school board's or district's rules.",
+      "Ask whether Base44's AI service keeps or trains on submitted student responses; switch AI marking off until you know.",
+      "Retention cleanup is manual: schedule it, or expired records stay.",
+      "The vendor does not claim FERPA, COPPA or provincial compliance; check what your school's approval process requires."
+    ]
+  },
+  "status": "active",
+  "lastVerified": "2026-12-13",
+  "draft": false,
+  "researchTasks": [
+    "Accepted submission (11 Dec 2026). Jim's questions of 12 Dec answered by Dylan Callens the same day: hosting (Base44/Wix, US by default), retention (teacher-chosen, manual cleanup), compliance (not independently verified, not claimed; school authorisation, hosting and AI-processing arrangements still to verify on his side), and ownership (run personally under The Teachers' Blog, Ontario).",
+    "Name clash: LiteracyPlanet sells a product called Literacy Check. Keep the creator's name and the literacycheck.teachers-blog.com address on the profile.",
+    "Hands-on test planned: Jim declined the free account and will buy the US$25 permanent licence when testing.",
+    "Ask for a published page (or Base44's own documentation) stating the hosting location, so the data residency answer can move from email to Level 1 or 2.",
+    "Send Dylan the profile link once live."
+  ],
+  "dataGaps": [
+    {
+      "field": "standards",
+      "note": "No interoperability standards claimed."
+    },
+    {
+      "field": "integrations",
+      "note": "None mentioned on the site."
+    },
+    {
+      "field": "accessibility",
+      "note": "No accessibility statement found."
+    },
+    {
+      "field": "security",
+      "note": "No certifications; encryption of names and responses is described in the privacy policy."
+    },
+    {
+      "field": "geographic availability",
+      "note": "Not stated; built by an Ontario teacher, priced in US dollars."
+    }
+  ],
+  "media": {
+    "logo": {
+      "src": "/images/directory/literacycheck/logo.webp",
+      "alt": "LiteracyCheck logo",
+      "source": "https://literacycheck.teachers-blog.com/"
+    }
+  }
+}

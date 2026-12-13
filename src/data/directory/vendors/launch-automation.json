@@ -1,0 +1,39 @@
+{
+  "name": "Launch Automation",
+  "website": "https://launchautomation.ai/",
+  "headquarters": {
+    "value": "United States",
+    "source": "https://launchautomation.ai/terms",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "status": "active",
+  "lastVerified": "2026-12-13",
+  "draft": false,
+  "researchTasks": [
+    "Submitted LearnCircle to /submit on 10 and 11 Dec 2026 (Corey Gray, Founder, team@launchautomation.ai). Jim replied 12 Dec asking for a live client, what's standard versus custom, and what US$297 a month includes; Corey answered the same day (see the LearnCircle record).",
+    "Terms say the company is based in the United States and governed by Florida law (Palm Beach County venue); footer links point to Boca Raton. No legal entity or founder is named on the site."
+  ],
+  "dataGaps": [
+    {
+      "field": "legal entity",
+      "note": "Terms and privacy policy name only 'Launch Automation'."
+    },
+    {
+      "field": "founded",
+      "note": "Not stated."
+    },
+    {
+      "field": "size",
+      "note": "Not stated."
+    },
+    {
+      "field": "funding",
+      "note": "Not stated."
+    },
+    {
+      "field": "ownership",
+      "note": "Not stated."
+    }
+  ]
+}

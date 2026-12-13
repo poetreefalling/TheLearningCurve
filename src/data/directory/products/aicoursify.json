@@ -1,0 +1,262 @@
+{
+  "name": "AiCoursify",
+  "vendor": "content-petit",
+  "category": "authoring-tools",
+  "secondaryCategories": [
+    "ai-for-learning"
+  ],
+  "website": "https://www.aicoursify.com/",
+  "summary": "An AI course builder that turns a topic, document, web page or audio recording into an editable outline, lessons and quizzes, then adds narration, presenter or avatar video and translation, and exports to SCORM, PDF, Word, PowerPoint or MP4.",
+  "primaryMarket": {
+    "value": [
+      "creators",
+      "corporate"
+    ],
+    "source": "https://www.aicoursify.com/",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "useCases": {
+    "value": [
+      "Turning a long training guide into short lessons with quizzes",
+      "Drafting a course from a topic and revising the outline before lessons are written",
+      "Adding narration or presenter video to existing course material",
+      "Producing a translated copy of a course"
+    ],
+    "source": "https://www.aicoursify.com/features",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "keyFeatures": {
+    "value": [
+      "Course from a topic, Word, PDF or PowerPoint file, web page or MP3 recording, 5 to 45 lessons",
+      "Outline review before lessons are written; lesson editor with AI rewrites and single-lesson regeneration",
+      "Lesson and course quizzes, assignments and handouts",
+      "Narration with adjustable voices, including your own voice on higher plans",
+      "Animated presentations, AI presenters and avatars, with subtitles",
+      "Whole-course translation",
+      "Export to SCORM, PDF, Word, PowerPoint, MP4 and audio",
+      "Public course pages with enrolment pricing and payouts; team library and mobile apps"
+    ],
+    "source": "https://www.aicoursify.com/features",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "standards": {
+    "value": [
+      "scorm"
+    ],
+    "source": "https://www.aicoursify.com/features",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "pricing": {
+    "value": {
+      "public": true,
+      "from": "$29 a month (Essential)",
+      "notes": "Professional $99 and Elite $249 a month (currency shown as $ only). Plans cap courses (2, 10, 100 a month), narration minutes, avatar video minutes and translations; extra minutes sold in packs. A free account writes the lesson scripts for a first course."
+    },
+    "source": "https://www.aicoursify.com/features",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "pricingModel": {
+    "value": {
+      "basis": "flat",
+      "freeTier": true
+    },
+    "source": "https://www.aicoursify.com/",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "deployment": {
+    "value": [
+      "cloud"
+    ],
+    "source": "https://www.aicoursify.com/",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "aiDisclosure": {
+    "value": {
+      "models": [],
+      "trainsOnCustomerData": "not-disclosed",
+      "notes": "No AI model or provider is named for text, narration or avatars (avatar models are labelled Standard to Avatar 6 Pro). The vendor asked that models, training use, hosting and retention be shown as research ongoing for now."
+    },
+    "source": "https://www.aicoursify.com/features",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "aiProfile": {
+    "toolTypes": [],
+    "audience": [],
+    "areas": {
+      "dataPrivacy": {
+        "answers": [
+          {
+            "question": "Trains AI models on customer data",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "How long prompts and chats are kept",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "Who processes the data",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "AI models used",
+            "level": "research-ongoing"
+          }
+        ]
+      },
+      "learnerOversight": {
+        "answers": [
+          {
+            "question": "Minimum learner age",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "Staff can review AI output before learners see it",
+            "level": "vendor-disclosed",
+            "value": "Yes",
+            "source": "https://www.aicoursify.com/features",
+            "checked": "2026-12-13",
+            "note": "Authors review the outline before lessons are written and edit or regenerate lessons before publishing."
+          },
+          {
+            "question": "Staff can set limits on the AI",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "Staff can see learner conversations",
+            "level": "research-ongoing"
+          }
+        ]
+      },
+      "pedagogy": {
+        "answers": [
+          {
+            "question": "How it responds to learners",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "Answers from your own course content",
+            "level": "vendor-disclosed",
+            "value": "Yes, for authoring",
+            "source": "https://www.aicoursify.com/features",
+            "checked": "2026-12-13",
+            "note": "Builds courses from an uploaded document, web page or recording; this is an authoring tool, not a learner-facing tutor."
+          },
+          {
+            "question": "Shows its sources",
+            "level": "research-ongoing"
+          }
+        ]
+      },
+      "outputOwnership": {
+        "answers": [
+          {
+            "question": "Who owns what the AI produces",
+            "level": "vendor-disclosed",
+            "value": "The service",
+            "source": "https://www.aicoursify.com/terms",
+            "checked": "2026-12-13",
+            "note": "Terms say generated content remains the service's intellectual property; users get a licence to use it within their subscription and can't sell or transfer it without explicit permission. The features page also offers course sales and payouts, so ask how the two fit together."
+          }
+        ]
+      }
+    }
+  },
+  "assurance": {
+    "ai": {
+      "level": "research-ongoing",
+      "finding": "No model provider, training use or retention period is published; the vendor asked us to show these as research ongoing for now. The terms say generated content remains the service's intellectual property, licensed to the user within their subscription.",
+      "sources": [
+        {
+          "title": "AiCoursify terms",
+          "url": "https://www.aicoursify.com/terms"
+        },
+        {
+          "title": "AiCoursify features",
+          "url": "https://www.aicoursify.com/features"
+        }
+      ],
+      "checked": "2026-12-13"
+    },
+    "dataResidency": {
+      "level": "research-ongoing",
+      "finding": "Hosting region and retention of uploaded files and generated courses are not published.",
+      "sources": [
+        {
+          "title": "AiCoursify terms",
+          "url": "https://www.aicoursify.com/terms"
+        }
+      ],
+      "checked": "2026-12-13"
+    },
+    "procurementChecks": [
+      "Ask which AI providers process uploaded documents and whether any trains on them.",
+      "Ask where files and generated courses are stored and for how long; the terms link a separate data deletion page.",
+      "Check the licence on generated content before selling a course built with it.",
+      "Ask which SCORM version the export uses and test it in your LMS."
+    ]
+  },
+  "alternatives": [
+    "coursebox",
+    "courseagent",
+    "easygenerator"
+  ],
+  "evidence": [],
+  "commercialRelationship": {
+    "kind": "none"
+  },
+  "status": "active",
+  "lastVerified": "2026-12-13",
+  "draft": false,
+  "researchTasks": [
+    "Accepted submission (6 Dec 2026). Jim's five questions of 12 Dec: Stefan confirmed Content Petit LLC as operator (terms) and SCORM export (features page), and asked that SCORM version, model providers, training use and opt-outs, hosting regions and retention show as research ongoing for now. Follow up at the 90-day review.",
+    "Output ownership: terms say generated content stays the service's IP and can't be sold without permission, yet the product offers course sales. Ask the vendor to clarify.",
+    "Name styling: the site mostly uses 'AiCoursify', the copyright line 'AICoursify', the submission 'AI Coursify'; also listed elsewhere as CreateAICourse.",
+    "Read the privacy policy and data deletion pages (not opened 13 Dec 2026).",
+    "Send Stefan the profile link once live."
+  ],
+  "dataGaps": [
+    {
+      "field": "SCORM version",
+      "note": "SCORM export claimed without an edition."
+    },
+    {
+      "field": "AI models and providers",
+      "note": "Not published; vendor asked for research ongoing."
+    },
+    {
+      "field": "training on customer data",
+      "note": "Not published."
+    },
+    {
+      "field": "data residency and retention",
+      "note": "Not published."
+    },
+    {
+      "field": "integrations",
+      "note": "None beyond SCORM upload to an LMS."
+    },
+    {
+      "field": "accessibility",
+      "note": "No statement found."
+    },
+    {
+      "field": "security",
+      "note": "No certifications claimed."
+    }
+  ],
+  "media": {
+    "logo": {
+      "src": "/images/directory/aicoursify/logo.webp",
+      "alt": "AiCoursify logo",
+      "source": "https://www.aicoursify.com/"
+    }
+  }
+}
