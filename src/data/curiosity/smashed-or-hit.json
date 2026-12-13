@@ -1,0 +1,26 @@
+{
+  "title": "One word in a question changed what people remembered",
+  "series": "Brain Glitch",
+  "published": "2026-12-15T12:00:00+11:00",
+  "teaser": "People who were asked how fast cars 'smashed' into each other guessed higher speeds, and a week later more of them remembered broken glass that wasn't there.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Smashed or hit? One word changed what people remembered."
+    }
+  ],
+  "body": [
+    "One word in a question changed what people remembered.",
+    "Elizabeth Loftus and John Palmer showed students short films of traffic accidents, then asked: about how fast were the cars going when they hit each other? Other groups got the same question with smashed, collided, bumped or contacted in place of hit.",
+    "The word moved the answer. Average speed guesses ran from 31.8 mph for contacted to 40.8 mph for smashed (about 51 to 66 km/h, our conversion).",
+    "In a second experiment, a week later, everyone was asked whether they had seen any broken glass. There was no broken glass in the film. Out of 50 people in each group, 16 who got smashed said yes, against 7 who got hit and 6 who weren't asked about speed at all.",
+    "Careful how you ask. Send this to the friend who swears they remember it exactly."
+  ],
+  "forDesigners": "The wording of a question can shape the answer it gets. Write survey and quiz items in neutral words, and don't let the question carry the answer.",
+  "sources": [
+    {
+      "label": "Loftus, E.F. & Palmer, J.C. (1974). Reconstruction of automobile destruction: An example of the interaction between language and memory. Journal of Verbal Learning and Verbal Behavior, 13, 585–589, pp. 586–587, Tables 1 and 2.",
+      "url": "https://doi.org/10.1016/S0022-5371(74)80011-3"
+    }
+  ],
+  "related": []
+}

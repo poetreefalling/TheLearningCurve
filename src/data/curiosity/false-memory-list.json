@@ -1,0 +1,25 @@
+{
+  "title": "Read 15 words, then remember one that was never there",
+  "series": "Brain Glitch",
+  "published": "2026-12-20T12:00:00+11:00",
+  "teaser": "Every word on the list is linked to sleep. Sleep isn't on it. In the classic study, people recalled the missing word on 55% of lists like this.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Read 15 words. Then remember one that was never there."
+    }
+  ],
+  "body": [
+    "Read these words: bed, rest, awake, tired, dream, wake, night, blanket, doze, slumber, snore, pillow, peace, yawn, drowsy.",
+    "Now, without looking back: was sleep on the list?",
+    "It wasn't. In Henry Roediger and Kathleen McDermott's experiments, every list was built around one word that never appeared. In their second experiment, people recalled that missing word on 55% of the lists.",
+    "Your brain fills gaps with what fits. Send this to a friend and see if they fall for it."
+  ],
+  "forDesigners": "Learners fill gaps with what fits the pattern. When a plausible wrong answer is close to the right one, name it and show why it's wrong.",
+  "sources": [
+    {
+      "label": "Roediger, H.L. & McDermott, K.B. (1995). Creating false memories: Remembering words not presented in lists. Journal of Experimental Psychology: Learning, Memory, and Cognition, 21(4), 803–814, Experiment 2.",
+      "url": "https://doi.org/10.1037/0278-7393.21.4.803"
+    }
+  ],
+  "related": []
+}

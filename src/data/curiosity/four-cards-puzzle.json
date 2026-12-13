@@ -1,0 +1,40 @@
+{
+  "title": "Four cards, one rule. Which must you turn over?",
+  "series": "Can You Solve It?",
+  "published": "2026-12-21T12:00:00+11:00",
+  "teaser": "Only 2 of 16 students solved the abstract version of this card puzzle. With the same logic about journeys, 10 of 16 did.",
+  "slides": [
+    {
+      "alt": "Puzzle: Can You Solve It? No. 05. Each card has a letter on one side and a number on the other. Rule: every card with a D on one side has a 3 on the other. Four cards show D, K, 3 and 7. Which cards must you turn over to check the rule? Comment before you swipe."
+    },
+    {
+      "alt": "The answer: D and 7. D: there had better be a 3 behind it. 7: if there's a D behind it, the rule is broken. The 3 can't break the rule, whatever is behind it. Neither can the K."
+    },
+    {
+      "alt": "In one study, 2 out of 16 students got it right, shown as 16 dots with 2 highlighted. If you missed it, you're in good company. Wason and Shapiro (1971), Table VI, page 68."
+    },
+    {
+      "alt": "The same logic in everyday clothes: another 16 students got the rule, every time I go to Manchester I travel by car, with towns on one side of each card and ways of travelling on the other. 10 out of 16 got it right, shown as 16 dots with 10 highlighted."
+    },
+    {
+      "alt": "Why your brain slipped, our explanation: same logic, different wrapping. Letters and numbers give you nothing to hold on to, so it's tempting to check the cards the rule names. In a familiar setting it's easier to ask what would break the rule."
+    },
+    {
+      "alt": "For teachers and designers: teach a rule in a setting learners know before you strip it back to symbols. Then ask them what would break it. Send this to someone who loves a logic puzzle."
+    }
+  ],
+  "body": [
+    "Each card has a letter on one side and a number on the other. Rule: every card with a D on one side has a 3 on the other. You see D, K, 3 and 7. Which cards must you turn over to check the rule?",
+    "The answer is D and 7. The D must have a 3 behind it, and a D behind the 7 would break the rule. The 3 can't break it, whatever is on the back.",
+    "Peter Wason and Diana Shapiro gave this version to 16 students; 2 got it right. Another 16 got the same logic as journeys, such as every time I go to Manchester I travel by car, with towns and ways of travelling on the cards. 10 of them got it right.",
+    "Same logic, different wrapping. Send this to someone who loves a logic puzzle."
+  ],
+  "forDesigners": "Teach a rule in a setting learners know before you strip it back to symbols. Then ask them what would break it.",
+  "sources": [
+    {
+      "label": "Wason, P.C. & Shapiro, D. (1971). Natural and contrived experience in a reasoning problem. Quarterly Journal of Experimental Psychology, 23(1), 63–71, Experiment II, p. 68, Table VI.",
+      "url": "https://doi.org/10.1080/00335557143000068"
+    }
+  ],
+  "related": []
+}

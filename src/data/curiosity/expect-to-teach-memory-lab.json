@@ -1,0 +1,44 @@
+{
+  "title": "Learn it as if you'll teach it",
+  "series": "Memory Lab",
+  "published": "2026-12-17T12:00:00+11:00",
+  "teaser": "Students who expected to teach a passage recalled more of it, faster and in better order, than students who expected a test. None of them actually taught.",
+  "slides": [
+    {
+      "alt": "Memory Lab No. 04 cover: Learn it as if you'll teach it. Nobody in this study taught anything. Expecting to was enough to change how they learned."
+    },
+    {
+      "alt": "The experiment: 56 UCLA undergraduates read a passage about the Crimean War. Group 1 was told, you'll teach this to another student. Group 2 was told, you'll be tested on this. Then everyone took the same test. Nobody actually taught. Nestojko and colleagues (2014), Experiment 1."
+    },
+    {
+      "alt": "Expecting to teach, they recalled more: 17% of the passage's idea units against 13% for those expecting a test. Neither group recalled much of a long passage, but the teach group recalled about a third more (our calculation from the two averages). Experiment 1, Figure 1a."
+    },
+    {
+      "alt": "Faster and in better order: ideas recalled per minute, 1.50 expecting to teach against 1.02 expecting a test; organisation score, .81 against .67. The organisation score measures how far people recalled related ideas together. Experiment 1, Figure 1b and 1c."
+    },
+    {
+      "alt": "The authors' verdict, quoted: Instilling an expectation to teach thus seems to be a simple, inexpensive intervention. The teach group also answered more questions about the passage correctly."
+    },
+    {
+      "alt": "Try it tonight, our suggestion: pick your student first. 1, before you open the notes, decide who you'll explain it to. 2, read for the main points and how they connect. 3, close the notes and explain it to them, out loud or on paper."
+    },
+    {
+      "alt": "For teachers and designers: tell learners they'll explain it to a peer before they start, not after. Expecting to teach changes how they study. Save this for your next study session."
+    }
+  ],
+  "body": [
+    "Learn it as if you'll teach it.",
+    "John Nestojko and colleagues had 56 UCLA students read a passage about the Crimean War. Half were told they would teach it to another student; half were told they would be tested. Then everyone took the same test. Nobody taught.",
+    "The students expecting to teach recalled 17% of the passage's ideas, against 13% for those expecting a test. Small numbers, but about a third more (our calculation). They also recalled faster, 1.50 ideas a minute against 1.02, and their recall was better organised.",
+    "The teach group also answered more questions about the passage correctly. The authors call expecting to teach a simple, inexpensive intervention.",
+    "Save this for your next study session."
+  ],
+  "forDesigners": "Tell learners they'll explain it to a peer before they start, not after. Expecting to teach changes how they study.",
+  "sources": [
+    {
+      "label": "Nestojko, J.F., Bui, D.C., Kornell, N. & Bjork, E.L. (2014). Expecting to teach enhances learning and organization of knowledge in free recall of text passages. Memory & Cognition, 42, 1038–1048, Experiment 1, Figure 1.",
+      "url": "https://doi.org/10.3758/s13421-014-0416-z"
+    }
+  ],
+  "related": []
+}

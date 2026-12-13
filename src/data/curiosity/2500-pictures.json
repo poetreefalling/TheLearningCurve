@@ -1,0 +1,26 @@
+{
+  "title": "2,500 pictures, and people remembered the details",
+  "series": "Brain Fact",
+  "published": "2026-12-16T12:00:00+11:00",
+  "teaser": "After seeing 2,500 objects for three seconds each, people picked out the one they'd seen 92.5% of the time, and still did well when the two choices were nearly identical.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Fact. 2,500 pictures. Your memory kept more detail than you'd think."
+    }
+  ],
+  "body": [
+    "Your memory for pictures is bigger than you think.",
+    "In a study by Timothy Brady and colleagues, people viewed pictures of 2,500 objects, each for 3 seconds, over five and a half hours. Then they saw pairs and picked the one they had seen.",
+    "Against a completely new object they were right 92.5% of the time. Against a different object of the same kind, 87.6%. Against the same object in a different state, 87.2%. Guessing would give 50%.",
+    "The authors concluded that long-term memory is capable of storing a massive number of objects with details from the image.",
+    "Send this to someone who says they have a terrible memory."
+  ],
+  "forDesigners": "Distinct, specific images are remembered well. Pick pictures that carry the idea, not generic stock, and show learners the detail that matters.",
+  "sources": [
+    {
+      "label": "Brady, T.F., Konkle, T., Alvarez, G.A. & Oliva, A. (2008). Visual long-term memory has a massive storage capacity for object details. PNAS, 105(38), 14325–14329.",
+      "url": "https://doi.org/10.1073/pnas.0803390105"
+    }
+  ],
+  "related": []
+}
