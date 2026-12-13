@@ -1,0 +1,117 @@
+{
+  "name": "LearnCircle",
+  "vendor": "launch-automation",
+  "category": "course-platforms",
+  "secondaryCategories": [],
+  "website": "https://launchautomation.ai/custom/membership-platform/learncircle",
+  "summary": "A membership learning platform that Launch Automation builds for each client from a working base: sequenced lessons and learning paths, quizzes, certificates, dated cohort releases and a moderated study room, set up on the client's brand, domain and curriculum.",
+  "primaryMarket": {
+    "value": [
+      "creators"
+    ],
+    "source": "https://launchautomation.ai/custom/membership-platform/learncircle",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "useCases": {
+    "value": [
+      "A branded membership site for a course creator or training provider",
+      "Cohort programmes with lessons released on set dates",
+      "Self-paced learning paths with prerequisites"
+    ],
+    "source": "https://launchautomation.ai/custom/membership-platform/learncircle",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "keyFeatures": {
+    "value": [
+      "Sequenced lessons and learning paths with course prerequisites",
+      "Quizzes with a stated 70% pass mark",
+      "Version-stamped completion certificates (not accredited)",
+      "Cohort schedule with dated releases and milestone status",
+      "Moderated study room for learner questions",
+      "Study planner, rubric self-scoring and a 14-question placement check",
+      "Owner workspace for running the platform",
+      "AI study guide that answers from approved material, labelled as AI; the vendor states AI never grades"
+    ],
+    "source": "https://launchautomation.ai/custom/membership-platform/learncircle",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "pricing": {
+    "value": {
+      "public": true,
+      "from": "$297 a month, or $2,673 a year (currency not shown; the vendor quoted US$297 by email)",
+      "notes": "Every project is quoted. The product page says setup or migration work is quoted separately; the vendor told us by email (12 Dec 2026) that the monthly price covers almost any customisation and there is no setup fee. Other upgrades, such as an AI command centre, are sold separately."
+    },
+    "source": "https://launchautomation.ai/custom/membership-platform/learncircle",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "pricingModel": {
+    "value": {
+      "basis": "flat"
+    },
+    "source": "https://launchautomation.ai/custom/membership-platform/learncircle",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "aiDisclosure": {
+    "value": {
+      "models": [],
+      "trainsOnCustomerData": "not-disclosed",
+      "notes": "The study guide answers from approved course material and is labelled as AI; the vendor states AI never grades. No model or provider is named for LearnCircle. Launch Automation's privacy policy names OpenAI for its website-building service; it doesn't say whether that applies here."
+    },
+    "source": "https://launchautomation.ai/custom/membership-platform/learncircle",
+    "checked": "2026-12-13",
+    "origin": "verified"
+  },
+  "alternatives": [
+    "thinkific",
+    "teachable"
+  ],
+  "evidence": [],
+  "commercialRelationship": {
+    "kind": "none"
+  },
+  "status": "active",
+  "lastVerified": "2026-12-13",
+  "draft": false,
+  "researchTasks": [
+    "Jim asked on 12 Dec for (1) a live client site, (2) what's standard versus custom-built, (3) what US$297 a month includes. Corey answered (1) and (3); (2) is unanswered.",
+    "Client site given: fundingandcredit.org (Bo Knows Business, a free business-funding education community). Its footer says 'Powered by Launch Automation'; LearnCircle isn't named and the courses sit behind a free sign-up. Confirm it runs LearnCircle before citing it as a customer.",
+    "Pricing conflict: the product page says setup or migration is quoted separately; the email says there is no setup fee. Ask which is current and get it on the page.",
+    "Launch Automation sells 28 niche versions of the same membership platform (LegalCircle, DentalCircle, TaxCircle…). This record covers LearnCircle only.",
+    "The public demo runs on a workers.dev subdomain; hosting and data storage aren't stated. Ask, along with which AI provider runs the study guide and whether learner data trains it."
+  ],
+  "dataGaps": [
+    {
+      "field": "standards",
+      "note": "No SCORM, LTI or other standards claimed."
+    },
+    {
+      "field": "integrations",
+      "note": "Defined per client in the quote; none listed."
+    },
+    {
+      "field": "deployment",
+      "note": "Not stated."
+    },
+    {
+      "field": "data privacy",
+      "note": "No storage location or retention stated for LearnCircle members."
+    },
+    {
+      "field": "accessibility",
+      "note": "No statement found."
+    },
+    {
+      "field": "security",
+      "note": "No certifications claimed."
+    },
+    {
+      "field": "payments",
+      "note": "Not stated on the product page."
+    }
+  ]
+}
