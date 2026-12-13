@@ -1,0 +1,21 @@
+{
+  "title": "Only 5.4% of 130 instructional design job ads asked for a degree in instructional design itself",
+  "subtitle": "Degree field named in 130 full-time US instructional design and instructional technologist postings on Indeed, May 2023",
+  "type": "bar",
+  "unit": "% of job ads",
+  "highlight": "Instructional design or learning technology",
+  "series": [
+    { "label": "Any field accepted", "value": 57.7 },
+    { "label": "No field listed", "value": 20.0 },
+    { "label": "Adjacent field (e.g. education technology, business, training)", "value": 16.9 },
+    { "label": "Instructional design or learning technology", "value": 5.4 }
+  ],
+  "yMax": 100,
+  "source": {
+    "authors": "Weber, N. L., McCarthy, C., Campbell, K., & Bauer, H.",
+    "year": 2024,
+    "doi": "10.30935/cedtech/14606",
+    "url": "https://files.eric.ed.gov/fulltext/EJ1437352.pdf",
+    "figureOrTable": "Table 5, p. 6"
+  }
+}
