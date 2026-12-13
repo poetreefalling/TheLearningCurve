@@ -113,5 +113,12 @@
       "field": "payments",
       "note": "Not stated on the product page."
     }
-  ]
+  ],
+  "media": {
+    "logo": {
+      "src": "/images/directory/learncircle/logo.webp",
+      "alt": "LearnCircle logo",
+      "source": "https://launchautomation.ai/custom/membership-platform/learncircle"
+    }
+  }
 }

@@ -151,5 +151,12 @@
       "field": "geographic availability",
       "note": "Not stated; built by an Ontario teacher, priced in US dollars."
     }
-  ]
+  ],
+  "media": {
+    "logo": {
+      "src": "/images/directory/literacycheck/logo.webp",
+      "alt": "LiteracyCheck logo",
+      "source": "https://literacycheck.teachers-blog.com/"
+    }
+  }
 }
