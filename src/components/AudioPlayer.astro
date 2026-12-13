@@ -1,0 +1,35 @@
+---
+// "Listen to this article": the narrated version under the hero, from the article's `audio`
+// frontmatter (docs/audio.md). A plain <audio> element, so it works with every browser's own
+// controls, keyboard and screen reader. preload="none": nothing downloads until the reader presses play.
+import type { Article } from '../lib/articles';
+interface Props { article: Article }
+const au = Astro.props.article.data.audio!;
+const mins = Math.max(1, Math.round(au.durationSeconds / 60));
+---
+
+<section class="listen measure" aria-label="Listen to this article" data-pagefind-ignore>
+  <div class="listen-head">
+    <svg class="listen-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4v16M16 8v8M20 11v2" /></svg>
+    <span class="listen-title">Listen to this article</span>
+    <span class="listen-meta">{mins} min · Read by {au.voice}</span>
+  </div>
+  <audio controls preload="none" src={au.src}>
+    <a href={au.src}>Download the audio (MP3)</a>
+  </audio>
+  <p class="listen-note">
+    A narrated version of this article, made with an AI voice from a script we checked against the text. Charts and
+    sources are on this page. Also in our <a href="/podcast.xml">podcast feed</a>.
+  </p>
+</section>
+
+<style>
+  .listen { margin: 20px auto 0; padding: 14px 16px 12px; background: var(--surface); border: 1px solid var(--rule); border-left: 4px solid var(--band); }
+  .listen-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; margin-bottom: 10px; }
+  .listen-icon { width: 20px; height: 20px; fill: none; stroke: var(--ink); stroke-width: 2; stroke-linecap: round; flex: none; }
+  .listen-title { font: 600 15px/1.2 var(--label); color: var(--ink); }
+  .listen-meta { font: 400 13px/1.2 var(--sans); color: var(--muted); }
+  .listen audio { width: 100%; display: block; }
+  .listen-note { font: 400 12.5px/1.5 var(--sans); color: var(--muted); margin: 8px 0 0; }
+  .listen-note a { color: var(--muted); }
+</style>

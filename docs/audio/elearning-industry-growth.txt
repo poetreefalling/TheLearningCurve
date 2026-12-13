@@ -1,0 +1,67 @@
+The Learning Curve. eLearning industry trends: where the growth is. By Jim Lounsbury. This is an audio version of the article, read by an AI voice. The charts, sources and links are on the page at the learning curve dot net.
+
+How big is the eLearning industry, and is it still growing? Search for an answer and you'll find confident figures from market-research firms, each to the decimal point, that disagree with each other by hundreds of billions of dollars. So we went to numbers that are audited: the annual reports and earnings releases of the public companies that sell online learning, plus the longest-running open survey of US training spend.
+
+Read category by category, those numbers tell a consistent story. The pandemic boom is over. Growth has slowed almost everywhere, it has moved from individual buyers to employers, and the sector is consolidating, through take-overs, take-privates and one bankruptcy.
+
+Four numbers set the scene. The highest headline estimate of the 2025 eLearning market is about three point three times the lowest. US organisations spent 102.8 billion US dollars on training in 2025. Udemy Business brought in 524 million dollars in 2025, about two-thirds of Udemy's sales. And Duolingo's revenue passed one billion dollars in 2025, up from 162 million in 2020.
+
+First, why we didn't use the market-size figures.
+
+Every eLearning industry article quotes a market size. The trouble is choosing one. For 2025, the headline estimates we found on research firms' own pages range from 111 billion dollars to 370 billion. Market Research Future puts the global eLearning market at about 111 billion. IMARC Group puts it at about 370 billion, more than three times as much. Two others, Grand View Research and Fortune Business Insights, sit near the top, though they size an e-learning services market.
+
+The gap is mostly about definitions: what counts as eLearning, whether services and staff are in, whether school technology is. The methods are in paid reports we couldn't open and check. So the rest of this piece uses two kinds of number you can trace: survey totals with a published method, and company revenue from filings. They cover only part of the industry, and big private companies are missing, but every figure links to its source on the page.
+
+Corporate training: a hundred-billion-dollar market that has stopped growing.
+
+Training magazine surveys US organisations' training budgets every year. Its total crossed 100 billion dollars for the first time in 2022 and has hovered there since. Spend rose from 83 billion dollars in 2019 to 101.6 billion in 2022, as organisations moved training online. Since then it has barely moved: 101.8 billion in 2023, 98 billion in 2024, and 102.8 billion in 2025. Prices rose over the same years, so in real terms that's a fall.
+
+These are nominal figures from a survey projected to the whole US company universe, so treat small year-to-year moves with caution. The same reports show each employee getting less: 40 hours of training in 2025, down from 62.4 in 2022.
+
+The workplace platform vendors show the slowdown in their own accounts. Docebo, a listed corporate learning platform, still grows, but more slowly every year. Its revenue grew 66 per cent in 2021. By 2025 growth was down to about 12 per cent, taking revenue to 242.7 million dollars. Skillsoft, a long-standing corporate content library, has gone backwards: revenue fell to 513 million dollars in its year to January 2026, from 555 million three years earlier, and in July 2026 it sold its instructor-led Global Knowledge business. Two other big names, Cornerstone and Instructure, no longer publish accounts at all, because private-equity owners took them private.
+
+Course-creator platforms: flat sales, growth from payments.
+
+For independent course creators, the best public window is Thinkific, which reports how much its creators sell, not just its own revenue. That figure, gross merchandise volume, jumped during the pandemic and has been flat since. Creators' sales on Thinkific rose from 276 million dollars in 2020 to 415 million in 2021. Since 2023 they have stayed at about 445 to 460 million a year. Thinkific itself described 2025 as having remained consistent at 460 million dollars.
+
+Thinkific's own revenue still grew 9 per cent in 2025, to 73.2 million dollars, but most of the growth came from taking payments for creators: commerce revenue rose 32 per cent, while subscriptions rose 5 per cent. In other words, the platform is earning more from each creator's sales, not seeing more sales.
+
+The private platforms publish only cumulative marketing figures. Kajabi says its creators have earned over 10 billion dollars in total since it was founded in 2010. That's a company claim with no yearly breakdown, so it can't tell us whether the market is growing.
+
+Course marketplaces: employers have replaced individual buyers.
+
+Udemy's accounts show the biggest shift in the industry most clearly. Its consumer course store has shrunk every year since 2021, and its business arm, which sells course libraries to employers, took over. In 2021 Udemy made 329 million dollars from individual learners buying courses, and 187 million from businesses. By 2022 the two were almost level, and from 2023 business sales were the larger part. By 2025 consumer revenue had fallen to 266 million dollars, while Udemy Business reached 524 million, about two-thirds of the total.
+
+Total revenue barely moved in 2025, at 790 million dollars. Seven weeks before those results came out, Udemy had agreed to combine with Coursera. The deal completed on the eleventh of May 2026, and Udemy shares were delisted. On a like-for-like basis, counting Udemy's results before the merger, the combined company's revenue was down about 3 per cent in the third quarter of 2026, with consumer revenue down about 9 per cent.
+
+Online degrees and language apps: a bankruptcy and a billion-dollar app.
+
+The sharpest contrast is between online degrees and consumer apps. 2U, which ran online degree programmes for universities, was one of the best-known companies in the space. Duolingo sells a language app with a free tier.
+
+2U's revenue peaked at 963 million dollars in 2022. In 2023 it fell to 946 million, and that included 88 million in one-off payments for exiting degree programmes. In July 2024, 2U filed for Chapter 11 bankruptcy, and it left bankruptcy that September as a private company.
+
+Coursera, which sells degrees alongside courses, grew steadily but more slowly each year: 41 per cent in 2021, then 9 per cent in both 2024 and 2025, to 757.5 million dollars.
+
+Duolingo grew between 39 and 55 per cent every year from 2021 to 2025, passing one billion dollars in 2025, more than 2U ever made. That revenue rests on a very large daily habit: the article's chart shows Duolingo's daily active users climbing from about 8 million at the end of 2020 to almost 53 million at the end of 2025.
+
+Even Duolingo is slowing. Its third-quarter 2026 revenue was 309 million dollars, against 272 million a year earlier, growth of about 14 per cent, well below the 39 per cent of 2025.
+
+Five years of consolidation.
+
+The other way to read the industry is through who is still independent and listed. In October 2021, Clearlake completed its take-private of Cornerstone OnDemand, announced at an enterprise value of about 5.2 billion dollars. In July 2024, 2U filed for Chapter 11, emerging as a private company that September. In November 2024, KKR and Dragoneer completed their take-private of Instructure, the company behind Canvas, announced at about 4.8 billion dollars. In May 2026, Coursera completed its combination with Udemy. And in July 2026, Skillsoft sold its instructor-led Global Knowledge business.
+
+What it means if you build courses.
+
+These are company accounts, not learning research, and they cover only listed businesses. They say nothing about whether learners learned. But four patterns are clear enough to act on.
+
+One: the buyer has changed. Across marketplaces and platforms, growth has come from employers buying for staff, not individuals buying for themselves. Courses that answer an organisation's question, what will staff be able to do, and how will we know, are aligned with where the money is going.
+
+Two: more platform revenue doesn't mean more course sales. Thinkific's creators sold about the same in 2025 as in 2023. If your own sales are flat, you're not alone; the market for one-off courses has stopped expanding.
+
+Three: habit beats completion. The fastest-growing business in this sample is built on short daily practice, not long courses. That fits what the research says about spacing and retrieval, which our library covers in its entries on microlearning and cognitive load.
+
+Four: be sceptical of market-size headlines, including in pitch decks and vendor reports. Ask what's counted, and whether you can see the method.
+
+Jim Lounsbury adds a view from inside the market. He writes: From inside the market we're seeing organisations working overtime to address the Assurance of Learning challenges that come with a rapid rise in online course delivery and heavy AI use, from both the course creator and the course taker side. At Avondale University, where I have spent the past year and a half developing microcredentials and short courses, we're doing research into what Assurance of Learning looks like at scale, and are putting frameworks around what the industry can expect from a university-helmed short course or microcredential. To remain an exemplar in learning delivery, higher education has some work ahead to formalise Assurance of Learning into short courses and microcredentials, considering the growth in the industry.
+
+That's the end of the article. The interactive charts, every source, and a short reader poll are on the page at the learning curve dot net. Thanks for listening.

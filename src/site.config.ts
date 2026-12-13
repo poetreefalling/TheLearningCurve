@@ -26,6 +26,8 @@ export const SITE = {
   // /advertising: the public advertising page and policy. Media kit requests post to /api/enquiry.
   // `policyUpdated` is the "last changed" date shown on the page: change it whenever the policy does.
   advertising: { email: 'advertising@thelearningcurve.net', policyUpdated: '2026-11-14' },
+  // /podcast.xml: the owner email Apple and Spotify show in their dashboards (docs/audio.md).
+  podcast: { email: 'jim@thelearningcurve.net' },
 };
 
 // The main navigation (v2). Each entry is a hub page; the article sections below sit inside them,

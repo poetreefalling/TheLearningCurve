@@ -23,6 +23,7 @@ import FeatureLadder from '../../components/story/FeatureLadder.astro';
 import PlanCalculator from '../../components/story/PlanCalculator.astro';
 import Stat from '../../components/story/Stat.astro';
 import ReaderPoll from '../../components/ReaderPoll.astro';
+import AudioPlayer from '../../components/AudioPlayer.astro';
 import DayBudget from '../../components/feature/DayBudget.astro';
 import ConditionsCheck from '../../components/feature/ConditionsCheck.astro';
 import EvidenceMap from '../../components/feature/EvidenceMap.astro';
@@ -161,6 +162,8 @@ const components = { ResearchCard, Chart, Callout, Figure, PlatformLink, Compari
         <figcaption>{d.hero.caption}{heroCredit(a) && <span class="credit">{heroCredit(a)}</span>}</figcaption>
       )}
     </figure>
+
+    {d.audio && <AudioPlayer article={a} />}
 
     <section class="short-answer measure" aria-label="The short answer">
       <div class="label">The short answer</div>
