@@ -515,6 +515,16 @@ const articles = defineCollection({
         })
         .optional(),
       readerCheck: readerCheck.optional(),
+      // A narrated version (docs/audio.md). `src` is a file in public/, e.g. /audio/<slug>.mp3.
+      // Shown as a player under the hero and listed in /podcast.xml once the article is live.
+      audio: z
+        .object({
+          src: z.string().regex(/^\/audio\/[a-z0-9-]+\.mp3$/),
+          durationSeconds: z.number().int().positive(),
+          bytes: z.number().int().positive(),
+          voice: z.string().default('an AI voice'), // "Read by …" on the player and in the feed
+        })
+        .optional(),
       // The Listening Post: readers leave a note after the article (docs/listening-post.md)
       listeningPost: z
         .object({

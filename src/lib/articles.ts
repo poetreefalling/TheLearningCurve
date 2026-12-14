@@ -1,5 +1,6 @@
 import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
 import { SITE } from '../site.config';
+import { existsSync, statSync } from 'node:fs';
 
 export type Article = CollectionEntry<'articles'>;
 
@@ -59,6 +60,13 @@ function check(all: Article[]) {
       ['library', 'guide', 'trends'].includes(a.data.kind) && a.data.published >= READER_CHECKS_FROM
     ) {
       problems.push(`${where}: needs a readerCheck (a quiz or a poll; see docs/editorial.md section 11)`);
+    }
+    if (a.data.audio) {
+      const file = `public${a.data.audio.src}`;
+      if (!existsSync(file)) problems.push(`${where}: audio.src ${a.data.audio.src} is not in public/`);
+      else if (statSync(file).size !== a.data.audio.bytes) {
+        problems.push(`${where}: audio.bytes is ${a.data.audio.bytes} but ${file} is ${statSync(file).size} bytes`);
+      }
     }
     const inlinePoll = body.includes('<ReaderPoll');
     if (a.data.readerCheck?.placement === 'inline' && !inlinePoll) {
