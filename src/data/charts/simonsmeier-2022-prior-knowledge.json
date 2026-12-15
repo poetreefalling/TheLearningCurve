@@ -1,0 +1,19 @@
+{
+  "title": "Prior knowledge predicted where learners finished (r = .53) but not how much they gained (r = −.06)",
+  "subtitle": "Average correlations of pretest knowledge with three outcomes, with 95% confidence intervals, from a meta-analysis of 493 studies and 126,050 learners",
+  "type": "dotRange",
+  "unit": "correlation with prior knowledge (r)",
+  "highlight": "Normalised knowledge gain",
+  "series": [
+    { "label": "Posttest knowledge", "value": 0.531, "low": 0.509, "high": 0.552 },
+    { "label": "Normalised knowledge gain", "value": -0.059, "low": -0.150, "high": 0.034 },
+    { "label": "Absolute knowledge gain", "value": -0.263, "low": -0.370, "high": -0.149 }
+  ],
+  "source": {
+    "authors": "Simonsmeier, B. A., Flaig, M., Deiglmayr, A., Schalk, L., & Schneider, M.",
+    "year": 2022,
+    "doi": "10.1080/00461520.2021.1939700",
+    "url": "https://www.uni-trier.de/fileadmin/fb1/prof/PSY/PAE/Team/Schneider/SimonsmeierEtAl2021.pdf",
+    "figureOrTable": "Table 2"
+  }
+}
