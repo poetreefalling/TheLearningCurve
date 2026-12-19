@@ -1,0 +1,44 @@
+{
+  "title": "Of 868 new papers on AI in education, 32 met Stanford SCALE's standard for strong causal evidence",
+  "subtitle": "Papers added to the SCALE Research Repository, 1 October 2025 to 30 June 2026, and how many passed each step",
+  "type": "column",
+  "format": "number",
+  "categories": [
+    "Added to the repository",
+    "Trials or quasi-experiments",
+    "Human review",
+    "Met the standard"
+  ],
+  "series": [
+    {
+      "id": "papers",
+      "label": "Papers",
+      "values": [
+        868,
+        201,
+        97,
+        32
+      ]
+    }
+  ],
+  "views": {
+    "all": {},
+    "kept": {
+      "focus": [
+        3
+      ]
+    }
+  },
+  "notes": [
+    "A language model screened papers first; Stanford researchers then reviewed the shortlist against a codebook based on What Works Clearinghouse standards.",
+    "With the 20 papers from the March 2026 review, the evidence base now holds 52 papers.",
+    "Most new studies involve university students rather than school pupils, and many are preprints, so the authors warn the findings should not be treated as broadly generalisable across US schools."
+  ],
+  "sources": [
+    {
+      "label": "Walker, Fesler, Martinez Claeys, Agnew & Loeb (2026), The Evidence Base on AI in K-12: A November 2026 Review, Stanford SCALE Initiative",
+      "url": "https://scale.stanford.edu/ai/evidence-base-review/evidence-base-ai-k12-november-review",
+      "figureOrTable": "Box 1, Methodology & Considerations: How many papers did we identify?"
+    }
+  ]
+}

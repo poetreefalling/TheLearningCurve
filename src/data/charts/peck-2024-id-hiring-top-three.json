@@ -1,0 +1,22 @@
+{
+  "title": "Seven in ten hiring managers put the portfolio in their top three; one in five put education there",
+  "subtitle": "What 101 self-identified instructional design hiring managers named among the top three things they consider when hiring (self-selected online sample, 2023 survey; respondents chose up to three)",
+  "type": "bar",
+  "unit": "% of hiring managers",
+  "highlight": "Education",
+  "series": [
+    { "label": "Interview", "value": 91.1 },
+    { "label": "Portfolio", "value": 72.3 },
+    { "label": "Professional experience", "value": 61.4 },
+    { "label": "Mock project assignment", "value": 45.5 },
+    { "label": "Education", "value": 20.8 },
+    { "label": "Cover letter", "value": 5.0 }
+  ],
+  "yMax": 100,
+  "source": {
+    "authors": "Peck, D.",
+    "year": 2024,
+    "url": "https://www.devlinpeck.com/content/id-hiring-manager-report",
+    "figureOrTable": "\"Evaluating an Applicant\" section"
+  }
+}
