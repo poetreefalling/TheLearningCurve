@@ -1,0 +1,18 @@
+{
+  "title": "Learners with little prior knowledge did better with more help (d = 0.51); learners who knew more did better with less (d = −0.43)",
+  "subtitle": "Pooled effect of high-assistance over low-assistance instruction, with 95% confidence intervals, across 176 effect sizes from 60 experiments (5,924 participants)",
+  "type": "dotRange",
+  "unit": "effect size of more assistance (Cohen's d)",
+  "highlight": "Low prior knowledge",
+  "series": [
+    { "label": "Low prior knowledge", "value": 0.505, "low": 0.26, "high": 0.75 },
+    { "label": "High prior knowledge", "value": -0.428, "low": -0.647, "high": -0.209 }
+  ],
+  "source": {
+    "authors": "Tetzlaff, L., Simonsmeier, B., Peters, T., & Brod, G.",
+    "year": 2025,
+    "doi": "10.1016/j.learninstruc.2025.102142",
+    "url": "https://d-nb.info/1398457086/34",
+    "figureOrTable": "Section 7.2, Main results"
+  }
+}
