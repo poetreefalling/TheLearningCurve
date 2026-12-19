@@ -19,6 +19,7 @@ reach to non-followers first, then follows.
   15 words).
 - Australian spelling, no emoji, brand fonts and colours (docs/design.md).
 - Jim approves by merging the PR. Nothing is published to Instagram before its media is live on main.
+  The one exception: Buzzfy's own trial reels (below), which Jim allowed on 14 Dec 2026.
 - Never spend ad money. Boost recommendations go in the weekly scorecard for Jim to approve.
 
 ## Weekly rhythm
@@ -62,3 +63,14 @@ reach to non-followers first, then follows.
   read the account's recent media and skip anything already posted (idempotent). Report the permalink.
 - **Weekly scorecard (Mondays):** followers, reach to non-followers, sends, saves and the best post,
   against the 625-a-week pace, with one boost recommendation for Jim to approve.
+
+## Buzzfy
+
+Buzzfy (connector) is linked to @learn1ng.curve. At Jim's instruction (14 Dec 2026) it runs as Buzzfy
+does: it makes trial reels from our published reels (new openings, reshares, reply stickers, subtitles,
+background edits, its own caption wording) and posts them to non-followers at its own daily times.
+Routines don't pause, edit or flag them, and don't count them as a breach of the approval rule above.
+The weekly scorecard lists them apart from our own posts (ig_posts with buzzfy_trial_reels) and uses
+ig_weekly_summary and ig_reel_checkup for reach, skip rate and views against the account's normal.
+Anything else Buzzfy can do (publishing our posts, comment replies, DMs, automations, AI images) still
+needs Jim's say-so.
