@@ -1,0 +1,41 @@
+{
+  "title": "Is this floor flat? Why optical illusions work",
+  "series": "Brain Glitch",
+  "published": "2026-12-22T12:00:00+11:00",
+  "teaser": "The bump in this floor is only paint. Your eye gets a flat image, so your brain bets on the likeliest 3D world, and here it bets wrong.",
+  "slides": [
+    {
+      "alt": "Brain Glitch cover: a long corridor with a black and white checkerboard floor that seems to rise in a wave halfway along. Headline: Is this floor flat? Look at the bump, then swipe."
+    },
+    {
+      "alt": "The same floor from above: dead flat. The checkerboard paint is stretched into long curved shapes in the middle, drawn so it lines up from one spot only, marked camera. Our drawing, computed from a bumped floor in 3D."
+    },
+    {
+      "alt": "Why it works, part 1: your eye only ever gets a flat picture, so your brain has to work out the depth. Richard Gregory, quoted: retinal images are inherently ambiguous. Gregory (1997), Philosophical Transactions of the Royal Society B."
+    },
+    {
+      "alt": "Why it works, part 2: so your brain places a bet. Gregory, quoted: perceptions are similar to predictive hypotheses of science. Tiles that bulge and squeeze are what a bump would give you, so the bet is a bump, even when you know the floor is flat."
+    },
+    {
+      "alt": "Try another one: which line is longer? Two lines of the same length, one with fins pointing out and one with arrowheads. Neither, measure them. Gregory's explanation: the fins work like depth cues and the brain scales the line as if it were nearer or further away. Other explanations have been proposed."
+    },
+    {
+      "alt": "For teachers and designers: learners see what they expect to see. Before you show a diagram, tell them what to look for, then show it from a second angle. Send this to someone who'd swear the floor bends."
+    }
+  ],
+  "body": [
+    "Is this floor flat? It is. The bump is paint.",
+    "We drew a corridor, built a bumped checkerboard floor in 3D, then worked out the flat paint that looks exactly the same from one spot. From above, the pattern is stretched into long curves. From the camera's spot, it bulges.",
+    "Why does it fool you? The image at the back of your eye is flat, so your brain has to work out the depth. The psychologist Richard Gregory wrote that retinal images are inherently ambiguous, and argued that what we see is the brain's best guess, similar to the predictive hypotheses of science. Tiles that bulge and squeeze are what a bump would give you, so the brain bets on a bump.",
+    "The same idea is Gregory's explanation of the Müller-Lyer lines: the fins act like depth cues, so the brain scales two equal lines as if one were further away. It's one explanation among several.",
+    "Send this to someone who'd swear the floor bends."
+  ],
+  "forDesigners": "Learners see what they expect to see. Before you show a diagram, tell them what to look for, then show it from a second angle.",
+  "sources": [
+    {
+      "label": "Gregory, R.L. (1997). Knowledge in perception and illusion. Philosophical Transactions of the Royal Society of London B, 352(1358), 1121–1127 (abstract; full text on richardgregory.org, sections 1 and 5).",
+      "url": "https://doi.org/10.1098/rstb.1997.0095"
+    }
+  ],
+  "related": []
+}
