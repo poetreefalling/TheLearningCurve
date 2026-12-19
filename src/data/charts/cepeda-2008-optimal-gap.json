@@ -1,0 +1,20 @@
+{
+  "title": "The best gap before a review grew from 1 day to 21 as the test moved from 1 week to 10 weeks away",
+  "subtitle": "Gap between first study and review that gave the best recall, at each delay before the final test (Cepeda et al., 2008; 1,354 adults learning 32 trivia facts online; best of the gaps tested)",
+  "type": "bar",
+  "unit": "days between first study and review",
+  "highlight": "Test in 10 weeks",
+  "series": [
+    { "label": "Test in 1 week", "value": 1 },
+    { "label": "Test in 5 weeks", "value": 11 },
+    { "label": "Test in 10 weeks", "value": 21 },
+    { "label": "Test in 50 weeks", "value": 21 }
+  ],
+  "source": {
+    "authors": "Cepeda, N. J., Vul, E., Rohrer, D., Wixted, J. T., & Pashler, H.",
+    "year": 2008,
+    "doi": "10.1111/j.1467-9280.2008.02209.x",
+    "url": "https://escholarship.org/uc/item/0kp5q19x",
+    "figureOrTable": "Figure 3 and Results, p. 4 (recall)"
+  }
+}
