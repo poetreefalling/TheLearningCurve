@@ -1,0 +1,25 @@
+{
+  "title": "You picked this face. Or did you?",
+  "series": "Brain Glitch",
+  "published": "2026-12-22T12:00:00+11:00",
+  "teaser": "People chose the more attractive of two faces, were secretly handed the other one, and mostly didn't notice. Then they explained why they'd chosen it.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. You picked this face. Then you explained a choice you never made."
+    }
+  ],
+  "body": [
+    "You pick the more attractive of two faces. The researcher hands you your choice and asks why you picked it. Except it isn't your choice.",
+    "In Johansson, Hall and colleagues' experiment, 120 people did this with pairs of faces. On some trials a hidden second card swapped the faces. Of 354 swapped trials, only 46 (13%) were spotted at the time, and no more than 26% were caught at all.",
+    "Then people gave reasons for a choice they had not made. The researchers called it choice blindness.",
+    "Your reasons can come after the choice. Send this to the friend who always knows why."
+  ],
+  "forDesigners": "Asking learners why they chose an answer doesn't always show how they chose it. Watch what they do as well as what they say.",
+  "sources": [
+    {
+      "label": "Johansson, P., Hall, L., Sikström, S. & Olsson, A. (2005). Failure to detect mismatches between intention and outcome in a simple decision task. Science, 310(5745), 116–119.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16210542/"
+    }
+  ],
+  "related": []
+}

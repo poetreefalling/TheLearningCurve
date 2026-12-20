@@ -1,0 +1,25 @@
+{
+  "title": "Hear it twice and it feels truer, even when you know better",
+  "series": "Brain Glitch",
+  "published": "2026-12-27T12:00:00+11:00",
+  "teaser": "Repeated claims feel more true. A 2015 study found that happens even when people already know the right answer.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Hear it twice. It feels truer, even when you know better."
+    }
+  ],
+  "body": [
+    "Hear it twice and it feels truer.",
+    "Repeated statements are easier to process, and research on the illusory truth effect shows people judge them more true than new ones. The assumption was that knowing the answer would protect you.",
+    "Fazio and colleagues tested that. Their finding: \"Contrary to prior suppositions, illusory truth effects occurred even when participants knew better.\" They call it knowledge neglect: when a claim feels easy to process, people don't always check it against what they know.",
+    "Our example in the reel, \"The Atlantic is the largest ocean on Earth\", is ours, not the study's. (It's the Pacific.) Repetition isn't evidence. Send this to someone who forwards everything twice."
+  ],
+  "forDesigners": "Never repeat a misconception to correct it without stating the right answer more often and more clearly than the wrong one.",
+  "sources": [
+    {
+      "label": "Fazio, L.K., Brashier, N.M., Payne, B.K. & Marsh, E.J. (2015). Knowledge does not protect against illusory truth. Journal of Experimental Psychology: General, 144(5), 993–1002, abstract.",
+      "url": "https://doi.org/10.1037/xge0000098"
+    }
+  ],
+  "related": []
+}

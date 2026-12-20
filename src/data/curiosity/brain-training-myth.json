@@ -1,0 +1,47 @@
+{
+  "title": "\"Brain-training games make you smarter\": myth or fact?",
+  "series": "Myth or Fact?",
+  "published": "2026-12-26T12:00:00+11:00",
+  "teaser": "A review of the evidence found brain-training games make you better at the games, with little evidence they help with distant tasks or everyday thinking.",
+  "slides": [
+    {
+      "alt": "Cover: Myth or Fact? No. 05. 'Brain-training games make you smarter.' A few minutes of puzzles a day and your brain sharpens. Myth or fact? Make your call, then swipe. A giant marigold question mark fills the top right."
+    },
+    {
+      "alt": "The claim: supporters pointed to 132 papers. Brain-training companies and their backers said the science was in. A team of psychologists led by Daniel Simons read the evidence: the 132 papers cited in a supporters' open letter, plus studies cited by leading companies."
+    },
+    {
+      "alt": "The test: getting better at the game isn't the question. 1, do you improve on the trained task itself? 2, on a closely related task you didn't practise? 3, on distant tasks, and in everyday life? That's what 'smarter' would mean."
+    },
+    {
+      "alt": "The result: the further from the game, the thinner the evidence. Evidence of improvement, in the review's own words: the trained tasks, extensive. Closely related tasks, less. Distant tasks and everyday thinking, little."
+    },
+    {
+      "alt": "The verdict: mostly myth. US$2 million paid in 2016 by Lumos Labs, maker of Lumosity, to settle US Federal Trade Commission charges of deceptive advertising; the $50 million judgment was reduced for financial hardship. Simons et al. (2016), page 104."
+    },
+    {
+      "alt": "What is true: practice makes you better at what you practise. 'If you practice remembering playing cards, you'll get really good at remembering playing cards.' Daniel Simons, University of Illinois news release, 3 October 2016."
+    },
+    {
+      "alt": "For teachers and designers: skills transfer less than we hope. Practise the thing you want learners to get better at. Send this to someone with a daily brain-training streak."
+    }
+  ],
+  "body": [
+    "\"Brain-training games make you smarter.\" Myth or fact?",
+    "Daniel Simons and colleagues reviewed the evidence brain-training supporters pointed to, including 132 papers cited in an open letter and studies cited by leading companies.",
+    "Their conclusion: extensive evidence that training improves performance on the trained tasks, less evidence for closely related tasks, and little evidence for distant tasks or everyday cognitive performance. In 2016, Lumos Labs paid US$2 million to settle US Federal Trade Commission charges of deceptive advertising over Lumosity.",
+    "Verdict: mostly myth. You get better at what you practise. Send this to someone with a daily brain-training streak."
+  ],
+  "forDesigners": "Skills transfer less than we hope. Practise the thing you want learners to get better at.",
+  "sources": [
+    {
+      "label": "Simons, D.J., Boot, W.R., Charness, N. et al. (2016). Do \"brain-training\" programs work? Psychological Science in the Public Interest, 17(3), abstract and pp. 104, 113–114.",
+      "url": "https://doi.org/10.1177/1529100616661983"
+    },
+    {
+      "label": "University of Illinois (2016). Researchers: Little evidence that brain-training games yield real-world benefits (news release, 3 October 2016).",
+      "url": "https://las.illinois.edu/news/2016-10-03/researchers-little-evidence-brain-training-games-yield-real-world-benefits"
+    }
+  ],
+  "related": []
+}

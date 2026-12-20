@@ -1,0 +1,25 @@
+{
+  "title": "Doodling helped people remember a dull phone message",
+  "series": "Memory Lab",
+  "published": "2026-12-26T12:00:00+11:00",
+  "teaser": "In one small study, people who shaded shapes while listening to a boring message recalled 29% more on a surprise test.",
+  "slides": [
+    {
+      "alt": "Reel cover: Memory Lab. Keep doodling. In one study, doodlers recalled 29% more of a dull phone message."
+    }
+  ],
+  "body": [
+    "Doodling through a dull call? Keep going.",
+    "Andrade had 40 people listen to a monotonous mock phone message. Half shaded printed shapes while they listened. The doodlers did better at the listening task and recalled 29% more on a surprise memory test.",
+    "It's one small study, and the doodling was shading shapes, not free drawing. Whether doodling works by stopping the mind from wandering is still to be tested.",
+    "Send this to the colleague who doodles in every meeting."
+  ],
+  "forDesigners": "A simple task for the hands may help people stay with a long listening task. Don't read doodling as not paying attention.",
+  "sources": [
+    {
+      "label": "Andrade, J. (2010). What does doodling do? Applied Cognitive Psychology, 24(1), 100–106.",
+      "url": "https://doi.org/10.1002/acp.1561"
+    }
+  ],
+  "related": []
+}

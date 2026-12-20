@@ -1,0 +1,24 @@
+{
+  "title": "Knowing about the invisible gorilla doesn't help you see the rest",
+  "series": "Brain Glitch",
+  "published": "2026-12-25T12:00:00+11:00",
+  "teaser": "Everyone who knew the famous gorilla video spotted the gorilla. They were no better at noticing the other surprises.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. You know the gorilla. So did knowing it help people spot what else changed?"
+    }
+  ],
+  "body": [
+    "In the famous 1999 video, people counting basketball passes often missed a gorilla walking through the game: only about half noticed it.",
+    "In 2010 Daniel Simons made a new video with the gorilla plus two more surprises: a curtain that changed colour and a player who left the game. Every one of the 23 people who already knew the original spotted the gorilla. But only 17% of them noticed the curtain or the player, against 29% of the 41 who didn't know it. The difference wasn't statistically significant: knowing didn't help.",
+    "Finding the surprise you expect can stop you looking for the next one. Send this to the friend who never misses anything."
+  ],
+  "forDesigners": "Telling learners what to look for helps them find that thing, not everything else. If a second point matters, point to it too.",
+  "sources": [
+    {
+      "label": "Simons, D.J. (2010). Monkeying around with the gorillas in our midst: familiarity with an inattentional-blindness task does not improve the detection of unexpected events. i-Perception, 1, 3–6, Table 1.",
+      "url": "https://doi.org/10.1068/i0386"
+    }
+  ],
+  "related": []
+}
