@@ -1,0 +1,19 @@
+{
+  "title": "Told why a dull lesson mattered, undergraduates scored 5.87 of 7 on conceptual questions, against 5.27 without a reason",
+  "subtitle": "Mean scores on a surprise 14-item test after a 20-minute text lesson on correlations: 69 undergraduates given a short written rationale, 67 given none (7 conceptual and 7 factual items)",
+  "type": "groupedBar",
+  "unit": "items correct (out of 7)",
+  "highlight": "Rationale given",
+  "series": [
+    { "label": "Conceptual items (d = 0.39)", "values": { "No rationale": 5.27, "Rationale given": 5.87 } },
+    { "label": "Factual items (not significant)", "values": { "No rationale": 5.70, "Rationale given": 6.07 } }
+  ],
+  "yMax": 7,
+  "source": {
+    "authors": "Jang, H.",
+    "year": 2008,
+    "doi": "10.1037/a0012841",
+    "url": "https://selfdeterminationtheory.org/SDT/documents/2008_Jang_JEP.pdf",
+    "figureOrTable": "Table 1"
+  }
+}
