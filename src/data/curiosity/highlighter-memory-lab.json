@@ -1,0 +1,48 @@
+{
+  "title": "Your highlighter isn't doing much",
+  "series": "Memory Lab",
+  "published": "2026-12-24T12:00:00+11:00",
+  "teaser": "Five learning researchers rated ten study techniques on the evidence. Practice testing and spaced practice came out on top; highlighting was rated low.",
+  "slides": [
+    {
+      "alt": "Memory Lab No. 05 cover: Your highlighter isn't doing much. Five researchers rated ten popular study techniques. Highlighting was rated low."
+    },
+    {
+      "alt": "The review: ten study techniques, judged on the evidence. Who: five learning researchers, Dunlosky, Rawson, Marsh, Nathan and Willingham. What: ten techniques students really use, from rereading to self-testing. Rated: how useful each one is, on the research available. Source: Dunlosky et al. (2013), Psychological Science in the Public Interest 14(1)."
+    },
+    {
+      "alt": "The ratings. High utility: practice testing and distributed practice. Low utility: summarisation, highlighting, the keyword mnemonic, imagery for text and rereading. Dunlosky et al. (2013), introduction, page 5."
+    },
+    {
+      "alt": "In their words: 'In most situations that have been examined and with most participants, highlighting does little to boost performance.' They add that it 'may actually hurt performance on higher-level tasks that require inference making.'"
+    },
+    {
+      "alt": "One study they review: an hour of highlighting, no better a week later. Read: articles of about 8,000 words, in 1 hour. Groups: some highlighted as they read, some just read. A week on: a 54-question multiple-choice test, and the highlighting groups did not outperform the readers. Fowler and Barker (1974), Experiment 1, as described by Dunlosky et al., pages 19 to 20."
+    },
+    {
+      "alt": "Try it instead, our suggestion: swap the pen for a blank page. 1, read a section once and close the book. 2, write down everything you remember, then check what you missed. 3, do it again in a few days. Testing and spacing are the two rated high."
+    },
+    {
+      "alt": "For teachers and designers: highlighting feels like work. Build in a quick recall check instead. Send this to the friend with the four-colour highlighter set."
+    }
+  ],
+  "body": [
+    "Your highlighter isn't doing much.",
+    "Dunlosky and four colleagues rated ten study techniques students really use on the research behind each. Two were rated high utility: practice testing and distributed practice. Five were rated low, including highlighting and rereading.",
+    "Their summary: \"In most situations that have been examined and with most participants, highlighting does little to boost performance.\" In one study they review, students who highlighted while reading about 8,000 words did no better on a test a week later than students who just read.",
+    "The ratings are the authors' judgement of how useful each technique is, not proof that highlighting does nothing. Our suggestion: read a section, close the book, write down what you remember, and come back to it in a few days.",
+    "Save this for exam season, or send it to the friend with the four-colour highlighter set."
+  ],
+  "forDesigners": "Highlighting feels like work. Build in a quick recall check instead.",
+  "sources": [
+    {
+      "label": "Dunlosky, J., Rawson, K.A., Marsh, E.J., Nathan, M.J. & Willingham, D.T. (2013). Improving students' learning with effective learning techniques: Promising directions from cognitive and educational psychology. Psychological Science in the Public Interest, 14(1).",
+      "url": "https://doi.org/10.1177/1529100612453266"
+    },
+    {
+      "label": "Association for Psychological Science (2013). Which study strategies make the grade? (news release)",
+      "url": "https://www.psychologicalscience.org/news/releases/which-study-strategies-make-the-grade.html"
+    }
+  ],
+  "related": []
+}

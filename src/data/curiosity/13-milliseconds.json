@@ -1,0 +1,25 @@
+{
+  "title": "13 milliseconds is enough to catch what a picture shows",
+  "series": "Brain Fact",
+  "published": "2026-12-24T12:00:00+11:00",
+  "teaser": "Pictures flashed for just 13 thousandths of a second, and people still spotted the one they were looking for better than chance.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Fact. 13 ms. Long enough for your brain to catch what a picture shows."
+    }
+  ],
+  "body": [
+    "13 milliseconds. That's 13 thousandths of a second.",
+    "Potter and colleagues told people what to look for, then flashed a stream of 6 or 12 new pictures at 13, 27, 53 or 80 ms each. Even at 13 ms, people spotted the target better than chance, even when they were told what to look for only after the pictures had gone.",
+    "Not perfectly: detection got better as the pictures stayed up longer. But the authors conclude that \"conceptual understanding can be achieved when a novel picture is presented as briefly as 13 ms\".",
+    "Send this to the friend who \"didn't see a thing\"."
+  ],
+  "forDesigners": "People get the gist of an image almost instantly. Make sure a slide's picture says the same thing as its words.",
+  "sources": [
+    {
+      "label": "Potter, M.C., Wyble, B., Hagmann, C.E. & McCourt, E.S. (2014). Detecting meaning in RSVP at 13 ms per picture. Attention, Perception, & Psychophysics, 76, 270–279.",
+      "url": "https://doi.org/10.3758/s13414-013-0605-z"
+    }
+  ],
+  "related": []
+}

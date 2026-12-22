@@ -1,0 +1,29 @@
+{
+  "title": "\"An emotion only lasts 90 seconds\": myth or fact?",
+  "series": "Myth or Fact?",
+  "published": "2027-01-09T12:00:00+11:00",
+  "teaser": "The 90-second rule comes from one neuroanatomist's memoir about her anger. When researchers timed 27 emotions, even the shortest lasted about half an hour on average.",
+  "slides": [
+    {"alt": "Cover: Myth or Fact? No. 07. 'An emotion only lasts 90 seconds.' After that, it's your mind keeping it alive. Myth or fact? Make your call, then swipe. A giant marigold question mark fills the top right."},
+    {"alt": "The claim: it began with one scientist's anger. Neuroanatomist Jill Bolte Taylor wrote in her 2008 memoir, My Stroke of Insight: 'Within 90 seconds from the initial trigger, the chemical component of my anger has completely dissipated from my blood…' One person, one emotion. No study is cited for the number."},
+    {"alt": "The test: so researchers asked how long feelings really last. Who: 233 high-school students, average age 17. Asked: to recall recent emotional episodes and say how long each lasted. Emotions: 27, from sadness and joy to shame and boredom. It ends: for half of them, the first moment you no longer feel it. Verduyn and Lavrijsen, 2015, Motivation and Emotion."},
+    {"alt": "The result: even the shortest emotion lasted far longer. Half an hour: shame, the shortest, on average. 120 hours: sadness, the longest, on average. On average, even shame outlasted 90 seconds about 20 times over."},
+    {"alt": "The verdict: Mostly myth. 2 hours: how long the typical emotion lasted before it first faded (the median). Feelings in the study lasted hours, not seconds. But the second half of the claim has something to it."},
+    {"alt": "What is true: going over it again does keep it going. Emotions that came with a lot of rumination, replaying it in your head, lasted longest. So did emotions about events that mattered to people. 'Rumination refers to the enduring activation of the cognitive component of an emotional response.' It's a link in what people recalled, not proof you can switch a feeling off."},
+    {"alt": "For teachers and designers: a setback can colour a whole lesson. Don't expect a 90-second reset: give learners a next step, not time to stew. Send this to someone who swears by the 90-second rule."}
+  ],
+  "body": [
+    "\"An emotion only lasts 90 seconds.\" After that, the popular post says, it's your mind keeping it alive.",
+    "The number comes from neuroanatomist Jill Bolte Taylor's 2008 memoir, My Stroke of Insight, where she describes the chemical component of her anger dissipating from her blood within 90 seconds. It's one scientist describing one emotion, and no study is cited for the number.",
+    "Verduyn and Lavrijsen asked 233 high-school students to recall recent emotional episodes and say how long each lasted, across 27 emotions. The typical emotion lasted about 2 hours before it first faded. Shame was the shortest, at about half an hour on average; sadness the longest, at about 120 hours.",
+    "Verdict: mostly myth. But the second half has something to it. Emotions that came with a lot of rumination, going over it again and again, lasted longest, and so did emotions about events that mattered. It's a link in what people recalled, not proof you can switch a feeling off. Send this to someone who swears by the 90-second rule."
+  ],
+  "forDesigners": "A setback can colour a whole lesson. Don't expect a 90-second reset: give learners a next step, not time to stew.",
+  "sources": [
+    {"label": "Bolte Taylor, J. (2008). My Stroke of Insight: A Brain Scientist's Personal Journey. Viking. Quoted from a reader's highlight on Goodreads.", "url": "https://www.goodreads.com/notes/5029888-my-stroke-of-insight/96658883-minnie/5e9fde93-5d47-44f1-b856-4a36c5e1e543"},
+    {"label": "Shortform, Jill Bolte Taylor's 90-Second Rule for Emotion Management (book summary noting no study is cited).", "url": "https://shortform.com/blog/jill-bolte-taylors-90-second-rule"},
+    {"label": "Verduyn, P. & Lavrijsen, S. (2015). Which emotions last longest and why: The role of event importance and rumination. Motivation and Emotion, 39, 119–127.", "url": "https://ppw.kuleuven.be/okp/_pdf/Verduyn2015WELLA.pdf"},
+    {"label": "BPS Research Digest, Why sadness lasts longer than other emotions (average durations of 120 hours for sadness and half an hour for shame).", "url": "https://www.bps.org.uk/research-digest/why-sadness-lasts-longer-other-emotions"}
+  ],
+  "related": []
+}
