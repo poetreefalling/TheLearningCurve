@@ -1,0 +1,280 @@
+{
+  "name": "FormGPT",
+  "vendor": "formgpt",
+  "category": "ai-for-learning",
+  "secondaryCategories": [
+    "assessment-credentialing"
+  ],
+  "website": "https://formgpt.co/",
+  "summary": "Writes quizzes, tests and surveys from a prompt or an uploaded document and publishes them as editable Google Forms in your own Drive, with answer keys and points. Works on the web, as a Chrome extension and from AI assistants such as Claude and ChatGPT.",
+  "primaryMarket": {
+    "value": [
+      "schools",
+      "corporate"
+    ],
+    "source": "https://formgpt.co/",
+    "checked": "2026-12-23",
+    "origin": "vendor-supplied"
+  },
+  "useCases": {
+    "value": [
+      "Turning a handout or notes into a self-marking Google Forms quiz",
+      "Adding new questions to a form that is already live",
+      "Drafting surveys, feedback forms and registration forms"
+    ],
+    "source": "https://formgpt.co/",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "keyFeatures": {
+    "value": [
+      "Multiple-choice, true/false, short-answer and mixed quizzes, with answer keys and points",
+      "Preview and edit questions in the FormGPT studio before publishing",
+      "Creates forms from a prompt or from PDF, Word, text and Markdown files up to 5 MB",
+      "Adds questions to an existing form from its edit link",
+      "Chrome extension and Google Workspace add-ons",
+      "Connector (MCP) that lets Claude, ChatGPT and other assistants create forms, add questions and read responses"
+    ],
+    "source": "https://formgpt.co/",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "integrations": {
+    "value": [
+      "Google Forms",
+      "Google Drive",
+      "Google Docs",
+      "Google Slides",
+      "Claude",
+      "ChatGPT"
+    ],
+    "source": "https://formgpt.co/google-form-mcp",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "pricing": {
+    "value": {
+      "public": true,
+      "from": "Free; Pro from $12 a month or $39 a year",
+      "notes": "Also $3.99 a week (currency shown as $ only). The free plan allows 1 new form and 1 addition to an existing form a day, 3 a week and 5 a month. Pro removes the limits and adds file uploads. No school or team plan is listed."
+    },
+    "source": "https://formgpt.co/subscription/pricing",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "pricingModel": {
+    "value": {
+      "basis": "flat",
+      "freeTier": true
+    },
+    "source": "https://formgpt.co/subscription/pricing",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "deployment": {
+    "value": [
+      "cloud"
+    ],
+    "source": "https://formgpt.co/privacy",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "dataPrivacy": {
+    "value": {
+      "dataResidency": [],
+      "notes": "Account details, drafts and encrypted Google access tokens are kept on cloud hosting for as long as needed to provide the service; no region is named. Uploads are read for their text and not kept as files. Google access is limited to forms and to Drive files FormGPT creates or opens, not the whole Drive. The policy doesn't mention students or schools."
+    },
+    "source": "https://formgpt.co/privacy",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "aiDisclosure": {
+    "value": {
+      "models": [
+        "gpt-4o-mini"
+      ],
+      "trainsOnCustomerData": "not-disclosed",
+      "notes": "Uses OpenAI's API, typically gpt-4o-mini or a successor. The policy says Google user data isn't used to train external AI models, but doesn't cover prompts and uploaded files."
+    },
+    "source": "https://formgpt.co/privacy",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "aiProfile": {
+    "toolTypes": [
+      "quiz generation"
+    ],
+    "audience": [
+      "Teachers and tutors",
+      "Trainers"
+    ],
+    "areas": {
+      "dataPrivacy": {
+        "answers": [
+          {
+            "question": "Trains AI models on customer data",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "How long prompts and chats are kept",
+            "level": "vendor-disclosed",
+            "value": "As long as needed to provide the service",
+            "source": "https://formgpt.co/privacy",
+            "checked": "2026-12-23",
+            "note": "Uploaded files are read for their text and not kept as files. No fixed period is given for prompts and drafts."
+          },
+          {
+            "question": "Who processes the data",
+            "level": "vendor-disclosed",
+            "value": "OpenAI, plus unnamed cloud hosting and database providers",
+            "source": "https://formgpt.co/privacy",
+            "checked": "2026-12-23"
+          },
+          {
+            "question": "AI models used",
+            "level": "vendor-disclosed",
+            "value": "OpenAI gpt-4o-mini or a successor",
+            "source": "https://formgpt.co/privacy",
+            "checked": "2026-12-23"
+          }
+        ]
+      },
+      "learnerOversight": {
+        "answers": [
+          {
+            "question": "Minimum learner age",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "Staff can review AI output before learners see it",
+            "level": "vendor-disclosed",
+            "value": "Yes",
+            "source": "https://formgpt.co/",
+            "checked": "2026-12-23",
+            "note": "Questions can be previewed and edited before the form is published, and edited later in Google Forms."
+          },
+          {
+            "question": "Staff can set limits on the AI",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "Staff can see learner conversations",
+            "level": "research-ongoing"
+          }
+        ]
+      },
+      "pedagogy": {
+        "answers": [
+          {
+            "question": "How it responds to learners",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "Answers from your own course content",
+            "level": "vendor-disclosed",
+            "value": "Yes, for writing questions",
+            "source": "https://formgpt.co/",
+            "checked": "2026-12-23",
+            "note": "Builds questions from an uploaded document; learners don't chat with it."
+          },
+          {
+            "question": "Shows its sources",
+            "level": "research-ongoing"
+          }
+        ]
+      },
+      "outputOwnership": {
+        "answers": [
+          {
+            "question": "Who owns what the AI produces",
+            "level": "vendor-disclosed",
+            "value": "The user, for form drafts",
+            "source": "https://formgpt.co/terms",
+            "checked": "2026-12-23",
+            "note": "Users keep ownership of their prompts, uploads and form drafts. The terms don't deal with AI-written text separately."
+          }
+        ]
+      }
+    }
+  },
+  "assurance": {
+    "ai": {
+      "level": "vendor-disclosed",
+      "finding": "Text generation and the transcription of scanned files run on OpenAI's API, typically gpt-4o-mini or a successor. Google user data is not used to train external AI models.",
+      "caveat": "The policy doesn't say whether prompts and uploads that aren't Google user data are used for training, and it doesn't state OpenAI's position.",
+      "sources": [
+        {
+          "title": "FormGPT privacy policy",
+          "url": "https://formgpt.co/privacy"
+        }
+      ],
+      "checked": "2026-12-23"
+    },
+    "dataResidency": {
+      "level": "research-ongoing",
+      "finding": "Hosting region and database providers are not named.",
+      "sources": [
+        {
+          "title": "FormGPT privacy policy",
+          "url": "https://formgpt.co/privacy"
+        }
+      ],
+      "checked": "2026-12-23"
+    },
+    "procurementChecks": [
+      "Ask who operates the service: no company or jurisdiction is named in the terms or privacy policy.",
+      "Don't upload documents that contain student information until you know how prompts and files are handled.",
+      "The AI assistant connector can read form responses, so check what happens to student names and answers before using it with a class.",
+      "Check AI-written questions and answer keys before using them for marks."
+    ]
+  },
+  "alternatives": [
+    "wayground",
+    "brisk-teaching",
+    "magicschool-ai"
+  ],
+  "evidence": [],
+  "commercialRelationship": {
+    "kind": "none"
+  },
+  "status": "active",
+  "draft": true,
+  "researchTasks": [
+    "Submitted 12 Dec 2026. Jim's questions (sent 23 Dec): who runs it; whether prompts and uploads train AI; school terms and student information; Pro price and free limits (since found on the pricing page).",
+    "HELD AS DRAFT: Jim's email says we need these answers before listing. When they arrive, update the record, set draft to false and add lastVerified, here and on the vendor record.",
+    "Still to ask: does the connector store the form responses it reads?",
+    "Submission says fill-in-the-blank; confirm by testing. Free trial access is enough for a hands-on test.",
+    "Confirm the currency is US dollars.",
+    "Refund policy page not opened."
+  ],
+  "dataGaps": [
+    {
+      "field": "training on customer data",
+      "note": "Covered for Google user data only."
+    },
+    {
+      "field": "minimum learner age",
+      "note": "No age requirement in the terms."
+    },
+    {
+      "field": "data residency",
+      "note": "No region or host named."
+    },
+    {
+      "field": "standards",
+      "note": "None claimed; output is a Google Form."
+    },
+    {
+      "field": "accessibility",
+      "note": "No statement found on the pages opened."
+    },
+    {
+      "field": "security",
+      "note": "No certifications found; tokens described as encrypted."
+    },
+    {
+      "field": "geographic availability",
+      "note": "Not stated."
+    }
+  ]
+}

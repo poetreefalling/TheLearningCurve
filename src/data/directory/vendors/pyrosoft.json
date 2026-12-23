@@ -1,0 +1,34 @@
+{
+  "name": "Pyrosoft Inc.",
+  "website": "https://www.pyrosoftinc.com/",
+  "legalEntity": "Pyrosoft Inc.",
+  "status": "active",
+  "lastVerified": "2026-12-23",
+  "draft": false,
+  "researchTasks": [
+    "Submitted Firefly to /submit on 16 Dec 2026 (Matthew Lane, Director).",
+    "The About page says its first portable simulator came out in 1994, but gives no founding year."
+  ],
+  "dataGaps": [
+    {
+      "field": "headquarters",
+      "note": "Offices in Toronto, Ontario and Parma, Ohio; neither is called the head office."
+    },
+    {
+      "field": "founded",
+      "note": "Not stated; first simulator introduced in 1994."
+    },
+    {
+      "field": "size",
+      "note": "Not stated."
+    },
+    {
+      "field": "ownership",
+      "note": "Not stated."
+    },
+    {
+      "field": "funding",
+      "note": "Not stated."
+    }
+  ]
+}

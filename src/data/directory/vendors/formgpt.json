@@ -1,0 +1,35 @@
+{
+  "name": "FormGPT",
+  "website": "https://formgpt.co/",
+  "status": "active",
+  "draft": true,
+  "researchTasks": [
+    "Submitted FormGPT to /submit on 12 Dec 2026 as 'FormGPT Team, Founder team' (formgpt.co@gmail.com). No person or company is named there, on the About page, in the terms or in the privacy policy. Jim's email of 23 Dec asks who runs it."
+  ],
+  "dataGaps": [
+    {
+      "field": "legal entity",
+      "note": "No company named in the terms or privacy policy; the terms say governing law will be set once a primary jurisdiction is chosen."
+    },
+    {
+      "field": "headquarters",
+      "note": "Not stated."
+    },
+    {
+      "field": "founded",
+      "note": "Not stated."
+    },
+    {
+      "field": "size",
+      "note": "Not stated."
+    },
+    {
+      "field": "ownership",
+      "note": "Not stated."
+    },
+    {
+      "field": "funding",
+      "note": "Not stated."
+    }
+  ]
+}

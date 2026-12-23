@@ -1,0 +1,35 @@
+{
+  "name": "Second Principle Labs (Cotton)",
+  "website": "https://www.heycotton.app/",
+  "headquarters": {
+    "value": "Mumbai, India",
+    "source": "https://www.heycotton.app/terms",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "legalEntity": "Second Principle Labs Private Limited",
+  "status": "active",
+  "lastVerified": "2026-12-23",
+  "draft": false,
+  "researchTasks": [
+    "Submitted Cotton to /submit on 14 Dec 2026 (Girish Lakshminarayana, Founder)."
+  ],
+  "dataGaps": [
+    {
+      "field": "founded",
+      "note": "Not stated."
+    },
+    {
+      "field": "size",
+      "note": "Not stated."
+    },
+    {
+      "field": "ownership",
+      "note": "Not stated."
+    },
+    {
+      "field": "funding",
+      "note": "Not stated."
+    }
+  ]
+}
