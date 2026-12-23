@@ -1,0 +1,279 @@
+{
+  "name": "Cotton",
+  "vendor": "second-principle-labs",
+  "category": "ai-for-learning",
+  "secondaryCategories": [],
+  "website": "https://www.heycotton.app/for/instructional-designers",
+  "summary": "A general AI assistant for Chrome with a set of tools for instructional designers: sourced research, interview notes, lesson pages, self-marking quizzes and step-by-step job aids. It drafts and waits for your approval. By its own account, not an authoring tool or an LMS.",
+  "primaryMarket": {
+    "value": [
+      "corporate",
+      "creators"
+    ],
+    "source": "https://www.heycotton.app/for/instructional-designers",
+    "checked": "2026-12-23",
+    "origin": "vendor-supplied"
+  },
+  "useCases": {
+    "value": [
+      "Gathering evidence for and against a design question, with a source for each finding",
+      "Taking notes from interviews with subject-matter experts",
+      "Drafting a lesson page, quiz or job aid to share by link",
+      "Collecting comments from several reviewers"
+    ],
+    "source": "https://www.heycotton.app/for/instructional-designers",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "keyFeatures": {
+    "value": [
+      "Research findings with a source and a strength rating for each",
+      "Interview notes from Zoom, Meet, Teams and Webex calls without a bot joining",
+      "Lesson pages with a spoken version, checked against their sources",
+      "Quizzes that mark themselves, shared by link with no learner account",
+      "Job aids with a screenshot for each step",
+      "A separate review link for each reviewer",
+      "Never sends, posts, pays or deletes without the user's approval"
+    ],
+    "source": "https://www.heycotton.app/for/instructional-designers",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "integrations": {
+    "value": [
+      "Chrome",
+      "Google Docs",
+      "Google Sheets",
+      "Google Slides",
+      "Gmail"
+    ],
+    "source": "https://www.heycotton.app/for/instructional-designers",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "pricing": {
+    "value": {
+      "public": true,
+      "from": "Free starter credits; paid plans from $15 a month",
+      "notes": "1,000 free credits once, no card. Starter $15 (1,800 credits), Plus $35 (4,200), Pro $70 (8,500) and Max $150 (18,000) a month; yearly billing gives two months free. Extra credits $10 per 1,000. Currency shown as $ only. Lesson pages and evidence boards use more credits than a quiz."
+    },
+    "source": "https://www.heycotton.app/for/instructional-designers",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "pricingModel": {
+    "value": {
+      "basis": "usage",
+      "freeTier": false,
+      "trial": true
+    },
+    "source": "https://www.heycotton.app/for/instructional-designers",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "deployment": {
+    "value": [
+      "cloud"
+    ],
+    "source": "https://www.heycotton.app/privacy",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "dataPrivacy": {
+    "value": {
+      "dataResidency": [
+        "United Kingdom"
+      ],
+      "notes": "Account data and saved items are stored in London; some services are in the US, under standard contractual clauses or an equivalent safeguard. Deleting an account removes data straight away, with backups cleared within 30 days. Learners' lesson results are deleted after 90 days."
+    },
+    "source": "https://www.heycotton.app/privacy",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "aiDisclosure": {
+    "value": {
+      "models": [],
+      "trainsOnCustomerData": "no",
+      "notes": "The policy names providers, not models: OpenRouter and the providers it routes to, Anthropic (Claude), ElevenLabs and Deepgram for speech, among others. It says they aren't allowed to keep the data or train on it."
+    },
+    "source": "https://www.heycotton.app/privacy",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "aiProfile": {
+    "toolTypes": [
+      "research assistant",
+      "lesson drafting",
+      "quiz generation"
+    ],
+    "audience": [
+      "Instructional designers",
+      "Curriculum researchers",
+      "Educational content writers"
+    ],
+    "areas": {
+      "dataPrivacy": {
+        "answers": [
+          {
+            "question": "Trains AI models on customer data",
+            "level": "vendor-disclosed",
+            "value": "No",
+            "source": "https://www.heycotton.app/privacy",
+            "checked": "2026-12-23",
+            "note": "The policy says its AI providers may not keep data or train on it."
+          },
+          {
+            "question": "How long prompts and chats are kept",
+            "level": "vendor-disclosed",
+            "value": "While the account exists",
+            "source": "https://www.heycotton.app/privacy",
+            "checked": "2026-12-23",
+            "note": "Removed when the account is deleted, with backups cleared within 30 days."
+          },
+          {
+            "question": "Who processes the data",
+            "level": "vendor-disclosed",
+            "value": "OpenRouter and the providers it routes to, Anthropic, ElevenLabs, Deepgram and others listed in the policy",
+            "source": "https://www.heycotton.app/privacy",
+            "checked": "2026-12-23"
+          },
+          {
+            "question": "AI models used",
+            "level": "research-ongoing"
+          }
+        ]
+      },
+      "learnerOversight": {
+        "answers": [
+          {
+            "question": "Minimum learner age",
+            "level": "vendor-disclosed",
+            "value": "16 to hold an account",
+            "source": "https://www.heycotton.app/terms",
+            "checked": "2026-12-23",
+            "note": "Opening a shared lesson page needs no account and has no age limit."
+          },
+          {
+            "question": "Staff can review AI output before learners see it",
+            "level": "vendor-disclosed",
+            "value": "Yes",
+            "source": "https://www.heycotton.app/for/instructional-designers",
+            "checked": "2026-12-23",
+            "note": "Cotton drafts; the designer reviews and shares."
+          },
+          {
+            "question": "Staff can set limits on the AI",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "Staff can see learner conversations",
+            "level": "research-ongoing"
+          }
+        ]
+      },
+      "pedagogy": {
+        "answers": [
+          {
+            "question": "How it responds to learners",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "Answers from your own course content",
+            "level": "research-ongoing"
+          },
+          {
+            "question": "Shows its sources",
+            "level": "vendor-disclosed",
+            "value": "Yes, in research and lesson pages",
+            "source": "https://www.heycotton.app/for/instructional-designers",
+            "checked": "2026-12-23",
+            "note": "Each research finding carries its source."
+          }
+        ]
+      },
+      "outputOwnership": {
+        "answers": [
+          {
+            "question": "Who owns what the AI produces",
+            "level": "vendor-disclosed",
+            "value": "The user",
+            "source": "https://www.heycotton.app/terms",
+            "checked": "2026-12-23",
+            "note": "The terms say content Cotton makes for you is yours."
+          }
+        ]
+      }
+    }
+  },
+  "assurance": {
+    "ai": {
+      "level": "vendor-disclosed",
+      "finding": "AI requests go to OpenRouter and the providers it routes to, Anthropic, and speech services from ElevenLabs and Deepgram. The policy says none may keep the data or train on it.",
+      "caveat": "Specific models are not named.",
+      "sources": [
+        {
+          "title": "Cotton privacy policy",
+          "url": "https://www.heycotton.app/privacy"
+        }
+      ],
+      "checked": "2026-12-23"
+    },
+    "dataResidency": {
+      "level": "vendor-disclosed",
+      "finding": "Account data and saved items are stored in London (Supabase and Vercel). Some services run in the US, under standard contractual clauses or an equivalent safeguard. No Australian hosting is mentioned.",
+      "sources": [
+        {
+          "title": "Cotton privacy policy",
+          "url": "https://www.heycotton.app/privacy"
+        }
+      ],
+      "checked": "2026-12-23"
+    },
+    "procurementChecks": [
+      "Agree how people on a call will be told and asked for consent before using interview notes: no bot appears in the meeting, and the pages we read give no guidance.",
+      "The extension works inside the accounts you're signed in to, so check your organisation's rules on browser extensions.",
+      "There is no SCORM or xAPI export; lesson pages and quizzes are shared by link.",
+      "Budget by credits: ask how many a typical lesson page or evidence board uses."
+    ]
+  },
+  "alternatives": [
+    "notebooklm",
+    "perplexity",
+    "mindsmith"
+  ],
+  "evidence": [],
+  "commercialRelationship": {
+    "kind": "none"
+  },
+  "status": "active",
+  "lastVerified": "2026-12-23",
+  "draft": false,
+  "researchTasks": [
+    "Submitted 14 Dec 2026. Jim's questions (sent 23 Dec): consent and notice for call notes; how evidence strength is rated; WCAG testing of lesson pages and quizzes; customers or a case study.",
+    "The product page offers call notes, but the privacy policy describes only listening to tab audio that the user turns on. Clarify that these are the same feature.",
+    "Submission says 'established, with paying customers'; no customers are named on the site.",
+    "A free trial covers a hands-on test."
+  ],
+  "dataGaps": [
+    {
+      "field": "AI models",
+      "note": "Providers named, models not."
+    },
+    {
+      "field": "standards",
+      "note": "The page says there is no SCORM or xAPI export."
+    },
+    {
+      "field": "accessibility",
+      "note": "No conformance statement found for lesson pages or quizzes."
+    },
+    {
+      "field": "security",
+      "note": "No certifications found on the pages opened."
+    },
+    {
+      "field": "geographic availability",
+      "note": "Not stated; desktop Chrome only."
+    }
+  ]
+}

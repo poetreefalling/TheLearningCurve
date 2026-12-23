@@ -1,0 +1,120 @@
+{
+  "name": "Pyrosoft Firefly",
+  "vendor": "pyrosoft",
+  "category": "emerging-technologies",
+  "secondaryCategories": [],
+  "website": "https://www.pyrosoftinc.com/fire-simulators",
+  "summary": "Portable fire extinguisher simulator for workplace safety training. Trainees aim a 10 lb (4.5 kg) training extinguisher at a projected fire, with no flame or discharge, and instructors can build scenes from photos of their own workplace. Physical equipment, to rent, lease or buy.",
+  "primaryMarket": {
+    "value": [
+      "corporate"
+    ],
+    "source": "https://www.pyrosoftinc.com/industrial",
+    "checked": "2026-12-23",
+    "origin": "vendor-supplied"
+  },
+  "useCases": {
+    "value": [
+      "Hands-on extinguisher practice without live fire",
+      "Practising on a scene built from a photo of the team's own equipment",
+      "New-starter and refresher safety sessions led by an instructor"
+    ],
+    "source": "https://www.pyrosoftinc.com/fire-simulators",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "keyFeatures": {
+    "value": [
+      "70 x 40 inch projection screen, short-throw projector and Windows computer",
+      "10 lb (4.5 kg) stored-pressure training extinguisher",
+      "Software for building custom scenes from workplace photos",
+      "Adjustable difficulty and record keeping",
+      "Packs into one shipping case, 58 lb (26 kg) in total"
+    ],
+    "source": "https://www.pyrosoftinc.com/industrial",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "pricing": {
+    "value": {
+      "public": false,
+      "notes": "By quote. Short-term rental uses pre-purchased tokens, each covering four hours of simulator use; long-term rental, lease and purchase are also offered."
+    },
+    "source": "https://www.pyrosoftinc.com/rent",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "pricingModel": {
+    "value": {
+      "basis": "quote"
+    },
+    "source": "https://www.pyrosoftinc.com/rent",
+    "checked": "2026-12-23",
+    "origin": "verified"
+  },
+  "geographicAvailability": {
+    "value": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Australia",
+      "Germany",
+      "United Arab Emirates"
+    ],
+    "source": "https://www.pyrosoftinc.com/",
+    "checked": "2026-12-23",
+    "origin": "vendor-supplied"
+  },
+  "assurance": {
+    "procurementChecks": [
+      "Check your local rules on extinguisher training: Pyrosoft says US regulator OSHA doesn't certify its products or treat them as equivalent to live-fire training.",
+      "Ask which extinguisher types and fire classes the training covers.",
+      "Ask what the record keeping captures for each trainee and whether it can be exported; no LMS connection is mentioned.",
+      "For rental outside North America, confirm availability, freight and power supply. Systems run on 120V or 240V."
+    ]
+  },
+  "alternatives": [],
+  "evidence": [],
+  "commercialRelationship": {
+    "kind": "none"
+  },
+  "status": "active",
+  "lastVerified": "2026-12-23",
+  "draft": false,
+  "researchTasks": [
+    "Submitted 16 Dec 2026. Jim's questions (sent 23 Dec): extinguisher types; what the records hold and whether they export; indicative prices; countries supplied (home page now found to list Australia; confirm it covers Firefly and rental); customers or a case study.",
+    "Hands-on use needs the physical simulator, so it stays profiled, not evaluated. A video demonstration is on the vendor's home page.",
+    "The rental page doesn't list a laptop, while the industrial page lists a Windows computer. Confirm what a rental includes.",
+    "The home page lists countries served for Pyrosoft as a whole, not for Firefly or rental."
+  ],
+  "dataGaps": [
+    {
+      "field": "extinguisher types",
+      "note": "Not stated on the pages opened."
+    },
+    {
+      "field": "price",
+      "note": "By quote."
+    },
+    {
+      "field": "standards",
+      "note": "No LMS or interoperability standards mentioned."
+    },
+    {
+      "field": "integrations",
+      "note": "None mentioned."
+    },
+    {
+      "field": "accessibility",
+      "note": "No statement found on the pages opened."
+    },
+    {
+      "field": "security",
+      "note": "Not stated."
+    },
+    {
+      "field": "data privacy",
+      "note": "Privacy policy not opened; what the trainee records hold isn't described."
+    }
+  ]
+}
