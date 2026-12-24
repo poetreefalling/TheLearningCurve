@@ -188,6 +188,10 @@ Structured facts alone make a thin page. Each profile also gets a long-form writ
 - **Search visibility depends on it.** A profile is indexable only once its write-up body reaches
   `MIN_WRITEUP_WORDS` (400, in `src/lib/thin-profiles.mjs`). Below that, the profile renders with
   `noindex, follow` and is left out of the sitemap. Category pages are always indexable.
+- **Allow-list.** Profiles that were already ranking stay indexable while their write-ups are
+  pending: `src/data/directory/index-allowlist.json` lists each one with the Search Console or
+  Ubersuggest evidence. Write these up first, and remove an id once its write-up reaches the
+  threshold. The build fails if the list names a product that doesn't exist.
 - **Length follows substance**, usually 600–1,000 words for a major platform and less for a niche
   tool. Never pad to a count, and never reuse category boilerplate on a profile: the category guide
   holds what's common, and every profile links to it automatically.

@@ -18,7 +18,21 @@ export function writeupWords(markdown) {
 }
 
 let cache;
-/** Product ids whose write-up meets MIN_WRITEUP_WORDS. */
+/**
+ * Profiles kept in search while their write-up is pending: ones already ranking, listed with the
+ * evidence in src/data/directory/index-allowlist.json. Remove an id once its write-up lands.
+ */
+export function allowListed() {
+  const f = path.join(ROOT, 'src/data/directory/index-allowlist.json');
+  if (!fs.existsSync(f)) return new Set();
+  const ids = JSON.parse(fs.readFileSync(f, 'utf8')).profiles.map((x) => x.id);
+  const known = allProducts();
+  const unknown = ids.filter((id) => !known.has(id));
+  if (unknown.length) throw new Error(`index-allowlist.json names unknown products: ${unknown.join(', ')}`);
+  return new Set(ids);
+}
+
+/** Product ids whose write-up meets MIN_WRITEUP_WORDS, plus the allow-list. */
 export function indexableProducts() {
   if (cache) return cache;
   const dir = path.join(ROOT, 'src/content/writeups/products');
@@ -29,6 +43,7 @@ export function indexableProducts() {
       if (writeupWords(fs.readFileSync(path.join(dir, f), 'utf8')) >= MIN_WRITEUP_WORDS) ids.add(f.slice(0, -3));
     }
   }
+  for (const id of allowListed()) ids.add(id);
   cache = ids;
   return ids;
 }
