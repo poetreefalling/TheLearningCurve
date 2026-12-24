@@ -114,7 +114,7 @@
       "evidence": "Moodle reports independent accessibility accreditation for specified Moodle LMS releases and publishes VPAT-based conformance information. Verify the version used by the deployment."
     },
     "source": "https://moodledev.io/general/development/policies/accessibility",
-    "checked": "2026-11-08",
+    "checked": "2026-12-24",
     "origin": "verified"
   },
   "aiDisclosure": {
@@ -142,7 +142,7 @@
   "assurance": {
     "accessibility": {
       "level": "independently-assured",
-      "finding": "Accredited to WCAG 2.2 Level AA on 3 October 2025 after an external audit by GrackleDocs; a VPAT 2.5 conformance report is published. The Moodle app and Moodle Workplace are accredited separately.",
+      "finding": "Accredited to WCAG 2.2 Level AA, most recently on 30 September 2026 for versions 5.3, 5.2.3, 5.1.7 and 4.5.14; a VPAT conformance report is published. The Moodle app and Moodle Workplace are accredited separately.",
       "caveat": "Covers the listed supported versions only. Accreditation lasts 12 months. Themes, plugins and course content are not covered.",
       "sources": [
         {
@@ -154,7 +154,7 @@
           "url": "https://docs.moodle.org/503/en/VPAT"
         }
       ],
-      "checked": "2026-11-07"
+      "checked": "2026-12-24"
     },
     "security": {
       "level": "research-ongoing",
@@ -170,7 +170,7 @@
     },
     "dataResidency": {
       "level": "vendor-disclosed",
-      "finding": "Self-hosted Moodle stores data wherever the institution hosts it. MoodleCloud premium hosting can use any public AWS region, including Sydney.",
+      "finding": "Self-hosted Moodle stores data wherever the institution hosts it. Moodle's managed hosting page says hosting is available in the US or other regions, without naming them.",
       "caveat": "Backups, logs, support access and third-party plugins may process data elsewhere.",
       "sources": [
         {
@@ -178,7 +178,7 @@
           "url": "https://moodle.com/us/what-we-do/moodle-hosting"
         }
       ],
-      "checked": "2026-11-07"
+      "checked": "2026-12-24"
     },
     "ai": {
       "level": "vendor-disclosed",
@@ -200,9 +200,9 @@
   "status": "active",
   "draft": false,
   "researchTasks": [
-    "Workbook records a WCAG 2.2 AA re-accreditation on 30 Sep 2026 (versions 5.3, 5.2.3, 5.1.7, 4.5.14); on 7 Nov we could only confirm the 3 Oct 2025 accreditation. Re-open moodledev.io and update if the 2026 accreditation is listed.",
     "Integrations need exact names: \"Plugin ecosystem; LTI tools; REST/web services; SSO/SIS integrations depend on deployment and plugins.\".",
-    "Commercial relationship set to none; confirm before publication (affiliate programs in docs/affiliates.md)."
+    "Commercial relationship set to none; confirm before publication (affiliate programs in docs/affiliates.md).",
+    "Ask Moodle which regions managed hosting offers (including Sydney); the hosting page (checked 24 Dec 2026) says only \"US or other regions\"."
   ],
   "security": {
     "value": [],

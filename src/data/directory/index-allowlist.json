@@ -2,20 +2,8 @@
   "_about": "Thin directory profiles kept in search while their write-ups are written (src/lib/thin-profiles.mjs, docs/directory.md). Write these up first; remove an id once its write-up reaches the word threshold. Added 24 December 2026.",
   "profiles": [
     {
-      "id": "open-edx",
-      "reason": "Search Console, 27 Oct–22 Dec 2026: 184 impressions, 0 clicks, average position 33.3"
-    },
-    {
-      "id": "sap-successfactors-learning",
-      "reason": "Search Console, 27 Oct–22 Dec 2026: 157 impressions, 0 clicks, average position 35.4"
-    },
-    {
       "id": "wayground",
       "reason": "Search Console, 27 Oct–22 Dec 2026: 114 impressions, 0 clicks, average position 13.5"
-    },
-    {
-      "id": "litmos",
-      "reason": "Search Console, 27 Oct–22 Dec 2026: 100 impressions, 0 clicks, average position 24.7"
     },
     {
       "id": "proctoru",
@@ -40,14 +28,6 @@
     {
       "id": "my-equals",
       "reason": "Search Console, 27 Oct–22 Dec 2026: 57 impressions, 0 clicks, average position 44.7"
-    },
-    {
-      "id": "360learning",
-      "reason": "Search Console, 27 Oct–22 Dec 2026: 56 impressions, 0 clicks, average position 7.9"
-    },
-    {
-      "id": "cornerstone-learning",
-      "reason": "Search Console, 27 Oct–22 Dec 2026: 46 impressions, 0 clicks, average position 22.1"
     },
     {
       "id": "mursion",

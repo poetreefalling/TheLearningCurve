@@ -157,7 +157,8 @@
   "status": "active",
   "draft": false,
   "researchTasks": [
-    "Commercial relationship set to none; confirm before publication (affiliate programs in docs/affiliates.md)."
+    "Commercial relationship set to none; confirm before publication (affiliate programs in docs/affiliates.md).",
+    "VPAT date \"07.08.2026\" is ambiguous (7 August or 8 July); confirm with Open LMS."
   ],
   "standards": {
     "value": [

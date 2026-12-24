@@ -126,7 +126,8 @@
   "researchTasks": [
     "Primary market also mentions audiences with no category yet: \"Large enterprises; multinational organisations; SAP HCM customers; regulated industries\".",
     "Commercial relationship set to none; confirm before publication (affiliate programs in docs/affiliates.md).",
-    "Not re-checked by us: assurance findings are from the workbook research of 7 Nov 2026. Re-open each source before publishing."
+    "Not re-checked by us: assurance findings are from the workbook research of 7 Nov 2026. Re-open each source before publishing.",
+    "standards lists lti-1.3 and xapi from the product page, which wouldn't load on 24 Dec 2026; the import tool documentation confirms only AICC and SCORM. Re-check. AI services (skills inference, skills matching, image generation) need AI Units and the Talent Intelligence Hub; add to aiDisclosure."
   ],
   "primaryMarket": {
     "value": [

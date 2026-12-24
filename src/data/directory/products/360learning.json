@@ -150,7 +150,8 @@
   "researchTasks": [
     "Primary market also mentions audiences with no category yet: \"Corporate L&D; mid-market and enterprise; workforce upskilling\".",
     "Commercial relationship set to none; confirm before publication (affiliate programs in docs/affiliates.md).",
-    "Not re-checked by us: assurance findings are from the workbook research of 7 Nov 2026. Re-open each source before publishing."
+    "Not re-checked by us: assurance findings are from the workbook research of 7 Nov 2026. Re-open each source before publishing.",
+    "Plan packaging: help centre says projects are Champion-plan only (2 per group on other plans); Video Pitch and Screencast questions need the Coaching Solution; translation guidelines need Globalization. None appear on the pricing page."
   ],
   "pricingModel": {
     "value": {
@@ -166,11 +167,16 @@
   },
   "standards": {
     "value": [
-      "scorm-1.2"
+      "scorm-1.2",
+      "scorm-2004",
+      "cmi5",
+      "xapi",
+      "aicc"
     ],
-    "source": "https://360learning.com/pricing/",
-    "checked": "2026-11-08",
-    "origin": "verified"
+    "source": "https://support.360learning.com/hc/en-us/articles/38322663301268",
+    "checked": "2026-12-24",
+    "origin": "verified",
+    "notes": "Import accepts SCORM 1.1, 1.2 and 2004 (2nd to 4th editions) and cmi5; xAPI and AICC are accepted but 360Learning doesn't recommend them."
   },
   "accessibility": {
     "value": {
@@ -204,7 +210,7 @@
     "value": {
       "models": [],
       "trainsOnCustomerData": "not-disclosed",
-      "notes": "AI-assisted authoring, recommendations and AI Companion; underlying model/provider details are not identified on the public pricing page."
+      "notes": "AI-assisted authoring, recommendations and AI Companion. The help centre says AI-suggested questions use OpenAI; no model is named, and other AI features' providers aren't identified."
     },
     "source": "https://360learning.com/pricing/",
     "checked": "2026-11-08",

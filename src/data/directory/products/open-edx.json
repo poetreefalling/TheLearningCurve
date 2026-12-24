@@ -37,11 +37,10 @@
       "certificates",
       "learner analytics",
       "reusable content",
-      "XBlocks",
-      "mobile-friendly delivery"
+      "XBlocks"
     ],
     "source": "https://openedx.org/platform/",
-    "checked": "2026-11-07",
+    "checked": "2026-12-24",
     "origin": "verified"
   },
   "integrations": {
@@ -177,7 +176,8 @@
   "researchTasks": [
     "Primary market also mentions audiences with no category yet: \"Higher education; workforce development; government; NGOs; enterprise learning; online education providers\".",
     "Commercial relationship set to none; confirm before publication (affiliate programs in docs/affiliates.md).",
-    "Not re-checked by us: assurance findings are from the workbook research of 7 Nov 2026. Re-open each source before publishing."
+    "Not re-checked by us: assurance findings are from the workbook research of 7 Nov 2026. Re-open each source before publishing.",
+    "useCases lists MOOCs from openedx.org/platform/, which no longer says it (checked 24 Dec 2026); AI extensibility is sourced better to the Verawood release notes. Willow release moved to February 2027."
   ],
   "pricing": {
     "value": {
