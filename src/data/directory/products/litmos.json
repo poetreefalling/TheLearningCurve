@@ -163,7 +163,8 @@
   "draft": false,
   "researchTasks": [
     "Commercial relationship set to none; confirm before publication (affiliate programs in docs/affiliates.md).",
-    "Not re-checked by us: assurance findings are from the workbook research of 7 Nov 2026. Re-open each source before publishing."
+    "Not re-checked by us: assurance findings are from the workbook research of 7 Nov 2026. Re-open each source before publishing.",
+    "keyFeatures cites /platform/lms/ for ILT/vILT, but that page only mentions live webinars; ILT/vILT is on /plans/. Re-source when the record is next checked."
   ],
   "pricingModel": {
     "value": {
@@ -197,7 +198,7 @@
     "value": {
       "models": [],
       "trainsOnCustomerData": "not-disclosed",
-      "notes": "Litmos AI features available in Platinum AI plan; underlying model providers not publicly identified in pricing summary. Litmos AI features available in Platinum AI plan; underlying model providers not publicly identified in pricing summary."
+      "notes": "Litmos AI features are sold in the Platinum AI plan. The Litmos AI page says customer training data is not used to train third-party AI models; it doesn't say whether Litmos trains its own. Model providers aren't named."
     },
     "source": "https://www.litmos.com/plans/",
     "checked": "2026-11-08",

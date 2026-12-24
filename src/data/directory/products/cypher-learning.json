@@ -172,7 +172,10 @@
   "draft": false,
   "researchTasks": [
     "Commercial relationship set to none; confirm before publication (affiliate programs in docs/affiliates.md).",
-    "Not re-checked by us: assurance findings are from the workbook research of 7 Nov 2026. Re-open each source before publishing."
+    "Not re-checked by us: assurance findings are from the workbook research of 7 Nov 2026. Re-open each source before publishing.",
+    "QTI is in standards but not on the current pricing page (checked 24 Dec 2026); confirm with CYPHER.",
+    "SOC 2 Type 2: the FAQ cites an audit period of September to November 2023; ask for the current report.",
+    "AI credits: pricing page says 100 per user per year, the learner agent FAQ says 10,000 per learner; ask which applies."
   ],
   "pricingModel": {
     "value": {
@@ -196,11 +199,12 @@
   },
   "accessibility": {
     "value": {
-      "evidence": "Not publicly confirmed in reviewed sources No current product-specific ACR/VPAT was identified in the reviewed public materials; request the report and supported browser/assistive-technology matrix."
+      "standard": "WCAG 2.2 AA (vendor-stated)",
+      "evidence": "CYPHER's privacy and security FAQ says WCAG 2.2 AA is in place and European Accessibility Act compliance is in progress. No conformance report (ACR/VPAT) is linked; request one."
     },
-    "source": "https://www.cypherlearning.com/faq",
-    "checked": "2026-11-08",
-    "origin": "vendor-supplied"
+    "source": "https://www.cypherlearning.com/faq/privacy-and-security",
+    "checked": "2026-12-24",
+    "origin": "verified"
   },
   "dataPrivacy": {
     "value": {

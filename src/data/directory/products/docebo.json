@@ -168,7 +168,8 @@
     "Ask vendor (Who owns what the AI produces): Who owns generated courses, questions, feedback, assessments and learner outputs? What licence does your company retain?",
     "Researcher note (dataPrivacy), not shown until sourced: AgentHub page described availability as planned for Fall 2026; confirm live availability and product scope with Docebo.",
     "Researcher note (pedagogy), not shown until sourced: AgentHub/Docebo Agents can ground agents in Docebo learning data, skills profiles, learning content, uploaded knowledge and connected enterprise sources; permission-aware.",
-    "Researcher note (outputOwnership), not shown until sourced: Docebo states AgentHub does not train models on customer data, respects source-system permissions and logs actions. Full AI profile needs Trust Center and subprocessor review."
+    "Researcher note (outputOwnership), not shown until sourced: Docebo states AgentHub does not train models on customer data, respects source-system permissions and logs actions. Full AI profile needs Trust Center and subprocessor review.",
+    "trainsOnCustomerData is \"no\", but the AI FAQ opened on 24 Dec 2026 says only that Docebo doesn't share or sell customer data. Re-open the original source and confirm training. Enrollment Rules Builder replaces the enrolment rules app from 20 Jan 2027."
   ],
   "pricingModel": {
     "value": {
