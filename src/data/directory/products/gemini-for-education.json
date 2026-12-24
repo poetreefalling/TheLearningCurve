@@ -80,22 +80,30 @@
         "answers": [
           {
             "question": "Trains AI models on customer data",
-            "level": "research-ongoing",
-            "value": "No"
+            "value": "No",
+            "level": "vendor-disclosed",
+            "source": "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=en",
+            "checked": "2026-12-24",
+            "note": "Google's education FAQ adds that chats and uploads aren't reviewed by people or used to improve models."
           },
           {
             "question": "How long prompts and chats are kept",
-            "level": "research-ongoing"
+            "value": "18 months by default; admins can choose 3, 18 or 36 months or turn history off (new chats are then kept up to 72 hours)",
+            "level": "vendor-disclosed",
+            "source": "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=en",
+            "checked": "2026-12-24"
           },
           {
             "question": "Who processes the data",
+            "value": "Google",
             "level": "research-ongoing",
-            "value": "Google"
+            "note": "Subprocessors aren't listed on the pages checked (24 Dec 2026)."
           },
           {
             "question": "AI models used",
+            "value": "Google Gemini models",
             "level": "research-ongoing",
-            "value": "Google Gemini models"
+            "note": "No page checked names which model runs each feature."
           }
         ]
       },
@@ -103,19 +111,29 @@
         "answers": [
           {
             "question": "Minimum learner age",
-            "level": "research-ongoing"
+            "value": "All ages for the Gemini app, with stricter limits under 18; AI Pro for Education is 18 and over",
+            "level": "vendor-disclosed",
+            "source": "https://knowledge.workspace.google.com/admin/generative-ai/gemini-app",
+            "checked": "2026-12-24"
           },
           {
             "question": "Staff can review AI output before learners see it",
-            "level": "research-ongoing"
+            "level": "research-ongoing",
+            "note": "Teachers check Classroom-generated quizzes and rubrics before assigning them, but no page checked says staff can review the AI's replies to learners first."
           },
           {
             "question": "Staff can set limits on the AI",
-            "level": "research-ongoing"
+            "value": "Yes: admins turn access on or off by domain, organisational unit or group",
+            "level": "vendor-disclosed",
+            "source": "https://knowledge.workspace.google.com/admin/getting-started/editions/manage-access-to-gemini-in-classroom?hl=en",
+            "checked": "2026-12-24"
           },
           {
             "question": "Staff can see learner conversations",
-            "level": "research-ongoing"
+            "value": "For assigned Guided Learning activities and notebooks, as summaries and transcripts; not for chats students start themselves",
+            "level": "vendor-disclosed",
+            "source": "https://support.google.com/edu/classroom/answer/18866217?hl=en",
+            "checked": "2026-12-24"
           }
         ]
       },
@@ -123,17 +141,25 @@
         "answers": [
           {
             "question": "How it responds to learners",
-            "level": "research-ongoing"
+            "value": "Coaches: Guided Learning asks guiding questions and gives hints instead of answers",
+            "level": "vendor-disclosed",
+            "source": "https://support.google.com/edu/classroom/answer/18866217?hl=en",
+            "checked": "2026-12-24",
+            "note": "Applies to Guided Learning; the general Gemini app isn't described this way."
           },
           {
             "question": "Answers from your own course content",
-            "level": "research-ongoing",
-            "value": "Yes"
+            "value": "Yes, in Gemini Notebook and Guided Learning, from the sources attached",
+            "level": "vendor-disclosed",
+            "source": "https://support.google.com/gemininotebook/answer/16179559?hl=en",
+            "checked": "2026-12-24"
           },
           {
             "question": "Shows its sources",
-            "level": "research-ongoing",
-            "value": "Yes"
+            "value": "Yes, in Gemini Notebook, with citations to the passage used",
+            "level": "vendor-disclosed",
+            "source": "https://support.google.com/gemininotebook/answer/16179559?hl=en",
+            "checked": "2026-12-24"
           }
         ]
       },
@@ -142,7 +168,7 @@
           {
             "question": "Who owns what the AI produces",
             "level": "research-ongoing",
-            "value": "Customer"
+            "note": "The Privacy Hub treats data stored in Workspace as customer data but doesn't say who owns generated output (checked 24 Dec 2026)."
           }
         ]
       }
@@ -178,8 +204,8 @@
     "Ask vendor (Shows its sources): Does the AI show citations or source references for answers grounded in uploaded/course content?",
     "Ask vendor (Who owns what the AI produces): Who owns generated courses, questions, feedback, assessments and learner outputs? What licence does your company retain?",
     "Researcher note (outputOwnership), not shown until sourced: Google states Workspace for Education customer data and Gemini chats are not used to train or improve underlying generative AI models without permission. Scope depends on account and service context.",
-    "aiProfile blanks now answerable from Google's pages (24 Dec 2026): minimum age (all ages with under-18 limits; AI Pro for Education 18+), staff can set limits (yes, by OU/group), staff see conversations (assigned Guided Learning and notebooks only), retention (18 months default; 3/18/36 or off). Ownership answer isn't stated on the Privacy Hub. 'Answers from own content' and 'shows sources' hold for Gemini Notebook and Guided Learning, not the Gemini app generally.",
-    "NotebookLM is now Gemini Notebook (Workspace Updates, 16 July 2026) and part of this bundle; update the notebooklm profile and this record's features. Gems retire for Education users on 1 June 2027."
+    "NotebookLM is now Gemini Notebook (Workspace Updates, 16 July 2026) and part of this bundle; update the notebooklm profile and this record's features. Gems retire for Education users on 1 June 2027.",
+    "aiProfile: still open are subprocessors, models per feature, staff review of AI replies before learners see them, and output ownership. Ask Google."
   ],
   "dataGaps": [
     {
