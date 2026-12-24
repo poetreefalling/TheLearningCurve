@@ -1,0 +1,119 @@
+---
+// /jump/: the online version of the "Which jump are you ready to make?" self-check from the Make the
+// Jump resource. Readers tick statements, see their pathway and go to its free resource. Each result
+// is counted anonymously (functions/api/jump.ts) so Jim can see which pathways readers choose.
+// Without JavaScript the statements and the scoring rule still show, so it works like the print
+// version. A utility page: kept out of search and the sitemap (astro.config.mjs).
+import Base from '../../layouts/Base.astro';
+import { JUMP, GROUPS, PATHWAYS } from '../../data/jump';
+---
+<Base title="Which jump are you ready to make?" description="A one-minute self-check from Make the Jump: tick what's true for you today and find your pathway, from teacher to designer, designer to consultant, or expert to entrepreneur." current="resources" noindex="follow">
+  <div class="wrap jump">
+    <header class="page-head">
+      <span class="kicker">Make the Jump</span>
+      <h1>{JUMP.title}</h1>
+      <p>{JUMP.intro}</p>
+    </header>
+
+    <form class="jump-form" data-jump novalidate>
+      {GROUPS.map((g, gi) => (
+        <fieldset class="jump-group">
+          <legend><span class="jump-key">{g.key}</span></legend>
+          {g.statements.map((s, si) => (
+            <label class="jump-item">
+              <input type="checkbox" name={`s${gi}-${si}`} data-group={gi} />
+              <span>{s}</span>
+            </label>
+          ))}
+        </fieldset>
+      ))}
+      <button type="submit" class="jump-btn jump-go" hidden data-go>See my pathway</button>
+    </form>
+
+    <div class="jump-result" aria-live="polite" data-result hidden></div>
+
+    <section class="jump-key-list" data-static>
+      <h2>Your pathway</h2>
+      <ul>
+        {PATHWAYS.map((p, i) => (
+          <li><b>Mostly {GROUPS[i].key}:</b> {i === 0 ? 'start with' : 'go to'} {p.name}, <a href={p.href}>{p.title}</a>.</li>
+        ))}
+      </ul>
+      <p>{JUMP.tie}</p>
+    </section>
+
+    <p class="jump-note meta">Your ticks stay in your browser. We count only which pathway each reader lands on, anonymously, to see which resources to build next.</p>
+  </div>
+
+  <template id="jump-pathways">{JSON.stringify(PATHWAYS)}</template>
+</Base>
+
+<script>
+  type P = { n: number; name: string; title: string; blurb: string; cta: string; href: string; also?: { label: string; href: string } };
+  const form = document.querySelector<HTMLFormElement>('[data-jump]');
+  const out = document.querySelector<HTMLElement>('[data-result]');
+  const go = document.querySelector<HTMLButtonElement>('[data-go]');
+  const pathways: P[] = JSON.parse(document.getElementById('jump-pathways')?.innerHTML ?? '[]');
+  if (form && out && go && pathways.length) {
+    go.hidden = false;
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+    const tally = () => {
+      const t = [0, 0, 0];
+      form.querySelectorAll<HTMLInputElement>('input[type=checkbox]:checked').forEach((c) => t[Number(c.dataset.group)]++);
+      return t;
+    };
+    let sent = 0;
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const t = tally();
+      const max = Math.max(...t);
+      if (max === 0) {
+        out.hidden = false;
+        out.innerHTML = '<p>Tick at least one statement that is true for you today.</p>';
+        return;
+      }
+      // Most ticks wins; on a tie, the earlier pathway (indexOf finds the first).
+      const p = pathways[t.indexOf(max)];
+      const tied = t.filter((x) => x === max).length > 1;
+      const link = `${p.href}?from=jump-${p.n}`;
+      out.hidden = false;
+      out.innerHTML = `
+        <div class="jump-card">
+          <span class="kicker">${esc(p.name)}</span>
+          <h2>${esc(p.title)}</h2>
+          <p>${tied ? 'Your ticks were tied, so start with the earlier pathway: each one builds on the skills of the one before. ' : ''}${esc(p.blurb)}</p>
+          <p><a class="jump-btn" href="${link}">${esc(p.cta)}</a>${p.also ? ` <a class="jump-also" href="${p.also.href}?from=jump-${p.n}">${esc(p.also.label)}</a>` : ''}</p>
+          <p class="meta">You ticked ${t[0]} A, ${t[1]} B and ${t[2]} C.</p>
+        </div>`;
+      out.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'nearest' });
+      if (sent !== p.n) {
+        sent = p.n;
+        fetch('/api/jump', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pathway: p.n }) }).catch(() => {});
+      }
+    });
+  }
+</script>
+
+<style>
+  .jump { max-width: var(--measure); }
+  .jump-form { display: grid; gap: 20px; }
+  .jump-group { border: 1px solid var(--rule); border-radius: 10px; padding: 16px 18px 8px; margin: 0; background: var(--surface); }
+  .jump-group legend { padding: 0 6px; }
+  .jump-key { font: 700 13px/1 var(--label); letter-spacing: 0.08em; color: var(--kicker); }
+  .jump-item { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; border-top: 1px solid var(--rule); font: 400 1.05rem/1.45 var(--serif); color: var(--ink); cursor: pointer; }
+  .jump-item:first-of-type { border-top: 0; }
+  .jump-item input { width: 20px; height: 20px; margin-top: 3px; flex: none; accent-color: var(--accent); }
+  .jump-go { justify-self: start; }
+  .jump-result { margin-top: 28px; }
+  .jump-key-list { margin-top: 40px; font: 400 1.05rem/1.5 var(--serif); }
+  .jump-key-list h2 { font-size: 1.3rem; }
+  .jump-key-list ul { padding-left: 1.1em; }
+  .jump-note { margin-top: 24px; font-size: 14px; }
+  /* The button and the result card (built by the script, so these can't be scoped). */
+  :global(.jump-btn) { display: inline-block; font: 600 15px/1 var(--label); padding: 14px 20px; border-radius: 999px; border: 0; background: var(--ink); color: var(--paper); text-decoration: none; cursor: pointer; }
+  :global(.jump-btn:hover) { background: var(--accent); }
+  :global(.jump-card) { border-top: 4px solid var(--band); background: var(--surface); padding: 20px 22px; border-radius: 0 0 10px 10px; }
+  :global(.jump-card h2) { margin: 6px 0 8px; font-size: 1.8rem; }
+  :global(.jump-card p) { font: 400 1.05rem/1.5 var(--serif); }
+  :global(.jump-also) { margin-left: 14px; font: 500 15px/1.4 var(--sans); }
+</style>
