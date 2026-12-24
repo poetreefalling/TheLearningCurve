@@ -194,6 +194,21 @@ const standard = z.enum([
   'qti', 'caliper', 'oneroster', 'open-badges-2', 'open-badges-3', 'clr',
 ]);
 
+// Long-form write-ups for directory profiles and category pages (docs/directory.md, "Write-ups").
+// One Markdown file per product (writeups/products/<product-id>.md) or category
+// (writeups/categories/<category-id>.md). Every external link in the body must be listed in sources.
+const writeups = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/writeups' }),
+  schema: z
+    .object({
+      product: z.string().optional(),
+      category: z.string().optional(),
+      checked: z.coerce.date(),
+      sources: z.array(z.object({ title: z.string(), url: z.string().url() })).min(1),
+    })
+    .refine((w) => Boolean(w.product) !== Boolean(w.category), { message: 'A write-up names exactly one product or one category' }),
+});
+
 const products = defineCollection({
   loader: glob({ pattern: '*.json', base: './src/data/directory/products' }),
   schema: z
@@ -661,4 +676,4 @@ const curiosity = defineCollection({
   }),
 });
 
-export const collections = { curiosity, platforms, charts, articles, myths, stories, timelines, evidence, categories, vendors, products, evaluations };
+export const collections = { curiosity, platforms, charts, articles, myths, stories, timelines, evidence, categories, vendors, products, evaluations, writeups };
