@@ -54,11 +54,13 @@
   },
   "standards": {
     "value": [
+      "lti-1.3",
       "xapi"
     ],
-    "source": "https://www.thinglink.com/",
-    "checked": "2026-11-15",
-    "origin": "vendor-supplied"
+    "source": "https://support.thinglink.com/hc/en-us/articles/4407413103639",
+    "checked": "2026-12-24",
+    "origin": "verified",
+    "notes": "LTI 1.3 and xAPI are included from the Enterprise business plan and the Higher Ed College/School plan up, not on Team or Department."
   },
   "pricing": {
     "value": {
@@ -88,7 +90,9 @@
     "Imported from the CredentialCraft video & interactive learning tools dataset (research snapshot 15 Nov 2026). Evidence status: Vendor support pricing article updated July 2026; pricing and features are vendor-published.",
     "AI: AI-powered creation features are advertised; exact model/provider and AI feature scope require confirmation. Models: Not verified. Training: Not verified. Retention: Not verified. Subprocessors: Not verified.",
     "Vendor outreach (High priority): Request AI model/provider and training policy, data retention, subprocessors, DPA, VPAT, LTI/xAPI version matrix, hosting regions and education pricing in AUD.",
-    "21 Nov 2026: added to Authoring Tools as a secondary category (authoring tools expansion workbook); filled pricingModel from the vendor's own pages. ThingLink higher-education plans state LTI 1.3 and xAPI for major LMSs (existing standards field kept)."
+    "21 Nov 2026: added to Authoring Tools as a secondary category (authoring tools expansion workbook); filled pricingModel from the vendor's own pages. ThingLink higher-education plans state LTI 1.3 and xAPI for major LMSs (existing standards field kept).",
+    "Pricing notes are out of date: no Starter or XR plan now; Enterprise from US$1,500 a month billed annually; Team US$500 a month or US$4,800 a year; education plans Teacher US$108 a year to Higher Ed College/School from US$8,500 a year (Pricing Plans article, updated 14 Dec 2026). Update pricing.",
+    "AI: the AI tools article names Gemini and Azure GPT-4o and says customer data isn't used for training; accessibility page claims WCAG 2.2 AA for new-editor content in the accessibility player. Fill aiDisclosure and accessibility."
   ],
   "dataGaps": [
     {

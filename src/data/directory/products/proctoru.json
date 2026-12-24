@@ -69,13 +69,10 @@
     "Imported from the The Learning Curve assessment & credentialing dataset (research snapshot 16 Nov 2026). Evidence status: Vendor/partner information; reviewed Meazure-related material includes partner description, not a full vendor assurance pack.",
     "AI: AI use not established in reviewed source set; distinguish human proctor review from any automated flagging/identity tools. Model/provider: Not disclosed / no model confirmed. Training: Not disclosed; request explicit policy. Retention: Request recording retention, candidate identity data retention and deletion policy. Subprocessors: Request all technology and proctoring subprocessors and locations. Status: AI disclosure incomplete; do not infer AI absence from human-proctor service descriptions.",
     "Vendor outreach (High priority): Confirm current ProctorU product/service naming; AI/automation inventory; human vs automated decision roles; recording retention; data residency; subprocessors; security certificates; accessibility and appeals; pricing.",
-    "The workbook's secondary source is a McGraw Hill page (https://www.mheducation.com/highered/digital-products/aleksppl/assessment-integrity.html), not Meazure Learning's own; it isn't used as a source here."
+    "The workbook's secondary source is a McGraw Hill page (https://www.mheducation.com/highered/digital-products/aleksppl/assessment-integrity.html), not Meazure Learning's own; it isn't used as a source here.",
+    "Accessibility support is now documented (extra time, breaks, human assistant, text-to-speech, speech-to-text, magnifier; JAWS, NVDA, VoiceOver) on the support accessibility article; fill accessibility. Privacy policy describes biometric identity verification (facial recognition, keystroke patterns); Review+ and Record+ pages describe software flagging, while the FAQ says no AI or automation. Record as a conflict. Recording retention differs across FAQ, support article and privacy policy (one year vs relationship length)."
   ],
   "dataGaps": [
-    {
-      "field": "integrations",
-      "note": "Integrations depend on assessment platform and delivery partner; verify institution's LMS/exam platform and API needs."
-    },
     {
       "field": "standards",
       "note": "No named interoperability standard confirmed in reviewed source."
@@ -98,5 +95,18 @@
       "src": "/images/directory/proctoru/logo.webp",
       "alt": "ProctorU logo"
     }
+  },
+  "integrations": {
+    "value": [
+      "Canvas",
+      "Blackboard",
+      "Moodle",
+      "D2L Brightspace",
+      "Test drivers (several, not named)"
+    ],
+    "source": "https://www.meazurelearning.com/products/proctoru-online-proctoring/live-plus",
+    "checked": "2026-12-24",
+    "origin": "verified",
+    "notes": "Custom integrations may cost extra."
   }
 }

@@ -39,12 +39,13 @@
   },
   "integrations": {
     "value": [
-      "Web",
-      "LMS/classroom integrations to verify"
+      "Google Classroom",
+      "Microsoft Teams",
+      "LTI embedding in Blackboard, Moodle and D2L Brightspace"
     ],
-    "source": "https://help.wayground.com/support/solutions/articles/158000405101-wayground-ai-terms-of-service",
-    "checked": "2026-11-09",
-    "origin": "vendor-supplied"
+    "source": "https://help.wayground.com/support/solutions/articles/158000403991-what-is-wayground-",
+    "checked": "2026-12-24",
+    "origin": "verified"
   },
   "pricing": {
     "value": {
@@ -174,7 +175,9 @@
     "Ask vendor (Answers from your own course content): Can the AI answer from customer-provided course content or institutional knowledge? Can this be restricted to approved content?",
     "Ask vendor (Shows its sources): Does the AI show citations or source references for answers grounded in uploaded/course content?",
     "Ask vendor (Who owns what the AI produces): Who owns generated courses, questions, feedback, assessments and learner outputs? What licence does your company retain?",
-    "Researcher note (outputOwnership), not shown until sourced: Vendor terms state external AI systems do not use logs for model improvement; internal logs are retained for product experience and safety. AI currently described as text-based."
+    "Researcher note (outputOwnership), not shown until sourced: Vendor terms state external AI systems do not use logs for model improvement; internal logs are retained for product experience and safety. AI currently described as text-based.",
+    "aiProfile check (24 Dec 2026): the AI terms don't address output ownership (profile says Customer); they say external providers don't train on logs but Wayground logs inputs and outputs 'to improve user experience and safety' (profile says No training). The terms say there are no student-facing AI features, but AI Answer Explanations (beta) and AI Hints reach learners. Review these answers.",
+    "Vendor: founded 2015 and legal entity Quizizz Inc. (DBA Wayground), per What is Wayground? and the rebrand note."
   ],
   "dataGaps": [
     {

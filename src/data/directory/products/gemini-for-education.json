@@ -66,11 +66,11 @@
   "aiDisclosure": {
     "value": {
       "models": [],
-      "trainsOnCustomerData": "not-disclosed"
+      "trainsOnCustomerData": "no"
     },
-    "source": "https://edu.google.com.au/intl/ALL_us/our-values/privacy-security/frequently-asked-questions/",
-    "checked": "2026-11-09",
-    "origin": "vendor-supplied"
+    "source": "https://knowledge.workspace.google.com/admin/gemini/generative-ai-in-google-workspace-privacy-hub?hl=en",
+    "checked": "2026-12-24",
+    "origin": "verified"
   },
   "aiProfile": {
     "toolTypes": [],
@@ -177,7 +177,9 @@
     "Ask vendor (Answers from your own course content): Can the AI answer from customer-provided course content or institutional knowledge? Can this be restricted to approved content?",
     "Ask vendor (Shows its sources): Does the AI show citations or source references for answers grounded in uploaded/course content?",
     "Ask vendor (Who owns what the AI produces): Who owns generated courses, questions, feedback, assessments and learner outputs? What licence does your company retain?",
-    "Researcher note (outputOwnership), not shown until sourced: Google states Workspace for Education customer data and Gemini chats are not used to train or improve underlying generative AI models without permission. Scope depends on account and service context."
+    "Researcher note (outputOwnership), not shown until sourced: Google states Workspace for Education customer data and Gemini chats are not used to train or improve underlying generative AI models without permission. Scope depends on account and service context.",
+    "aiProfile blanks now answerable from Google's pages (24 Dec 2026): minimum age (all ages with under-18 limits; AI Pro for Education 18+), staff can set limits (yes, by OU/group), staff see conversations (assigned Guided Learning and notebooks only), retention (18 months default; 3/18/36 or off). Ownership answer isn't stated on the Privacy Hub. 'Answers from own content' and 'shows sources' hold for Gemini Notebook and Guided Learning, not the Gemini app generally.",
+    "NotebookLM is now Gemini Notebook (Workspace Updates, 16 July 2026) and part of this bundle; update the notebooklm profile and this record's features. Gems retire for Education users on 1 June 2027."
   ],
   "dataGaps": [
     {
