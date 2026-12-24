@@ -1674,3 +1674,12 @@ html:not(.rl-js) .tg-back { margin-top: 6px; }
   .roll-ink:hover .roll-fill > *, .roll-ink:hover .roll-fill b { color: var(--paper); }
 }
 .roll-ink:focus-visible .roll-fill > *, .roll-ink:focus-visible .roll-fill b { color: var(--paper); }
+
+/* Directory write-ups (src/content/writeups): long-form profile and category text. */
+.writeup.prose { margin-top: 28px; }
+.writeup.prose > * { margin-left: 0; margin-right: 0; }
+.writeup.prose h2:first-child { margin-top: 0.4em; }
+.writeup-sources { max-width: var(--measure); margin: 8px 0 0; font: 400 14.5px/1.55 var(--sans); color: var(--ink-2); }
+.writeup-sources summary { cursor: pointer; }
+.writeup-sources ol { margin: 10px 0 0; padding-left: 1.3em; }
+.writeup-meta { font-size: 14px; }

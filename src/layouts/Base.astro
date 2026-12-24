@@ -17,7 +17,8 @@ interface Props {
   jsonLd?: object[];
   ogImage?: string;
   ogType?: 'website' | 'article';
-  noindex?: boolean;
+  /** true: noindex, nofollow. 'follow': keep the page out of search but let crawlers follow its links. */
+  noindex?: boolean | 'follow';
   current?: string;
   masthead?: 'full' | 'slim';
   /** False on pages that must not carry network ads (reviews, comparisons, plain pages). */
@@ -30,7 +31,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
 const fullTitle = title === SITE.name ? `${SITE.name}: ${SITE.tagline}` : `${title} | ${SITE.name}`;
 const og = ogImage ? new URL(ogImage, Astro.site).href : new URL('/og-site.jpg', Astro.site).href;
 // Preview builds must never be indexed
-const robots = noindex || SHOW_UNPUBLISHED ? 'noindex, nofollow' : 'index, follow, max-image-preview:large';
+const robots = SHOW_UNPUBLISHED || noindex === true ? 'noindex, nofollow' : noindex === 'follow' ? 'noindex, follow' : 'index, follow, max-image-preview:large';
 ---
 
 <!doctype html>

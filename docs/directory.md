@@ -5,8 +5,6 @@ than any page built on top of it: every profile, comparison, shortlist and marke
 from these records. The schema in `src/content.config.ts` is the source of truth, and a build
 fails if a record breaks it.
 
-Nothing in the directory is shown on the site yet. Pages come in the next step of the rollout.
-
 ## Four linked records
 
 | Record | Where | Holds |
@@ -180,6 +178,29 @@ next 90-day review.
 6. **Our words.** Summaries and feature lists are written fresh, never pasted from vendor pages.
 7. **CredentialCraft** is Jim's own business. If it is ever listed, it carries the ownership note
    from `docs/editorial.md` and is never scored, ranked or placed in a comparison.
+
+## Write-ups
+
+Structured facts alone make a thin page. Each profile also gets a long-form write-up in
+`src/content/writeups/products/<product-id>.md`, and each category a learning-design guide in
+`src/content/writeups/categories/<category-id>.md` (schema: `writeups` in `src/content.config.ts`).
+
+- **Search visibility depends on it.** A profile is indexable only once its write-up body reaches
+  `MIN_WRITEUP_WORDS` (400, in `src/lib/thin-profiles.mjs`). Below that, the profile renders with
+  `noindex, follow` and is left out of the sitemap. Category pages are always indexable.
+- **Length follows substance**, usually 600–1,000 words for a major platform and less for a niche
+  tool. Never pad to a count, and never reuse category boilerplate on a profile: the category guide
+  holds what's common, and every profile links to it automatically.
+- **Shape for a profile:** what you get in practice; how it supports learning design (documented
+  features mapped to library principles, with what the designer must still do); what to watch; who
+  it suits (linking alternatives); questions to ask before you buy.
+- **Sources:** every external link in the body is listed in the frontmatter `sources`, and every
+  source was opened on the `checked` date. Vendor documentation first, independent research where
+  it exists; never review sites. A fact we couldn't verify is left out, not hedged in.
+- **Same rules as the rest of the directory:** our words, no claim that we tested a product unless
+  an evaluation record exists, and the editorial voice in `docs/editorial.md`.
+- When a write-up turns up a fact that contradicts the product's JSON record, fix the record in the
+  same PR or list it in the PR for Jim.
 
 ## Logos and screenshots
 

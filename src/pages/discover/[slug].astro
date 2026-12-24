@@ -3,7 +3,8 @@ import SectionAbout from '../../components/SectionAbout.astro';
 // Discover: one page per category with profiles, and one profile page per product.
 // Both live at /discover/<id>/ (category and product ids never overlap). Every fact shows its
 // source; anything we couldn't find or verify reads "Research ongoing" (docs/directory.md).
-import { getCollection } from 'astro:content';
+import { getCollection, render } from 'astro:content';
+import { indexableProducts } from '../../lib/thin-profiles.mjs';
 import Base from '../../layouts/Base.astro';
 import Fact from '../../components/directory/Fact.astro';
 import EvidenceBadge from '../../components/directory/EvidenceBadge.astro';
@@ -45,6 +46,16 @@ if (props.kind === 'category') {
   p = all.find((x) => x.id === props.productId)!;
   v = vendors.get(p.data.vendor.id);
 }
+
+// Write-ups: the long-form profile (or category guide) in src/content/writeups. A profile without
+// one, or with a short one, stays noindex and out of the sitemap (src/lib/thin-profiles.mjs).
+const writeupsAll = await getCollection('writeups');
+const writeup = p
+  ? writeupsAll.find((w) => w.data.product === p!.id)
+  : writeupsAll.find((w) => w.data.category === props.categoryId);
+const Writeup = writeup ? (await render(writeup)).Content : undefined;
+const catWriteup = p ? writeupsAll.find((w) => w.data.category === p!.data.category.id) : undefined;
+const noindex = Boolean(p) && !indexableProducts().has(p!.id) ? ('follow' as const) : false;
 
 // Product view data
 const d = p?.data;
@@ -98,7 +109,7 @@ const description = p
   ? `${d!.name} by ${v?.data.name ?? ''}: markets, pricing model, standards, security, data residency and AI, each with its source.`.slice(0, 160)
   : `${list.length} ${category!.name.toLowerCase()} profiled independently, with a source for every fact. ${category!.description}`.slice(0, 160);
 ---
-<Base title={title} description={description} current="discover" ads={false}>
+<Base title={title} description={description} current="discover" ads={false} noindex={noindex}>
   <div class="wrap">
     {props.kind === 'category' ? (
       <>
@@ -135,6 +146,12 @@ const description = p
             );
           })}
         </ul>
+        {Writeup && (
+          <section class="writeup prose" aria-label={`About ${category!.name.toLowerCase()}`}>
+            <Writeup />
+            <p class="writeup-meta meta">Last checked {fmtDate(writeup!.data.checked)}.</p>
+          </section>
+        )}
         <SectionAbout page={category!.id} />
         <p class="dir-foot meta">Profiles are free and can't be bought. <a href="/disclosure/">How we're funded</a> · <a href="/submit/">Submit a platform</a></p>
       </>
@@ -173,6 +190,17 @@ const description = p
             <figcaption>{shot.caption}{shot.caption && ' '}<span class="credit">{shot.credit}</span></figcaption>
           </figure>
         ))}
+
+        {Writeup && (
+          <section class="writeup prose" aria-label={`Our profile of ${d!.name}`}>
+            <Writeup />
+            {catWriteup && <p><a href={categoryUrl(d!.category.id)}>What {catName(d!.category.id).replace(/ Platforms$/, 's')} can and can't do for learning</a>, and how to compare them.</p>}
+            <details class="writeup-sources">
+              <summary>Sources for this profile ({writeup!.data.sources.length}), checked {fmtDate(writeup!.data.checked)}</summary>
+              <ol>{writeup!.data.sources.map((x) => <li><a href={x.url} rel="nofollow noopener" target="_blank">{x.title}</a></li>)}</ol>
+            </details>
+          </section>
+        )}
 
         {d!.aiProfile && <AiTrust areas={d!.aiProfile.areas} name={d!.name} />}
 
