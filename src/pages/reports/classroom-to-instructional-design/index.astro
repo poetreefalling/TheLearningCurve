@@ -31,6 +31,8 @@ const jsonLd = [
   },
 ];
 const formNote = `Free PDF, ${REPORT.pages} pages and ${REPORT.worksheets} printable worksheets.`;
+// Shown after sign-up: the paid follow-on kit.
+const upsell = { href: `/reports/${REPORT.slug}/career-kit/`, lead: 'Want the full toolkit? Make the Jump adds a 90-day plan, CV and LinkedIn rewrites, portfolio blueprints and interview answers for US$7.', link: 'See the career kit' };
 ---
 <Base
   title="Free guide: from classroom to instructional design"
@@ -53,7 +55,7 @@ const formNote = `Free PDF, ${REPORT.pages} pages and ${REPORT.worksheets} print
             <li><b>The four gaps</b> that stop teachers getting hired, and a six-step plan to close them</li>
             <li><b>Three printable worksheets</b> to turn reading into a plan</li>
           </ul>
-          <div id="get" class="rl-form-anchor"><ReportForm report={REPORT} placement="teacher-hero" tone="band" note={formNote} /></div>
+          <div id="get" class="rl-form-anchor"><ReportForm report={REPORT} placement="teacher-hero" tone="band" note={formNote} upsell={upsell} /></div>
         </div>
         <div class="rl-fan" aria-hidden="true">
           <img class="rl-page rl-page-3" src={img('page-plan')} alt="" width="640" height="905" loading="eager" />
@@ -198,7 +200,7 @@ const formNote = `Free PDF, ${REPORT.pages} pages and ${REPORT.worksheets} print
         <div>
           <h2 id="final-h">Get the career guide</h2>
           <p>What employers ask for, what already transfers, the four gaps, a six-step plan, what the job pays and three worksheets. {REPORT.pages} pages, free.</p>
-          <ReportForm report={REPORT} placement="teacher-footer" tone="band" button="Send me the guide" note={formNote} />
+          <ReportForm report={REPORT} placement="teacher-footer" tone="band" button="Send me the guide" note={formNote} upsell={upsell} />
         </div>
       </div>
     </section>
@@ -211,7 +213,7 @@ const formNote = `Free PDF, ${REPORT.pages} pages and ${REPORT.worksheets} print
       <section class="rl-about" aria-labelledby="about-h">
         <h2 id="about-h">About this guide</h2>
         <p>Written by The Learning Curve and checked in {REPORT.researched}. Figures come from <a href={SOURCES.wang.url} rel="noopener">Wang, Chen, Ritzhaupt and Martin (2021)</a>, <a href={SOURCES.weber.url} rel="noopener">Weber, McCarthy, Campbell and Bauer (2024)</a>, the US Bureau of Labor Statistics and the <a href={SOURCES.peck.url} rel="noopener">Peck (2023)</a> surveys; the job-ad studies are of US ads and apply to those samples. Every source is listed in the guide.</p>
-        <p>Want the long read first? <a href="/guides/instructional-design-jobs-for-former-teachers/">Instructional design jobs for former teachers</a> · <a href="/guides/instructional-design-portfolio-examples/">Portfolio examples</a> · <a href="/disclosure/">How we're funded</a></p>
+        <p>Want the long read first? <a href="/guides/instructional-design-jobs-for-former-teachers/">Instructional design jobs for former teachers</a> · <a href="/guides/instructional-design-portfolio-examples/">Portfolio examples</a> · <a href={`/reports/${REPORT.slug}/career-kit/`}>The paid career kit</a> · <a href="/disclosure/">How we're funded</a></p>
       </section>
     </div>
 

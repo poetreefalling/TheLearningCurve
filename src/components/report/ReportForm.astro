@@ -7,8 +7,10 @@ import { SITE } from '../../site.config';
 import { REPORT as AI_REPORT } from '../../data/reports/ai-tools-for-learning-design';
 // Which guide this form delivers (defaults to the AI field guide). Any report data object with these fields works.
 type Report = { slug: string; pdf: string; pages: number; magnet: string; event?: string };
-interface Props { placement: string; button?: string; tone?: 'band' | 'page'; report?: Report; note?: string }
-const { placement, button = 'Get the free guide', tone = 'page', report = AI_REPORT as Report, note } = Astro.props;
+// Optional next step shown under the download once someone signs up (e.g. the paid career kit).
+type Upsell = { href: string; lead: string; link: string };
+interface Props { placement: string; button?: string; tone?: 'band' | 'page'; report?: Report; note?: string; upsell?: Upsell }
+const { placement, button = 'Get the free guide', tone = 'page', report = AI_REPORT as Report, note, upsell } = Astro.props;
 const REPORT = report;
 const on = SITE.newsletter !== null;
 const id = `rf-${placement}`;
@@ -30,6 +32,7 @@ const id = `rf-${placement}`;
   <p class="rf-done" hidden>
     <a class="rf-download" href={REPORT.pdf} download>Download the guide (PDF)</a>
   </p>
+  {upsell && <p class="rf-upsell" data-upsell hidden>{upsell.lead} <a href={upsell.href}>{upsell.link}</a></p>}
 </form>
 
 <script>
@@ -55,6 +58,8 @@ const id = `rf-${placement}`;
           (window as any).tlcTrack?.(form.dataset.event ?? 'Field guide signup');
           form.classList.add('is-done');
           done.hidden = false;
+          const up = form.querySelector<HTMLElement>('[data-upsell]');
+          if (up) up.hidden = false;
           done.querySelector('a')?.focus();
         } else button.disabled = false;
       } catch {
