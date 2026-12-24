@@ -39,12 +39,13 @@
   },
   "integrations": {
     "value": [
-      "Web",
-      "LMS/classroom integrations to verify"
+      "Google Classroom",
+      "Microsoft Teams",
+      "LTI embedding in Blackboard, Moodle and D2L Brightspace"
     ],
-    "source": "https://help.wayground.com/support/solutions/articles/158000405101-wayground-ai-terms-of-service",
-    "checked": "2026-11-09",
-    "origin": "vendor-supplied"
+    "source": "https://help.wayground.com/support/solutions/articles/158000403991-what-is-wayground-",
+    "checked": "2026-12-24",
+    "origin": "verified"
   },
   "pricing": {
     "value": {
@@ -80,13 +81,19 @@
         "answers": [
           {
             "question": "Trains AI models on customer data",
-            "level": "research-ongoing",
-            "value": "No"
+            "value": "Not by its outside AI providers; Wayground's own use isn't stated",
+            "level": "vendor-disclosed",
+            "source": "https://help.wayground.com/support/solutions/articles/158000405101-wayground-ai-terms-of-service",
+            "checked": "2026-12-24",
+            "note": "The AI terms (updated 7 Nov 2025) say external AI providers don't use the logs to improve their models, and that Wayground logs inputs, outputs and metadata to improve user experience and safety. They don't say whether Wayground trains models itself."
           },
           {
             "question": "How long prompts and chats are kept",
-            "level": "research-ongoing",
-            "value": "Vendor logs inputs/outputs and metadata internally; external AI systems retain only as required for debugging under SLA"
+            "value": "Wayground logs inputs, outputs and metadata; outside AI systems keep data only as needed for debugging under their agreements",
+            "level": "vendor-disclosed",
+            "source": "https://help.wayground.com/support/solutions/articles/158000405101-wayground-ai-terms-of-service",
+            "checked": "2026-12-24",
+            "note": "No retention period is given."
           },
           {
             "question": "Who processes the data",
@@ -108,7 +115,10 @@
           },
           {
             "question": "Staff can review AI output before learners see it",
-            "level": "research-ongoing"
+            "value": "Partly: generated quizzes and AI Hints can be reviewed before assigning; not stated for AI Answer Explanations",
+            "level": "vendor-disclosed",
+            "source": "https://help.wayground.com/support/solutions/articles/158000404955-accommodations-available-on-wayground",
+            "checked": "2026-12-24"
           },
           {
             "question": "Staff can set limits on the AI",
@@ -124,7 +134,9 @@
         "answers": [
           {
             "question": "How it responds to learners",
-            "level": "research-ongoing"
+            "level": "research-ongoing",
+            "conflict": true,
+            "note": "Sources conflict: the AI terms say there are no student-facing AI features, but the session settings describe AI Answer Explanations (beta) shown to learners after wrong answers, and the accommodations page describes AI Hints."
           },
           {
             "question": "Answers from your own course content",
@@ -141,7 +153,7 @@
           {
             "question": "Who owns what the AI produces",
             "level": "research-ongoing",
-            "value": "Customer"
+            "note": "The AI terms (checked 24 Dec 2026) don't address ownership of AI output, and no other page checked does."
           }
         ]
       }
@@ -174,7 +186,9 @@
     "Ask vendor (Answers from your own course content): Can the AI answer from customer-provided course content or institutional knowledge? Can this be restricted to approved content?",
     "Ask vendor (Shows its sources): Does the AI show citations or source references for answers grounded in uploaded/course content?",
     "Ask vendor (Who owns what the AI produces): Who owns generated courses, questions, feedback, assessments and learner outputs? What licence does your company retain?",
-    "Researcher note (outputOwnership), not shown until sourced: Vendor terms state external AI systems do not use logs for model improvement; internal logs are retained for product experience and safety. AI currently described as text-based."
+    "Researcher note (outputOwnership), not shown until sourced: Vendor terms state external AI systems do not use logs for model improvement; internal logs are retained for product experience and safety. AI currently described as text-based.",
+    "Vendor: founded 2015 and legal entity Quizizz Inc. (DBA Wayground), per What is Wayground? and the rebrand note.",
+    "aiProfile: ask Wayground whether it trains its own models on customer data, who owns AI output, how long logs are kept, and how its terms square with learner-facing AI Answer Explanations and AI Hints."
   ],
   "dataGaps": [
     {

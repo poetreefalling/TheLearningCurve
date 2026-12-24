@@ -2,18 +2,6 @@
   "_about": "Thin directory profiles kept in search while their write-ups are written (src/lib/thin-profiles.mjs, docs/directory.md). Write these up first; remove an id once its write-up reaches the word threshold. Added 24 December 2026.",
   "profiles": [
     {
-      "id": "wayground",
-      "reason": "Search Console, 27 Oct–22 Dec 2026: 114 impressions, 0 clicks, average position 13.5"
-    },
-    {
-      "id": "proctoru",
-      "reason": "Search Console, 27 Oct–22 Dec 2026: 87 impressions, 0 clicks, average position 9.6"
-    },
-    {
-      "id": "thinglink",
-      "reason": "Search Console, 27 Oct–22 Dec 2026: 80 impressions, 0 clicks, average position 11.0"
-    },
-    {
       "id": "articulate-360-ai",
       "reason": "Search Console, 27 Oct–22 Dec 2026: 72 impressions, 0 clicks, average position 23.6"
     },
@@ -68,14 +56,6 @@
     {
       "id": "cyberwisdom-uplearn",
       "reason": "Search Console, 27 Oct–22 Dec 2026: 12 impressions, 1 clicks, average position 2.8"
-    },
-    {
-      "id": "gemini-for-education",
-      "reason": "Ubersuggest, Nov 2026: position 22 for \"gemini for education\" (1,000 US searches a month)"
-    },
-    {
-      "id": "turnitin",
-      "reason": "Ubersuggest, Nov 2026: position 34 for \"turnitin llc\" (880)"
     },
     {
       "id": "curipod",

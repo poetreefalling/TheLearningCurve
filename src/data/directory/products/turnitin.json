@@ -184,7 +184,8 @@
     "Ask vendor (Shows its sources): Does the AI show citations or source references for answers grounded in uploaded/course content?",
     "Ask vendor (Who owns what the AI produces): Who owns generated courses, questions, feedback, assessments and learner outputs? What licence does your company retain?",
     "Researcher note (dataPrivacy), not shown until sourced: Separate generative AI assistant data processing from classifier training. Turnitin states pre-trained LLMs do not use or retain student/assignment data for AI training/evaluation; limited de-identified data may be used to improve assistant features.",
-    "Researcher note (outputOwnership), not shown until sourced: Vendor says it does not train a generative AI model on student essays; when AI detection is enabled, anonymised current student data may be used to train its classifier. Detection should not be sole basis for adverse action."
+    "Researcher note (outputOwnership), not shown until sourced: Vendor says it does not train a generative AI model on student essays; when AI detection is enabled, anonymised current student data may be used to train its classifier. Detection should not be sole basis for adverse action.",
+    "aiDisclosure says training not disclosed, but the Trust Center help article says no generative model is trained and anonymised student data may train the AI-detection classifier when Originality AI detection is enabled. Update with that source. Language coverage conflicts: AI Writing Report guide lists seven languages; the Feedback Studio page says English only. Clarity's AI assistant is used live by students, so 'staff can review AI output before learners see it: Yes' needs checking."
   ],
   "dataGaps": [
     {
