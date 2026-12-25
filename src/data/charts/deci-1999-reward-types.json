@@ -1,0 +1,21 @@
+{
+  "title": "Expected tangible rewards lowered free-choice interest (d = −0.36); praise raised it for college students (d = 0.43)",
+  "subtitle": "Effect of rewards on time spent on the task in a free-choice period afterwards, with 95% confidence intervals, from a meta-analysis of experiments",
+  "type": "dotRange",
+  "unit": "effect on free-choice intrinsic motivation (Cohen's d)",
+  "highlight": "Expected tangible rewards (92 studies)",
+  "series": [
+    { "label": "Verbal rewards, college students (14 studies)", "value": 0.43, "low": 0.27, "high": 0.58 },
+    { "label": "Verbal rewards, children (7 studies)", "value": 0.11, "low": -0.11, "high": 0.34 },
+    { "label": "Unexpected tangible rewards (9 studies)", "value": 0.01, "low": -0.2, "high": 0.22 },
+    { "label": "All rewards (101 studies)", "value": -0.24, "low": -0.29, "high": -0.19 },
+    { "label": "Expected tangible rewards (92 studies)", "value": -0.36, "low": -0.42, "high": -0.3 }
+  ],
+  "source": {
+    "authors": "Deci, E. L., Koestner, R., & Ryan, R. M.",
+    "year": 1999,
+    "doi": "10.1037/0033-2909.125.6.627",
+    "url": "https://depts.washington.edu/techdocs/papers/deciExtrinsicRewardsAndIntrinsicMotivation99.pdf",
+    "figureOrTable": "Table 1 (verbal rewards), Table 2 (unexpected tangible rewards); all-rewards and expected tangible results in the Results text"
+  }
+}
