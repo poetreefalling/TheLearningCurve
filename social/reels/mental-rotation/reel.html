@@ -1,0 +1,102 @@
+<!doctype html><html><head><meta charset="utf-8"><style><!--FONTS-->*{box-sizing:border-box} body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Newsreader,serif}
+.sc{position:absolute;inset:0;padding:240px 150px 0 96px;display:flex;flex-direction:column;opacity:0}
+.disp{font-family:Fraunces,serif;font-weight:800;letter-spacing:-.025em;font-variation-settings:'opsz' 144;line-height:1}
+.lab{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.12em;font-size:30px}
+.ui{font-family:Inter,sans-serif}
+.num{font-family:Fraunces,serif;font-weight:900;letter-spacing:-.05em;line-height:.85;font-variation-settings:'opsz' 144;color:#f6c847}
+.src{position:absolute;left:96px;bottom:400px;font-family:Inter,sans-serif;font-size:28px;color:#6a6660;line-height:1.4;right:150px}
+.grid{background:#f7f4ee;background-image:linear-gradient(#e3ded4 2px,transparent 2px),linear-gradient(90deg,#e3ded4 2px,transparent 2px);background-size:90px 90px}
+mark{background:linear-gradient(#f6c847,#f6c847) no-repeat 0 60%/0% 92%;color:inherit;padding:0 .06em}
+.mid{justify-content:center;padding-bottom:300px}
+.ink{background:#16181d;color:#f7f4ee}
+.ink .src{color:#a39f98}
+.mari{background:#f6c847;color:#16181d}
+.q{font-family:Newsreader,serif;font-style:italic;font-size:64px;line-height:1.25}
+.card{background:#fff;border:3px solid #16181d;border-radius:18px}
+.small{font-family:Inter,sans-serif;font-size:30px;line-height:1.35}
+.dot{display:inline-block;border-radius:50%;background:#b9b3a8}
+</style></head><body>
+<div id="s1" class="sc ink">
+ <div class="lab" style="color:#f6c847" data-at="0" data-dist="30">BRAIN FACT</div>
+ <div class="disp" data-at="0.1" style="font-size:150px;margin-top:30px">Same shape?</div>
+ <svg id="a1" width="840" height="560" style="margin-top:40px;overflow:visible"></svg>
+ <div class="ui" data-at="1.2" style="font-size:38px;color:#a39f98">Our drawing. Answer in your head first.</div>
+</div>
+<div id="s2" class="sc grid">
+ <div class="lab" style="color:#c0391b" data-at="0" data-dist="30">THE 1971 STUDY</div>
+ <div class="disp" data-at="0.15" style="font-size:84px;margin-top:30px;line-height:1.05">8 adults each judged 1,600 pairs of drawings like these.</div>
+ <div class="ui" data-at="0.8" style="font-size:40px;margin-top:40px;line-height:1.35">Same object, just turned? Or different? One shape was rotated by 0 to 180 degrees.</div>
+ <svg id="a2" width="840" height="520" style="margin-top:30px;overflow:visible"></svg>
+</div>
+<div id="s3" class="sc ink">
+ <div class="lab" style="color:#f6c847" data-at="0" data-dist="30">THE MORE IT WAS TURNED</div>
+ <div class="disp" data-at="0.15" style="font-size:96px;margin-top:30px;line-height:1.05">the longer people took.</div>
+ <div style="display:flex;gap:110px;margin-top:80px">
+  <div data-at="0.8"><div class="num" style="font-size:180px">~1s</div><div class="ui" style="font-size:36px;margin-top:20px">at 0&deg;</div></div>
+  <div data-at="1.8"><div class="num" style="font-size:180px">4&ndash;6s</div><div class="ui" style="font-size:36px;margin-top:20px">at 180&deg;</div></div>
+ </div>
+ <div class="src" data-at="2.4" data-dist="20">Individual people&rsquo;s average times for &lsquo;same&rsquo; pairs. Shepard &amp; Metzler (1971), <i>Science</i> 171, p. 703</div>
+</div>
+<div id="s4" class="sc grid mid">
+ <div class="lab" style="color:#c0391b" data-at="0" data-dist="30">IN THEIR WORDS</div>
+ <div class="q" data-at="0.2" style="margin-top:30px;font-size:70px">&ldquo;Reaction time is a <mark data-mark="1.2">strikingly linear function of the angular difference</mark>.&rdquo;</div>
+ <div class="ui" data-at="2.0" style="font-size:40px;margin-top:50px;line-height:1.35">Twice the turn, about twice the extra time. As if the brain turns the shape at a steady speed.</div>
+ <div class="src" data-at="0.6" data-dist="20">Shepard &amp; Metzler (1971), <i>Science</i> 171(3972), 701&ndash;703, p. 703</div>
+</div>
+<div id="s5" class="sc mid mari">
+ <div class="disp" data-at="0" style="font-size:120px;line-height:.98">Your brain turns it like a real object.</div>
+ <div class="ui" data-at="0.9" style="font-size:46px;font-weight:600;margin-top:70px;line-height:1.3">Send this to someone who turns the<br>sofa in their head before moving it.</div>
+ <div class="wmk" data-at="1.8" style="position:absolute;left:96px;bottom:400px;display:flex;align-items:flex-end;gap:8px;font-family:Fraunces,serif;font-weight:900;font-size:56px;letter-spacing:-.02em;font-variation-settings:'opsz' 144;padding-top:22px">
+  <span style="position:absolute;left:34px;top:0;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:15px;letter-spacing:.41em;font-variation-settings:normal">THE</span>
+  <span>Learning</span><svg width="52" height="39" viewBox="0 0 46 34" style="margin-bottom:4px"><path d="M3 31 C 12 31, 14 6, 43 4" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg><span>Curve</span>
+ </div>
+
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,s,d)=>cl((t-s)/d);
+const out=x=>1-Math.pow(1-x,3); const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const SC=[{"name": "s1", "start": 0.0, "end": 3.2}, {"name": "s2", "start": 3.2, "end": 8.2}, {"name": "s3", "start": 8.2, "end": 13.4}, {"name": "s4", "start": 13.4, "end": 18.4}, {"name": "s5", "start": 18.4, "end": 22.2}];
+// Every element with data-at="<seconds into scene>" rises in; data-mark="<s>" sweeps a highlighter.
+window.renderAt=function(t){
+ let cur=SC.length-1; for(let i=0;i<SC.length;i++){ if(t<SC[i].end){cur=i;break;} }
+ SC.forEach((s,i)=>{ $(s.name).style.opacity = i===cur?1:0; });
+ const s=SC[cur], u=t-s.start, el=$(s.name);
+ el.querySelectorAll('[data-at]').forEach(e=>{ const a=+e.dataset.at, d=+(e.dataset.d||.45), dist=+(e.dataset.dist||50);
+   const k=out(p(u,a,d)); e.style.opacity=k; e.style.transform=`translateY(${(1-k)*dist}px)`; });
+ el.querySelectorAll('[data-mark]').forEach(e=>{ const k=out(p(u,+e.dataset.mark,.5)); e.style.backgroundSize=(k*100)+'% 92%';
+   if(e.dataset.dark) e.style.color = k>0.55?'#16181d':'#f7f4ee'; });
+ el.querySelectorAll('[data-pop]').forEach(e=>{ const k=out(p(u,+e.dataset.pop,.25)); e.style.transform=`scale(${0.4+0.6*k})`; e.style.opacity=k; });
+ el.querySelectorAll('[data-fill]').forEach(e=>{ const k=p(u,+e.dataset.fill,.2); e.style.background = k>0.5? e.dataset.col : '#b9b3a8'; });
+ if(window.custom) window.custom(s.name,u,t);
+};
+</script>
+<script>
+window.custom=function(n,u){
+
+// Our own block shape: cubes on a bent arm, drawn with a tiny 3D projector.
+const SHAPE=[[0,0,0],[1,0,0],[2,0,0],[3,0,0],[3,1,0],[3,2,0],[3,2,1],[3,2,2],[0,0,1],[0,0,2]];
+function drawShape(svg, ang, tilt, cx, cy, sc, mirror){
+ const pts=SHAPE.map(c=>[mirror?-c[0]:c[0],c[1],c[2]]);
+ const m=[1.5,1,1]; // centre
+ const ca=Math.cos(ang), sa=Math.sin(ang), ct=Math.cos(tilt), st=Math.sin(tilt);
+ const P=(x,y,z)=>{ x-=m[0]*(mirror?-1:1); y-=m[1]; z-=m[2];
+   let X=x*ca - z*sa, Z=x*sa + z*ca; let Y=y*ct - Z*st; Z=y*st + Z*ct; return [cx+X*sc, cy-Y*sc, Z]; };
+ const faces=[];
+ const F=[[[0,0,0],[1,0,0],[1,1,0],[0,1,0]],[[0,0,1],[1,0,1],[1,1,1],[0,1,1]],[[0,0,0],[0,1,0],[0,1,1],[0,0,1]],
+          [[1,0,0],[1,1,0],[1,1,1],[1,0,1]],[[0,1,0],[1,1,0],[1,1,1],[0,1,1]],[[0,0,0],[1,0,0],[1,0,1],[0,0,1]]];
+ const shade=['#f7f4ee','#e3ded4','#d4cec2','#e8e3da','#ffffff','#b9b3a8'];
+ pts.forEach(c=>F.forEach((f,i)=>{ const q=f.map(v=>P(c[0]+v[0],c[1]+v[1],c[2]+v[2]));
+   const z=q.reduce((a,b)=>a+b[2],0)/4; faces.push({q,z,i}); }));
+ faces.sort((a,b)=>b.z-a.z);
+ svg.innerHTML=faces.map(f=>`<polygon points="${f.q.map(v=>v[0].toFixed(1)+','+v[1].toFixed(1)).join(' ')}" fill="${shade[f.i]}" stroke="#16181d" stroke-width="3" stroke-linejoin="round"/>`).join('');
+}
+
+if(n==='s1'){ drawShape($('a1'), 0.5, 0.45, 210, 300, 62, false); const s=document.createElementNS('http://www.w3.org/2000/svg','g'); }
+if(n==='s1'){ const g=$('a1'); const tmp=document.createElementNS('http://www.w3.org/2000/svg','svg'); drawShape(tmp, 2.2, 0.45, 630, 300, 62, false); g.innerHTML+=tmp.innerHTML; }
+if(n==='s2'){ const a=2.2-1.7*io(p(u,1.2,2.8)); drawShape($('a2'), 0.5, 0.45, 210, 290, 58, false);
+  const tmp=document.createElementNS('http://www.w3.org/2000/svg','svg'); drawShape(tmp, a, 0.45, 630, 290, 58, false); $('a2').innerHTML+=tmp.innerHTML; }
+
+};
+</script></body></html>
