@@ -1,0 +1,22 @@
+{
+  "title": "82% of early childhood teaching students reported a perspective transformation, against 19% in a legal qualification",
+  "subtitle": "Share of respondents in each vocational online and distance qualification who self-reported a perspective transformation on King's Learning Activities Survey (Open Polytechnic, New Zealand; 405 usable responses). The two business qualifications have no bar of their own (one percentage is misprinted in the table, one is missing) but are counted in All respondents.",
+  "type": "bar",
+  "unit": "% reporting a perspective transformation",
+  "highlight": "Teaching (early childhood)",
+  "series": [
+    { "label": "Teaching (early childhood)", "value": 82 },
+    { "label": "Psychology", "value": 68 },
+    { "label": "Arts", "value": 56 },
+    { "label": "Information and library studies", "value": 53 },
+    { "label": "All respondents", "value": 49 },
+    { "label": "Legal executive", "value": 19 }
+  ],
+  "yMax": 100,
+  "source": {
+    "authors": "Nichols, M., Choudhary, N., & Standring, D.",
+    "year": 2020,
+    "url": "https://distantreader.org/stacks/journals/jofdl/jofdl-435.pdf",
+    "figureOrTable": "Table 7"
+  }
+}
