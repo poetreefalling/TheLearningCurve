@@ -1,0 +1,20 @@
+{
+  "title": "Handing learners control of pace, sequence, practice or review never clearly helped: every interval crosses zero",
+  "subtitle": "Median effect sizes with 95% confidence intervals for effects where the learner controlled each feature, from a meta-analysis of 18 studies of educational technology",
+  "type": "dotRange",
+  "unit": "effect size (Hedges' g)",
+  "series": [
+    { "label": "Pacing (21 effects)", "value": 0.05, "low": -0.11, "high": 0.21 },
+    { "label": "Time (4 effects)", "value": -0.05, "low": -0.56, "high": 0.46 },
+    { "label": "Sequence (15 effects)", "value": 0.16, "low": -0.02, "high": 0.34 },
+    { "label": "Practice (12 effects)", "value": 0.15, "low": -0.09, "high": 0.39 },
+    { "label": "Review (14 effects)", "value": 0.17, "low": -0.03, "high": 0.37 }
+  ],
+  "source": {
+    "authors": "Karich, A. C., Burns, M. K., & Maki, K. E.",
+    "year": 2014,
+    "doi": "10.3102/0034654314526064",
+    "url": "https://journals.sagepub.com/stoken/default+domain/JGT9I8Q9ENUEYNQZXR2A/full",
+    "figureOrTable": "Table 2, learner control rows"
+  }
+}
