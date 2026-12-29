@@ -1,0 +1,188 @@
+{
+  "name": "PinPic",
+  "vendor": "pinpic",
+  "category": "video-interactive",
+  "secondaryCategories": [],
+  "website": "https://pinpic.app/educational/",
+  "summary": "A browser tool for turning a photo, slide or diagram into an interactive image: you pin hotspots with notes, short clips, downloads or links, then embed it in a lesson or export it to an LMS as a SCORM 1.2 or xAPI package. Completion only; no grading.",
+  "primaryMarket": {
+    "value": [
+      "schools",
+      "creators"
+    ],
+    "source": "https://pinpic.app/educational/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "useCases": {
+    "value": [
+      "Labelling a diagram, lab set-up or piece of equipment with explanations learners can tap through",
+      "Showing the stages of a process on one image, with a short clip or worksheet at each step",
+      "Adding an explorable image to a course page or LMS without building a full interactive module"
+    ],
+    "source": "https://pinpic.app/educational/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "keyFeatures": {
+    "value": [
+      "Hotspots carrying short text, embedded video or audio, downloadable files and links",
+      "Embed by iframe or script, or share a public link",
+      "Download a course package for an LMS: SCORM 1.2 or xAPI 1.0.3; reports completion only, not which hotspots were opened",
+      "Self-hosted LTI 1.3 connector (you host the endpoint; no grade or roster services)",
+      "Daily counts of taps, plays and downloads",
+      "Automatic alt text, and keyboard control of hotspots"
+    ],
+    "source": "https://pinpic.app/lms/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "integrations": {
+    "value": [
+      "Moodle",
+      "SCORM Cloud"
+    ],
+    "source": "https://pinpic.app/lms/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "standards": {
+    "value": [
+      "scorm-1.2",
+      "xapi",
+      "lti-1.3"
+    ],
+    "source": "https://pinpic.app/lms/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "pricing": {
+    "value": {
+      "public": true,
+      "from": "Free plan (5 interactive images, 5 hotspots each); Pro US$15 a month",
+      "notes": "Pro: 200 images, 100 hotspots each, branding removed. Agency US$80 a month: 2,000 images, shared workspaces and roles, API access. Annual billing is advertised as two months free; annual prices aren't listed. Enterprise by quote. No education discount stated. Currency shown as $; assumed US dollars."
+    },
+    "source": "https://pinpic.app/pricing/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "pricingModel": {
+    "value": {
+      "basis": "flat",
+      "freeTier": true
+    },
+    "source": "https://pinpic.app/pricing/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "deployment": {
+    "value": [
+      "cloud"
+    ],
+    "source": "https://pinpic.app/privacy/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "accessibility": {
+    "value": {
+      "standard": "WCAG 2.2 guides the work; no conformance level claimed",
+      "evidence": "Accessibility statement (undated) says a full audit and WCAG 2.2 AA conformance have not yet been completed; keyboard and VoiceOver checks described for the embed and share page"
+    },
+    "source": "https://pinpic.app/accessibility/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "dataPrivacy": {
+    "value": {
+      "dataResidency": [
+        "Germany"
+      ],
+      "notes": "Application servers are in Germany; file storage, email, payments and other providers process data in the US and other countries. Named processors include Stripe, Postmark, Cloudflare Turnstile, Google Analytics, AltText.io and OpenAI (when AI features are used). Accounts are for people 18 and over. Engagement statistics are daily counts that don't identify viewers. Data kept while the account is open; deleted on request or account deletion, apart from legal and billing records and backups. The policy says content isn't used to train AI models."
+    },
+    "source": "https://pinpic.app/privacy/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "aiDisclosure": {
+    "value": {
+      "models": [
+        "OpenAI (provider; model not named)"
+      ],
+      "trainsOnCustomerData": "no",
+      "notes": "AI features send prompts, images and hotspot text to OpenAI; alt text comes from AltText.io. The policy says content isn't used to train AI models."
+    },
+    "source": "https://pinpic.app/privacy/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "alternatives": [
+    "thinglink",
+    "genially",
+    "h5p"
+  ],
+  "evidence": [],
+  "commercialRelationship": {
+    "kind": "none"
+  },
+  "assurance": {
+    "accessibility": {
+      "level": "vendor-disclosed",
+      "finding": "The vendor's statement says WCAG 2.2 guides the work but that no full audit has been done and AA conformance isn't verified. It describes keyboard control (Tab, Enter or Space, Escape) and a VoiceOver check on the live embed and share page.",
+      "caveat": "Self-reported testing on one browser and screen reader; no conformance report.",
+      "sources": [
+        {
+          "title": "PinPic accessibility statement",
+          "url": "https://pinpic.app/accessibility/"
+        }
+      ],
+      "checked": "2026-12-29"
+    },
+    "dataResidency": {
+      "level": "vendor-disclosed",
+      "finding": "Application servers in Germany; storage, email, payment and other processors in the US and elsewhere.",
+      "sources": [
+        {
+          "title": "PinPic privacy policy",
+          "url": "https://pinpic.app/privacy/"
+        }
+      ],
+      "checked": "2026-12-29"
+    },
+    "ai": {
+      "level": "vendor-disclosed",
+      "finding": "AI features send prompts, images and hotspot text to OpenAI; alt text is generated through AltText.io, which the policy describes as the operator's own service. The policy says content isn't used to train AI models.",
+      "sources": [
+        {
+          "title": "PinPic privacy policy",
+          "url": "https://pinpic.app/privacy/"
+        }
+      ],
+      "checked": "2026-12-29"
+    },
+    "procurementChecks": [
+      "Accounts are for adults only: plan for teachers to build images, not students.",
+      "SCORM and xAPI packages report completion only, not which hotspots a learner opened; don't rely on them for assessment.",
+      "The LTI 1.3 connector is self-hosted PHP; check who will host and maintain it.",
+      "Canvas and Blackboard are named but marked untested by the vendor; test in your own LMS first."
+    ]
+  },
+  "status": "active",
+  "lastVerified": "2026-12-29",
+  "draft": false,
+  "researchTasks": [
+    "Accepted submission (6 Dec 2026; accepted 12 Dec). Jim's three questions (LMS support, accessibility, data/operator) are answered on the vendor's own pages; record built from those on 29 Dec. Profiled, not evaluated.",
+    "Annual prices aren't published; re-check the pricing page at the 90-day review.",
+    "The LMS page tests Moodle 5.3 and SCORM Cloud only; Canvas and Blackboard are named as untested.",
+    "Send Christian the profile link once live."
+  ],
+  "dataGaps": [
+    {
+      "field": "security",
+      "note": "No certifications claimed."
+    },
+    {
+      "field": "geographic availability",
+      "note": "Not stated."
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "name": "Mandarin Speak Nest",
+  "vendor": "andy-platform",
+  "category": "course-platforms",
+  "secondaryCategories": [],
+  "website": "https://andyplatform.online/",
+  "summary": "A browser-based Mandarin course site built around HSK 1–6, with pinyin and listening practice, record-and-review speaking, character tracing and quizzes. Teachers run classes students join with a code; students in a teacher's class get full course access free.",
+  "primaryMarket": {
+    "value": [
+      "schools"
+    ],
+    "source": "https://andyplatform.online/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "useCases": {
+    "value": [
+      "Self-study for HSK levels 1 to 6",
+      "A teacher setting Mandarin practice for a class that joins with an invitation code",
+      "Speaking practice: recording sentences and comparing them with model audio"
+    ],
+    "source": "https://andyplatform.online/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "keyFeatures": {
+    "value": [
+      "HSK 1–6 lessons in three bands (beginner, intermediate, advanced)",
+      "Pinyin chart with audio and character-aligned pinyin in vocabulary sets",
+      "Record-and-review speaking practice",
+      "Character stroke-order tracing, quizzes, mistake review and role-play activities",
+      "Teacher classes with an invitation code, assignments and feedback",
+      "Saved progress and saved words"
+    ],
+    "source": "https://andyplatform.online/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "pricing": {
+    "value": {
+      "public": true,
+      "from": "First three lessons of each HSK level free; US$19.99 a year or US$39.99 once (lifetime)",
+      "notes": "Personal membership excludes teacher tools, live lessons, individual teacher marking and any official exam certificate. Students in a teacher's open class get HSK 1–6 access without a personal membership. Lifetime access is 'while the platform operates'. A lower lifetime price is offered for payment by Cambodian ABA bank transfer. 7-day refund on first purchases. No school or class pricing published."
+    },
+    "source": "https://andyplatform.online/pricing/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "pricingModel": {
+    "value": {
+      "basis": "flat",
+      "freeTier": true
+    },
+    "source": "https://andyplatform.online/pricing/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "deployment": {
+    "value": [
+      "cloud"
+    ],
+    "source": "https://andyplatform.online/andy-privacy-policy/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "dataPrivacy": {
+    "value": {
+      "dataResidency": [],
+      "notes": "Runs on WordPress with Hostinger hosting; no hosting region stated. Collects account details, class membership (with real name and student number for class enrolment), progress, answers, scores, teacher feedback and any submitted voice recordings. Kept while needed for the service, records, disputes or legal obligations, with backups on normal rotation; no fixed period. Deletion by request to sales@andyplatform.online. Where required, a parent, guardian or school must authorise a minor's use; no minimum age stated. Third parties named: Hostinger, Creem (payments), GTranslate (translation)."
+    },
+    "source": "https://andyplatform.online/andy-privacy-policy/",
+    "checked": "2026-12-29",
+    "origin": "verified"
+  },
+  "alternatives": [],
+  "evidence": [],
+  "commercialRelationship": {
+    "kind": "none"
+  },
+  "assurance": {
+    "dataResidency": {
+      "level": "research-ongoing",
+      "finding": "Hosting is Hostinger, on WordPress, but no region is stated. The vendor told us by email (13 Nov 2026) that submitted recordings sit in a server-side uploads folder with records in the site database, and that the hosting region and backup retention are still being confirmed.",
+      "sources": [
+        {
+          "title": "Privacy policy",
+          "url": "https://andyplatform.online/andy-privacy-policy/"
+        }
+      ],
+      "checked": "2026-12-29"
+    },
+    "procurementChecks": [
+      "Ask for the hosting region and backup retention period before enrolling a school class.",
+      "There's no numerical minimum age or parental-consent process in the policy; agree one with the vendor for students under 18.",
+      "Voice recordings are stored on the server once submitted; ask how long they're kept and how a student deletes one.",
+      "Lifetime access lasts 'while the platform operates'; weigh that against the operator details still to be confirmed."
+    ]
+  },
+  "status": "active",
+  "lastVerified": "2026-12-29",
+  "draft": false,
+  "researchTasks": [
+    "Accepted for a hands-on review on 12 Nov 2026. The vendor set up review@thelearningcurve.net with student and teacher permissions on 13 Nov, and Jim asked for a second account (teststudent@thelearningcurve.net). The review hasn't started; this record is a profile only (profiled, not evaluated).",
+    "Name: the vendor asked us to use 'Mandarin Speak Nest' (the site and submission also write 'Mandarin SpeakNest').",
+    "By email (13 Nov) the vendor also describes a separate New HSK 1 course (15 lessons) and a workflow for submitting recordings to a teacher; neither is on the public home page, so they're left off the feature list until the review confirms them.",
+    "Category: submitted as 'other'. Filed under Course Platforms as a ready-made course site with teacher classes; Jim to confirm.",
+    "Pending from the vendor's 13 Nov answers: operating entity and country; HSK edition and 2021-standard alignment; lesson and audio authorship, permissions and human versus synthetic audio; whether any module scores recordings automatically, and with which provider; hosting region and backup retention; minimum age and consent process; school or class pricing.",
+    "The vendor states it has not verified any speech-recognition or automated pronunciation scoring in the New HSK 1 workflow; don't claim automated speaking feedback.",
+    "Send the profile link to sales@andyplatform.online once live."
+  ],
+  "dataGaps": [
+    {
+      "field": "standards",
+      "note": "No SCORM, LTI or other standards claimed."
+    },
+    {
+      "field": "integrations",
+      "note": "None stated."
+    },
+    {
+      "field": "accessibility",
+      "note": "No statement found."
+    },
+    {
+      "field": "security",
+      "note": "No certifications claimed."
+    },
+    {
+      "field": "geographic availability",
+      "note": "Not stated; English and Chinese interface, with Khmer mentioned in the submission and ABA (Cambodia) payment offered."
+    }
+  ]
+}

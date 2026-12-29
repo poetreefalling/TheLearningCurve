@@ -1,0 +1,30 @@
+{
+  "name": "ANDY Chinese Learning Platform",
+  "website": "https://andyplatform.online/",
+  "ownership": {
+    "value": "independent",
+    "source": "https://andyplatform.online/",
+    "checked": "2026-12-29",
+    "origin": "vendor-supplied"
+  },
+  "ownershipDetail": {
+    "value": "Built and run by Andy Gan (Gan Shu En), a Chinese language teacher and developer, by the vendor's own account; the published terms and privacy policy name only 'ANDY Chinese Learning Platform'",
+    "source": "https://andyplatform.online/terms-of-service/",
+    "checked": "2026-12-29",
+    "origin": "vendor-supplied"
+  },
+  "status": "active",
+  "lastVerified": "2026-12-29",
+  "draft": false,
+  "researchTasks": [
+    "Submitted Mandarin SpeakNest to /submit on 11 Nov 2026 (Gan Shu En, sales@andyplatform.online), with a same-day correction: the platform is live and used for Chinese teaching, and they don't claim paying-customer figures. Accepted for review 12 Nov; answers and a review account sent 13 Nov.",
+    "13 Nov email: the formal operating entity and country are still being confirmed. Keep those fields pending until supplied."
+  ],
+  "dataGaps": [
+    { "field": "headquarters", "note": "Not stated; the vendor is confirming the operating country." },
+    { "field": "legal entity", "note": "Terms and privacy policy name only 'ANDY Chinese Learning Platform'." },
+    { "field": "founded", "note": "Not stated." },
+    { "field": "size", "note": "Not stated." },
+    { "field": "funding", "note": "Not stated." }
+  ]
+}

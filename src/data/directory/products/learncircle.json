@@ -42,11 +42,11 @@
     "value": {
       "public": true,
       "from": "$297 a month, or $2,673 a year (currency not shown; the vendor quoted US$297 by email)",
-      "notes": "Every project is quoted. The product page says setup or migration work is quoted separately; the vendor told us by email (12 Dec 2026) that the monthly price covers almost any customisation and there is no setup fee. Other upgrades, such as an AI command centre, are sold separately."
+      "notes": "Every project is quoted. The product page says setup or migration work is quoted separately. By email (13 Dec 2026) the vendor said there's typically no setup fee, but clients with large requirements (up to about 30 hours of extra development) pay for that work, and some non-profits pay US$147 a month."
     },
     "source": "https://launchautomation.ai/custom/membership-platform/learncircle",
     "checked": "2026-12-13",
-    "origin": "verified"
+    "origin": "vendor-supplied"
   },
   "pricingModel": {
     "value": {
@@ -78,10 +78,11 @@
   "lastVerified": "2026-12-13",
   "draft": false,
   "researchTasks": [
-    "Jim asked on 12 Dec for (1) a live client site, (2) what's standard versus custom-built, (3) what US$297 a month includes. Corey answered (1) and (3); (2) is unanswered.",
-    "Client site given: fundingandcredit.org (Bo Knows Business, a free business-funding education community). Its footer says 'Powered by Launch Automation'; LearnCircle isn't named and the courses sit behind a free sign-up. Confirm it runs LearnCircle before citing it as a customer.",
-    "Pricing conflict: the product page says setup or migration is quoted separately; the email says there is no setup fee. Ask which is current and get it on the page.",
-    "Launch Automation sells 28 niche versions of the same membership platform (LegalCircle, DentalCircle, TaxCircle…). This record covers LearnCircle only.",
+    "Jim asked on 12 Dec for (1) a live client site, (2) what's standard versus custom-built, (3) what US$297 a month includes, then on 13 Dec followed up on all three. Corey answered on 13 Dec (recorded below); Jim acknowledged on 29 Dec.",
+    "Standard versus custom (vendor, 13 Dec): every client gets a complete membership platform customised to their business; Corey creates courses, customises offers and branding, and quotes anything beyond a reasonable scope. Clients run it under their own brand, never as 'LearnCircle'.",
+    "Client sites given: fundingandcredit.org, 65plan.org, joinfundiq.com and bmr-melvinconsulting.com. Footers say 'Powered by Launch Automation' at most; we can't confirm from the outside which run LearnCircle, so none is cited as a customer.",
+    "Pricing: the product page still says setup or migration is quoted separately; the vendor's email says usually no setup fee, with larger builds quoted. Kept both, attributed. Re-check the page at the 90-day review.",
+    "Launch Automation sells 28 niche versions of the same membership platform (LegalCircle, DentalCircle, TaxCircle…). This record covers LearnCircle only. SalesCircle was submitted separately on 23 Dec and hasn't been answered.",
     "The public demo runs on a workers.dev subdomain; hosting and data storage aren't stated. Ask, along with which AI provider runs the study guide and whether learner data trains it."
   ],
   "dataGaps": [
