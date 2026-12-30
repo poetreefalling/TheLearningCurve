@@ -184,5 +184,11 @@
       "field": "geographic availability",
       "note": "Not stated."
     }
-  ]
+  ],
+  "media": {
+    "logo": {
+      "src": "/images/directory/pinpic/logo.webp",
+      "alt": "PinPic logo"
+    }
+  }
 }
