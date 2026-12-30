@@ -129,5 +129,11 @@
       "field": "geographic availability",
       "note": "Not stated; English and Chinese interface, with Khmer mentioned in the submission and ABA (Cambodia) payment offered."
     }
-  ]
+  ],
+  "media": {
+    "logo": {
+      "src": "/images/directory/mandarin-speak-nest/logo.webp",
+      "alt": "Mandarin SpeakNest logo"
+    }
+  }
 }
