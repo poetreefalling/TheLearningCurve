@@ -62,3 +62,18 @@ answered so far".
 From the slot of 6 November 2026, a production build fails if a library, guide or trends
 article has no `readerCheck`, the same way it fails on an unresolved editor flag. Articles
 published before then are exempt; all of them on `main` have one already.
+
+## The "Which jump?" self-check (/jump/)
+
+The online version of the self-check in the Make the Jump resource lives at `/jump/` (wording in
+`src/data/jump.ts`; keep it in step with the print version). Readers tick statements and see their
+pathway; the result links to that pathway's free resource with `?from=jump-1`, `-2` or `-3`, so
+visits show up in analytics too. A QR code for the print version is in `public/images/jump/`
+(`jump-qr.png` and `jump-qr.svg`).
+
+Each result is counted anonymously in the same D1 database (`CHECKS_DB`), one per browser, in a
+`jump_results` table created on first use (`functions/api/jump.ts`). A reader who retakes the
+check and lands elsewhere replaces their earlier result. To see the split, open
+`https://thelearningcurve.net/api/jump`, or run this in the D1 console:
+`SELECT pathway, COUNT(*) FROM jump_results GROUP BY pathway;`
+Like poll results, these counts aren't research: never quote them as a statistic.
