@@ -1,0 +1,25 @@
+{
+  "title": "Your eyes can change what you hear",
+  "series": "Brain Glitch",
+  "published": "2027-01-02T12:00:00+11:00",
+  "teaser": "Hear 'ba', see a mouth say 'ga', and many people hear 'da'. In a 2015 study it ranged from 0% to 100% depending on the person.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Ba plus ga equals da? Your eyes can change what you hear."
+    }
+  ],
+  "body": [
+    "Your ears hear \"ba\". Your eyes see a mouth saying \"ga\". Many people hear \"da\". This is the McGurk effect.",
+    "In the original 1976 study, 98% of adults reported hearing \"da\". But when Debshila Basu Mallick, John Magnotti and Michael Beauchamp tested 165 students on 12 clips, it ranged from 0% to 100% depending on the person, with an average of about 37%. Some people almost always hear it, some almost never, and people retested a year later scored about the same.",
+    "The reel is silent on purpose, with our own drawn mouth. Search \"McGurk effect\" for a video, watch it with the sound on, then close your eyes. Send this to someone who swears they hear everything right.",
+    "#brainglitch #mcgurkeffect #perception #psychology #howwelearn"
+  ],
+  "forDesigners": "What learners see changes what they hear. In video, keep the speaker's face and the audio in sync, and caption anything hard to hear.",
+  "sources": [
+    {
+      "label": "Basu Mallick, D., Magnotti, J.F. & Beauchamp, M.S. (2015). Variability and stability in the McGurk effect: contributions of participants, stimuli, time, and response type. Psychonomic Bulletin & Review, Experiment 1 (describing McGurk & MacDonald, 1976).",
+      "url": "https://doi.org/10.3758/s13423-015-0817-4"
+    }
+  ],
+  "related": []
+}

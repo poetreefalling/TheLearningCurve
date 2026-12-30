@@ -1,0 +1,26 @@
+{
+  "title": "Would you hear your name in a conversation you're ignoring?",
+  "series": "Brain Glitch",
+  "published": "2026-12-29T12:00:00+11:00",
+  "teaser": "65% of people with lower working memory capacity heard their name in the ear they were told to ignore. Only 20% with higher capacity did.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Your name. Would you hear it in a conversation you're ignoring?"
+    }
+  ],
+  "body": [
+    "Someone across the room says your name, and somehow you hear it. Or do you?",
+    "Andrew Conway, Nelson Cowan and Michael Bunting had 40 students repeat out loud the words played into one ear, while ignoring the other ear. Hidden in the ignored ear: each student's own first name.",
+    "65% of students with lower working memory capacity reported hearing their name. Only 20% of those with higher capacity did. Earlier studies had found about a third of people heard it.",
+    "The authors' reading: \"The critical factor seems to be the ability to block information from the irrelevant message.\" So missing your name can mean you were focusing well. Send this to someone who never hears you calling.",
+    "#brainglitch #attention #workingmemory #psychology #howwelearn"
+  ],
+  "forDesigners": "Learners differ in how well they block out distractions. Cut the competing audio and on-screen chatter, especially for anything they must follow closely.",
+  "sources": [
+    {
+      "label": "Conway, A.R.A., Cowan, N. & Bunting, M.F. (2001). The cocktail party phenomenon revisited: The importance of working memory capacity. Psychonomic Bulletin & Review, 8(2), 331–335, pp. 331–334.",
+      "url": "https://doi.org/10.3758/BF03196169"
+    }
+  ],
+  "related": []
+}

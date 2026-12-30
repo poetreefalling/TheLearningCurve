@@ -1,0 +1,46 @@
+{
+  "title": "Recall beat the concept map. Students predicted the opposite",
+  "series": "Memory Lab",
+  "published": "2026-12-31T12:00:00+11:00",
+  "teaser": "A week later, students who practised recall scored 67% against 45% for concept mapping, about a 50% improvement. Most expected re-reading to win.",
+  "slides": [
+    {
+      "alt": "Memory Lab No. 06 cover: Recall beat the concept map. 80 students learned from a science text in one of four ways. A week later, practising recall won clearly."
+    },
+    {
+      "alt": "The setup: four ways to study the same text. 1, study it once. 2, study it again and again. 3, draw a concept map of the ideas and how they connect. 4, practise recall: close the text and write down what you remember. Karpicke and Blunt (2011), Experiment 1."
+    },
+    {
+      "alt": "One week later: recall 67%, concept map 45%, shown as two bars. The authors call it about a 50% improvement in long-term retention scores. Mean proportion correct on the final test."
+    },
+    {
+      "alt": "The twist, quoted from the paper: Students predicted that repeated studying would produce the best long-term retention. The way that felt best wasn't the way that worked best."
+    },
+    {
+      "alt": "Even on its home ground: recall still won when the final test was drawing a concept map. In a second experiment, students who had practised recall drew better concept maps on the final test than students who had practised concept mapping."
+    },
+    {
+      "alt": "Try it tonight, our suggestion: close the book, write what you remember, then check. Maps aren't useless, but pulling the ideas back out of your own head is what made them stick in this study."
+    },
+    {
+      "alt": "For teachers and designers: swap one note-making or mapping task for a closed-book recall write, then let learners check it against the text. Send this to someone colouring in a mind map tonight."
+    }
+  ],
+  "body": [
+    "Concept maps look like deep learning. In this study, recall did more.",
+    "Jeffrey Karpicke and Janell Blunt had 80 students learn from a science text in one of four ways: study it once, study it repeatedly, draw a concept map, or practise recall by closing the text and writing what they remembered. A week later, recall scored 67% on the final test and concept mapping 45%, which the authors call \"about a 50% improvement in long-term retention scores\".",
+    "The twist: \"Students predicted that repeated studying would produce the best long-term retention.\" And in a second experiment, recall still won when the final test was drawing a concept map.",
+    "Our suggestion: close the book, write what you remember, then check. Send this to someone colouring in a mind map tonight.",
+    "#memorylab #retrievalpractice #studytips #howwelearn #teaching"
+  ],
+  "forDesigners": "Swap one note-making or mapping task for a closed-book recall write. Then let learners check it against the text.",
+  "sources": [
+    {
+      "label": "Karpicke, J.D. & Blunt, J.R. (2011). Retrieval practice produces more learning than elaborative studying with concept mapping. Science, 331(6018), 772–775, Experiments 1 and 2.",
+      "url": "https://doi.org/10.1126/science.1199327"
+    }
+  ],
+  "related": [
+    "/library/retrieval-practice/"
+  ]
+}

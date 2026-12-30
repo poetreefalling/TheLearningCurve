@@ -1,0 +1,29 @@
+{
+  "title": "\"Laptop notes make you learn less\" didn't replicate",
+  "series": "Brain Glitch",
+  "published": "2026-12-31T12:00:00+11:00",
+  "teaser": "A 2021 replication with 145 students found only small, non-significant differences in quiz scores between laptop and handwritten notes.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. Not so fast. 'Laptop notes make you learn less' didn't replicate."
+    }
+  ],
+  "body": [
+    "\"Take notes by hand, laptops make you learn less.\" You've probably heard it. It comes from a 2014 study of 67 Princeton students, where typed notes copied the lecture more word for word.",
+    "In 2021 Heather Urry and colleagues repeated that study with 145 Tufts students: a recorded lecture, notes by pen or laptop, then a quiz. Their result: \"We found only small, statistically nonsignificant differences in quiz performance as a function of note-taking medium.\" A mini meta-analysis of eight studies found no significant difference either.",
+    "One limit: the quiz came straight after the lecture, so reviewing notes later wasn't tested. Send this to the friend who confiscates laptops.",
+    "#brainglitch #notetaking #studytips #replication #howwelearn"
+  ],
+  "forDesigners": "Don't ban a note-taking tool on the strength of one study. What learners do with their notes afterwards matters more than the pen or the keyboard.",
+  "sources": [
+    {
+      "label": "Association for Psychological Science (2021). Don't ditch the laptop just yet: Replication finds no immediate advantage to writing notes by hand (news release on Urry et al., 2021).",
+      "url": "https://www.psychologicalscience.org/news/releases/no-benefit-handwriting-notes.html"
+    },
+    {
+      "label": "Urry, H.L. et al. (2021). Direct replication of Mueller & Oppenheimer (2014), Study 1. Psychological Science, 32(3), 326–339.",
+      "url": "https://doi.org/10.1177/0956797620965541"
+    }
+  ],
+  "related": []
+}

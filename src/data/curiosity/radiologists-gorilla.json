@@ -1,0 +1,26 @@
+{
+  "title": "83% of radiologists missed a gorilla in a lung scan",
+  "series": "Brain Glitch",
+  "published": "2027-01-03T12:00:00+11:00",
+  "teaser": "A gorilla 48 times the size of an average nodule was put in a lung scan. 20 of 24 radiologists didn't report it, and 12 of them looked right at it.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Glitch. 83% of radiologists missed the gorilla in the scan."
+    }
+  ],
+  "body": [
+    "83% of radiologists missed the gorilla.",
+    "Trafton Drew, Melissa Võ and Jeremy Wolfe asked 24 radiologists to search lung scans for small nodules. In one scan they inserted a gorilla over 48 times the size of an average nodule. 20 of the 24 didn't report it.",
+    "Eye tracking showed 12 of those 20 looked directly at where the gorilla was. Looking isn't seeing. None of 24 people with no scan training reported it either.",
+    "Experts see what they're searching for. The scan in the reel is our drawing, not the study's. Last week, the gorilla in the game; this week, the gorilla in the scan. Send this to someone who reads scans for a living.",
+    "#brainglitch #inattentionalblindness #attention #psychology #expertise"
+  ],
+  "forDesigners": "A tight search goal narrows what learners notice. If something unexpected matters, tell them to look for it, or build a second pass with a wider brief.",
+  "sources": [
+    {
+      "label": "Drew, T., Võ, M.L.-H. & Wolfe, J.M. (2013). The invisible gorilla strikes again: Sustained inattentional blindness in expert observers. Psychological Science, 24(9), Experiments 1 and 2.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3964612/"
+    }
+  ],
+  "related": []
+}
