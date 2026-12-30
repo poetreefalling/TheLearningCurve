@@ -1,0 +1,23 @@
+{
+  "title": "Across 40 instructional design master's programs, only 7 of 249 core courses covered needs assessment",
+  "subtitle": "Required (core) courses by domain, 40 US master's programs at 34 universities, coded from published program pages",
+  "type": "bar",
+  "unit": "core courses",
+  "highlight": "Needs assessment",
+  "series": [
+    { "label": "Foundations of ID, design and development", "value": 72 },
+    { "label": "Research and evaluation", "value": 67 },
+    { "label": "Technology", "value": 51 },
+    { "label": "Teaching and learning", "value": 30 },
+    { "label": "Management and performance", "value": 22 },
+    { "label": "Needs assessment", "value": 7 }
+  ],
+  "yMax": 80,
+  "source": {
+    "authors": "Guerra-López, I., & Joshi, R.",
+    "year": 2021,
+    "doi": "10.51869/102/igl",
+    "url": "https://edtechbooks.s3.us-west-2.amazonaws.com/pdfs/261/4055.pdf",
+    "figureOrTable": "Table 2, pp. 70–71"
+  }
+}
