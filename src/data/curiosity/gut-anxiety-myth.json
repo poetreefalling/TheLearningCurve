@@ -1,0 +1,33 @@
+{
+  "title": "\"Scientists found the gut bacteria behind anxiety\": myth or fact?",
+  "series": "Myth or Fact?",
+  "published": "2027-01-16T12:00:00+11:00",
+  "teaser": "The striking gut-anxiety results come from mice and rats. When the probiotic that calmed mice was tested on people, it did no better than a placebo.",
+  "slides": [
+    {"alt": "Cover over a blurred photo of brain CT scans: Myth or Fact? No. 08. 'Scientists found the gut bacteria behind anxiety.' A viral post says it's been found, and there's a food swap that fixes it. Myth or fact? Make your call, then swipe."},
+    {"alt": "The claim: it started with mice. Caltech researchers gave mice gut bacteria engineered to make a molecule called 4EP. As 4EPS, it was linked to fewer mature brain cells of the kind that wrap nerves in myelin. Those mice acted more anxious. A drug that helps the cells mature prevented it. Needham et al., 2022, Nature."},
+    {"alt": "The calm one: a probiotic calmed mice too. Mice fed Lactobacillus rhamnosus JB-1 behaved less anxiously in some tests and made less stress hormone. In mice whose vagus nerve had been cut, key effects disappeared. Bravo et al., 2011, PNAS."},
+    {"alt": "Then, in people: the same probiotic, tested on people. 29 healthy men; 8 weeks of JB-1 or a placebo, then swapped. 'L. rhamnosus was not superior to placebo in modifying stress-related measures.' Kelly et al., 2017, Brain, Behavior, and Immunity."},
+    {"alt": "The human link: '34 depressed people' was really 3. Irish researchers recruited 34 people with depression. The rats received pooled gut bacteria from the 3 most severely depressed men, against 3 healthy controls. Those rats showed less interest in sugar water and more anxiety-like behaviour. Kelly et al., 2016, Journal of Psychiatric Research."},
+    {"alt": "The food swap: the line the viral post left out. 32%: drop in perceived stress on a diet rich in fibre and fermented foods. 17%: drop on the control diet. 45 healthy adults, 4 weeks. Stress fell in both groups, and the difference between the groups wasn't statistically significant. Berding et al., 2023, Molecular Psychiatry."},
+    {"alt": "The verdict: Oversold. Your gut really does talk to your brain: 80 to 90% of the vagus nerve's fibres carry signals up from the gut. But nobody has found 'the' anxiety bacteria in people. Anxiety that runs your days is worth a conversation with your doctor. Breit et al., 2018, Frontiers in Psychiatry."},
+    {"alt": "For teachers and designers: when a headline says 'found', ask three things: in mice or people? How many? Compared with what? Send this to the friend who forwards every gut-health post."}
+  ],
+  "body": [
+    "\"Scientists found the gut bacteria behind anxiety.\" A viral post says so, and promises a food swap that fixes it.",
+    "The striking results are real, and they're in animals. Mice given gut bacteria engineered to make a molecule called 4EP had fewer mature myelin-making brain cells and acted more anxious (Needham et al., 2022). Mice fed the probiotic Lactobacillus rhamnosus JB-1 behaved less anxiously, and key effects disappeared when the vagus nerve was cut (Bravo et al., 2011). Rats given gut bacteria pooled from 3 severely depressed men showed more anxiety-like behaviour (Kelly et al., 2016).",
+    "Then JB-1 was tested on 29 healthy men for 8 weeks. It \"was not superior to placebo in modifying stress-related measures\" (Kelly et al., 2017). And in the food-swap study, 45 healthy adults' perceived stress fell 32% on a diet rich in fibre and fermented foods and 17% on the control diet, but the difference between the groups wasn't statistically significant (Berding et al., 2023).",
+    "Verdict: oversold. The gut does talk to the brain, and the research is worth watching. Anxiety that runs your days is worth a conversation with your doctor. Send this to the friend who forwards every gut-health post."
+  ],
+  "forDesigners": "When a headline says \"found\", ask three things: in mice or people? How many? Compared with what?",
+  "sources": [
+    {"label": "Needham, B.D. et al. (2022). A gut-derived metabolite alters brain activity and anxiety behaviour in mice. Nature, 602, 647–653.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9170029"},
+    {"label": "Bravo, J.A. et al. (2011). Ingestion of Lactobacillus strain regulates emotional behavior and central GABA receptor expression in a mouse via the vagus nerve. PNAS, 108(38), 16050–16055.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3179073"},
+    {"label": "Kelly, J.R. et al. (2017). Lost in translation? The potential psychobiotic Lactobacillus rhamnosus (JB-1) fails to modulate stress or cognitive performance in healthy male subjects. Brain, Behavior, and Immunity, 61, 50–59.", "url": "https://cora.ucc.ie/bitstream/handle/10468/3316/1864.pdf?sequence=1"},
+    {"label": "Kelly, J.R. et al. (2016). Transferring the blues: Depression-associated gut microbiota induces neurobehavioural changes in the rat. Journal of Psychiatric Research, 82, 109–118.", "url": "https://core.ac.uk/download/518718001.pdf"},
+    {"label": "Berding, K. et al. (2023). Feed your microbes to deal with stress: a psychobiotic diet impacts microbial stability and perceived stress in a healthy adult population. Molecular Psychiatry, 28, 601–610.", "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9908549"},
+    {"label": "Breit, S. et al. (2018). Vagus nerve as modulator of the brain–gut axis in psychiatric and inflammatory disorders. Frontiers in Psychiatry, 9, 44.", "url": "https://www.frontiersin.org/articles/10.3389/fpsyt.2018.00044/full"},
+    {"label": "Cover photo: cottonbro studio, Pexels.", "url": "https://www.pexels.com/photo/5723875/"}
+  ],
+  "related": []
+}
