@@ -1,0 +1,26 @@
+{
+  "title": "Ask \"does this describe me?\" and you'll remember it better",
+  "series": "Memory Lab",
+  "published": "2027-01-01T12:00:00+11:00",
+  "teaser": "Across 129 studies, relating words to yourself beat thinking about their meaning and beat thinking about another person.",
+  "slides": [
+    {
+      "alt": "Reel cover: Memory Lab. 'Does this describe me?' Ask that, and you'll remember it better."
+    }
+  ],
+  "body": [
+    "\"Does this word describe you?\" Ask that while you learn something, and you're more likely to remember it.",
+    "It's called the self-reference effect. In the classic version, people see words and answer a question about each: how it looks, how it sounds, what it means, or whether it describes them. Words judged against yourself are remembered best.",
+    "Cynthia Symons and Blair Johnson pooled 129 studies. Self-reference beat thinking about meaning and beat thinking about another person, with an overall effect of d = 0.50, about half a standard deviation. Their explanation: \"the self is a well-developed and often-used construct.\"",
+    "Our tip: as you study, ask \"when have I seen this in my own life?\" Send this to someone studying for an exam.",
+    "#memorylab #memory #studytips #howwelearn #psychology"
+  ],
+  "forDesigners": "Add one prompt that asks learners to connect the idea to their own work or life. It costs a minute and gives the memory something to hook onto.",
+  "sources": [
+    {
+      "label": "Symons, C.S. & Johnson, B.T. (1997). The self-reference effect in memory: A meta-analysis. Psychological Bulletin, 121(3), 371–394, abstract, pp. 372, 377, Table 1.",
+      "url": "https://core.ac.uk/download/194456453.pdf"
+    }
+  ],
+  "related": []
+}

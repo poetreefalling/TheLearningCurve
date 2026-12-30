@@ -1,0 +1,26 @@
+{
+  "title": "Same shape? Your brain turns it to find out",
+  "series": "Brain Fact",
+  "published": "2026-12-28T12:00:00+11:00",
+  "teaser": "The further a shape was turned, the longer people took to say it matched: about 1 second at 0 degrees, 4 to 6 seconds at 180.",
+  "slides": [
+    {
+      "alt": "Reel cover: Brain Fact. 4 to 6 seconds to match a shape turned halfway round. Your brain turns it to find out."
+    }
+  ],
+  "body": [
+    "Same shape, or not? Your brain answers by turning one of them.",
+    "In 1971 Roger Shepard and Jacqueline Metzler showed eight adults 1,600 pairs of drawings of block shapes. Each time: the same object turned, or a different one? Individual people's average times for matching pairs were about 1 second when the shapes weren't turned at all, and 4 to 6 seconds when one was turned 180 degrees.",
+    "In their words, reaction time was \"a strikingly linear function of the angular difference\": as if the brain turns the shape at a steady speed.",
+    "The shapes in the reel are our own drawings. Send this to someone who turns the sofa in their head before moving it.",
+    "#brainfact #mentalrotation #howwelearn #psychology #spatialthinking"
+  ],
+  "forDesigners": "Rotating a diagram in your head takes real time. When learners must match two views, show them at the same angle first, then turn one.",
+  "sources": [
+    {
+      "label": "Shepard, R.N. & Metzler, J. (1971). Mental rotation of three-dimensional objects. Science, 171(3972), 701–703, pp. 702–703.",
+      "url": "https://web.eecs.umich.edu/~weimerw/2009-150/ps/ps3/mental-rotation.pdf"
+    }
+  ],
+  "related": []
+}

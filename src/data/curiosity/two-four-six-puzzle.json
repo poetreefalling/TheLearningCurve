@@ -1,0 +1,41 @@
+{
+  "title": "2, 4, 6 fits my rule. Can you find the rule?",
+  "series": "Can You Solve It?",
+  "published": "2026-12-28T12:00:00+11:00",
+  "teaser": "Test any three numbers and find the rule. In the 1960 study, only 6 of 29 students named it on their first try.",
+  "slides": [
+    {
+      "alt": "Puzzle: Can You Solve It? No. 06. I have a rule. These three numbers fit it: 2, 4, 6. Test any three numbers you like and I'll say yes or no, then name the rule. What would you test first? Comment your three numbers before you swipe."
+    },
+    {
+      "alt": "The answer: any three numbers that go up. 1, 2, 3 fits, and so does 5, 17, 400. If you guessed 'goes up in twos', every triple like 8, 10, 12 says yes and you never find out you're wrong. The rule in Wason (1960): three numbers in increasing order of magnitude, page 131."
+    },
+    {
+      "alt": "How did people do? 6 out of 29 students named the right rule on their first try, shown as 29 dots with 6 highlighted. 13 announced one wrong rule first and 9 announced two or more. Wason (1960), abstract, page 129."
+    },
+    {
+      "alt": "The trap, our example: testing only the triples you expect to pass. 8, 10, 12: yes. 20, 22, 24: yes. 100, 102, 104: yes. Three yeses and the guess 'goes up in twos' feels proven. A triple like 6, 4, 2 or 1, 2, 3 is the one that could prove it wrong."
+    },
+    {
+      "alt": "Why your brain slipped: go looking for a no. Wason set the task up so that checking only for evidence that agrees with you was likely to lead you to a wrong rule, because lots of wrong rules fit 2, 4, 6 too. The students who announced two or more wrong rules seemed unable or unwilling to test their guesses."
+    },
+    {
+      "alt": "For teachers and designers: before learners test an idea, ask them what result would prove it wrong. Then have them test that first. Send this to the friend who's always sure they're right."
+    }
+  ],
+  "body": [
+    "I have a rule, and 2, 4, 6 fits it. You can test any three numbers and I'll tell you whether they fit. What's the rule?",
+    "The answer: any three numbers that go up. If you guessed \"goes up in twos\" and tested 8, 10, 12, then 20, 22, 24, every answer was yes and you never found out you were wrong.",
+    "Peter Wason gave this task to 29 psychology students in 1960. Six named the right rule on their first try. Thirteen announced one wrong rule first, and nine announced two or more. He built it so that only looking for evidence that agrees with you would lead you astray.",
+    "The fix is to test the triple that could prove you wrong. Send this to the friend who's always sure they're right.",
+    "#puzzle #confirmationbias #howwelearn #psychology #criticalthinking"
+  ],
+  "forDesigners": "Before learners test an idea, ask them what result would prove it wrong. Then have them test that first.",
+  "sources": [
+    {
+      "label": "Wason, P.C. (1960). On the failure to eliminate hypotheses in a conceptual task. Quarterly Journal of Experimental Psychology, 12(3), 129–140, abstract (p. 129) and method (p. 131).",
+      "url": "https://doi.org/10.1080/17470216008416717"
+    }
+  ],
+  "related": []
+}

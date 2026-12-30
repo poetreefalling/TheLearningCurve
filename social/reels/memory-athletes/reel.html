@@ -1,0 +1,85 @@
+<!doctype html><html><head><meta charset="utf-8"><style><!--FONTS-->*{box-sizing:border-box} body{margin:0;width:1080px;height:1920px;overflow:hidden;font-family:Newsreader,serif}
+.sc{position:absolute;inset:0;padding:240px 150px 0 96px;display:flex;flex-direction:column;opacity:0}
+.disp{font-family:Fraunces,serif;font-weight:800;letter-spacing:-.025em;font-variation-settings:'opsz' 144;line-height:1}
+.lab{font-family:'Inter Tight',sans-serif;font-weight:800;letter-spacing:.12em;font-size:30px}
+.ui{font-family:Inter,sans-serif}
+.num{font-family:Fraunces,serif;font-weight:900;letter-spacing:-.05em;line-height:.85;font-variation-settings:'opsz' 144;color:#f6c847}
+.src{position:absolute;left:96px;bottom:400px;font-family:Inter,sans-serif;font-size:28px;color:#6a6660;line-height:1.4;right:150px}
+.grid{background:#f7f4ee;background-image:linear-gradient(#e3ded4 2px,transparent 2px),linear-gradient(90deg,#e3ded4 2px,transparent 2px);background-size:90px 90px}
+mark{background:linear-gradient(#f6c847,#f6c847) no-repeat 0 60%/0% 92%;color:inherit;padding:0 .06em}
+.mid{justify-content:center;padding-bottom:300px}
+.ink{background:#16181d;color:#f7f4ee}
+.ink .src{color:#a39f98}
+.mari{background:#f6c847;color:#16181d}
+.q{font-family:Newsreader,serif;font-style:italic;font-size:64px;line-height:1.25}
+.card{background:#fff;border:3px solid #16181d;border-radius:18px}
+.small{font-family:Inter,sans-serif;font-size:30px;line-height:1.35}
+.dot{display:inline-block;border-radius:50%;background:#b9b3a8}
+</style></head><body>
+<div id="s1" class="sc ink mid">
+ <div class="lab" style="color:#f6c847;margin-bottom:40px" data-at="0" data-dist="30">MEMORY LAB</div>
+ <div class="num" data-at="0.1" style="font-size:300px">70.8</div>
+ <div class="disp" data-at="0.8" style="font-size:84px;margin-top:30px;line-height:1.05">words out of 72, recalled after 20 minutes.</div>
+ <div class="ui" data-at="1.6" style="font-size:38px;margin-top:40px;color:#a39f98">Average for memory athletes from the world&rsquo;s top 50.</div>
+</div>
+<div id="s2" class="sc grid mid">
+ <div class="lab" style="color:#c0391b" data-at="0" data-dist="30">PEOPLE MATCHED TO THEM</div>
+ <div class="num" data-at="0.15" style="font-size:300px;color:#2e5aa8">39.9</div>
+ <div class="ui" data-at="0.9" style="font-size:40px;margin-top:40px;line-height:1.35">Same 72 words, same 20 minutes, ordinary memories.</div>
+ <div class="src" data-at="1.2" data-dist="20">Dresler et al. (2017), <i>Neuron</i> 93(5). 17 athletes did this word test.</div>
+</div>
+<div id="s3" class="sc ink">
+ <div class="lab" style="color:#f6c847" data-at="0" data-dist="30">BORN OR TRAINED?</div>
+ <div class="disp" data-at="0.15" style="font-size:90px;margin-top:30px;line-height:1.05">51 beginners were split into three groups.</div>
+ <div class="ui" data-at="0.9" style="font-size:40px;margin-top:50px;line-height:1.45">1. Memory-palace training<br>2. Working-memory training<br>3. No training</div>
+ <div class="ui" data-at="1.9" style="font-size:40px;margin-top:40px;color:#f6c847;font-weight:600">30 minutes a day, 40 days.</div>
+</div>
+<div id="s4" class="sc grid">
+ <div class="lab" style="color:#c0391b" data-at="0" data-dist="30">THE MEMORY PALACE</div>
+ <div class="disp" data-at="0.15" style="font-size:72px;margin-top:30px;line-height:1.05">Picture each thing at a stop on a route you know.</div>
+ <svg id="route" width="840" height="560" viewBox="0 0 840 560" style="margin-top:40px">
+  <path id="rp" d="M60 480 C 200 480, 200 330, 330 330 S 520 160, 620 220 S 780 120, 780 60" fill="none" stroke="#16181d" stroke-width="6" stroke-dasharray="1400" stroke-dashoffset="1400" stroke-linecap="round"/>
+  <g class="stop" data-pop="0.6"><circle cx="60" cy="480" r="34" fill="#f6c847" stroke="#16181d" stroke-width="4"/><text x="105" y="530" font-family="Inter" font-size="30">front door</text></g>
+  <g class="stop" data-pop="1.2"><circle cx="330" cy="330" r="34" fill="#f6c847" stroke="#16181d" stroke-width="4"/><text x="290" y="400" font-family="Inter" font-size="30">hallway</text></g>
+  <g class="stop" data-pop="1.8"><circle cx="620" cy="220" r="34" fill="#f6c847" stroke="#16181d" stroke-width="4"/><text x="560" y="290" font-family="Inter" font-size="30">kitchen bench</text></g>
+  <g class="stop" data-pop="2.4"><circle cx="780" cy="60" r="34" fill="#f6c847" stroke="#16181d" stroke-width="4"/><text x="560" y="70" font-family="Inter" font-size="30">couch</text></g>
+ </svg>
+ <div class="ui" data-at="3.0" style="font-size:38px;line-height:1.35">The memory-palace group improved more than both other groups. Four months later, it had lasted.</div>
+ <div class="src" data-at="3.0" data-dist="20" style="bottom:390px">Dresler et al. (2017). Route drawing: ours.</div>
+</div>
+<div id="s5" class="sc mid mari">
+ <div class="disp" data-at="0" style="font-size:120px;line-height:.98">A memory like that can be trained.</div>
+ <div class="ui" data-at="0.9" style="font-size:46px;font-weight:600;margin-top:70px;line-height:1.3">Send this to someone who forgets<br>the shopping list.</div>
+ <div class="wmk" data-at="1.8" style="position:absolute;left:96px;bottom:400px;display:flex;align-items:flex-end;gap:8px;font-family:Fraunces,serif;font-weight:900;font-size:56px;letter-spacing:-.02em;font-variation-settings:'opsz' 144;padding-top:22px">
+  <span style="position:absolute;left:34px;top:0;font-family:'Inter Tight',sans-serif;font-weight:700;font-size:15px;letter-spacing:.41em;font-variation-settings:normal">THE</span>
+  <span>Learning</span><svg width="52" height="39" viewBox="0 0 46 34" style="margin-bottom:4px"><path d="M3 31 C 12 31, 14 6, 43 4" fill="none" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/></svg><span>Curve</span>
+ </div>
+
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const p=(t,s,d)=>cl((t-s)/d);
+const out=x=>1-Math.pow(1-x,3); const io=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const SC=[{"name": "s1", "start": 0.0, "end": 3.4}, {"name": "s2", "start": 3.4, "end": 7.8}, {"name": "s3", "start": 7.8, "end": 13.2}, {"name": "s4", "start": 13.2, "end": 18.8}, {"name": "s5", "start": 18.8, "end": 22.6}];
+// Every element with data-at="<seconds into scene>" rises in; data-mark="<s>" sweeps a highlighter.
+window.renderAt=function(t){
+ let cur=SC.length-1; for(let i=0;i<SC.length;i++){ if(t<SC[i].end){cur=i;break;} }
+ SC.forEach((s,i)=>{ $(s.name).style.opacity = i===cur?1:0; });
+ const s=SC[cur], u=t-s.start, el=$(s.name);
+ el.querySelectorAll('[data-at]').forEach(e=>{ const a=+e.dataset.at, d=+(e.dataset.d||.45), dist=+(e.dataset.dist||50);
+   const k=out(p(u,a,d)); e.style.opacity=k; e.style.transform=`translateY(${(1-k)*dist}px)`; });
+ el.querySelectorAll('[data-mark]').forEach(e=>{ const k=out(p(u,+e.dataset.mark,.5)); e.style.backgroundSize=(k*100)+'% 92%';
+   if(e.dataset.dark) e.style.color = k>0.55?'#16181d':'#f7f4ee'; });
+ el.querySelectorAll('[data-pop]').forEach(e=>{ const k=out(p(u,+e.dataset.pop,.25)); e.style.transform=`scale(${0.4+0.6*k})`; e.style.opacity=k; });
+ el.querySelectorAll('[data-fill]').forEach(e=>{ const k=p(u,+e.dataset.fill,.2); e.style.background = k>0.5? e.dataset.col : '#b9b3a8'; });
+ if(window.custom) window.custom(s.name,u,t);
+};
+</script>
+<script>
+window.custom=function(n,u){
+
+if(n==='s4'){ $('rp').style.strokeDashoffset = 1400*(1-io(p(u,0.5,2.2))); document.querySelectorAll('#s4 .stop').forEach(g=>{g.style.transformOrigin='center';g.style.transformBox='fill-box';}); }
+
+};
+</script></body></html>
