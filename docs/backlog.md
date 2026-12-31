@@ -5,7 +5,7 @@ The ranked queue for the daily routine (one article a day, 10:00–11:00 Sydney)
 
 Volume · SD are Ubersuggest US figures pulled 29 October 2026 (rows 1–40) and 1 November 2026
 (rows 41–101, the November keyword refresh) and 2 December 2026 (rows 106–166, the December
-keyword refresh). "check" means the routine
+keyword refresh) and 1 January 2027 (rows 167–228, the January keyword refresh). "check" means the routine
 looks the keyword up before writing and records the figures in the PR.
 
 ## Rules
@@ -232,6 +232,68 @@ don't use a queue row.
 | 164 | Kajabi vs Mighty Networks | kajabi vs mighty networks | 30 · 25 | comparison | todo |
 | 165 | Kajabi vs Squarespace for Selling Courses | kajabi vs squarespace | 40 · 13 | comparison | todo |
 | 166 | Kajabi Mobile App Review | kajabi mobile app | 70 · 30 | review | todo |
+| 167 | Metacognition: Teaching Learners to Check Their Own Understanding | what is metacognition (secondary: metacognition meaning 18,100 · 24, metacognition examples 1,900 · 30, metacognition skills 140 · 19, cognition vs metacognition 210 · 25) | 9,900 · 23 | library | todo |
+| 168 | Blended Learning Models: Which One Fits Your Course | blended learning model (secondary: flipped and blended learning 320 · 28, blended learning strategy 70 · 25) | 210 · 22 | guide | todo |
+| 169 | US Department of Labor AI Literacy Framework: What It Asks of Training | us dol ai literacy framework (secondary: dol promotes ai literacy 1,600 · 18, department of labor ai literacy framework 110 · 29) | 1,600 · 8 | trends | todo |
+| 170 | Self-Assessment: Getting Learners to Judge Their Own Work | self assessment. Check against /library/humanist-learning-theory/ (covers the Yan et al. 2021 meta-analysis in one section) before writing | 6,600 · 22 | library | todo |
+| 171 | The Best LMS, Judged on Learning | best lms (secondary: lms systems compared 720 · 22, lms platforms 1,900 · 26). Check against row 152 and blocked row 104 before writing | 720 · 19 | comparison | todo |
+| 172 | Norm-Referenced vs Criterion-Referenced Assessment in Courses | norm referenced assessment | 3,600 · 20 | guide | todo |
+| 173 | Forms of Assessment: Choosing the Right One for Each Objective | forms of assessment | 3,600 · 25 | guide | todo |
+| 174 | Teachable Mobile App Review | teachable mobile app | 260 · 22 | review | todo |
+| 175 | Experiential Learning: What Kolb's Cycle Gets Right and Wrong | experiential learning (secondary: kolb and experiential learning 590 · 6, experiential learning activities 140 · 23, experiential learning online 70 · 27) | 9,900 · 24 | library | todo |
+| 176 | Formative vs Summative Assessment: What Each Is For | formative vs summative assessment. Check against /library/formative-assessment/ before writing; re-angle or block as a duplicate | 18,100 · 11 | guide | todo |
+| 177 | Edtech Trends: What the Latest Data Shows | edtech trends | 70 · 18 | trends | todo |
+| 178 | Course Feedback Surveys: Sample Questions That Tell You Something | sample feedback for online course | 2,400 · 12 | guide | todo |
+| 179 | Online Assessment Platforms Compared, Judged on Learning | online assessment platform (secondary: formative assessment platform 22,200 · 26) | 6,600 · 15 | comparison | todo |
+| 180 | Active Learning Strategies: What the Meta-Analyses Show | active learning strategies for teachers | 2,400 · 26 | library | todo |
+| 181 | Teaching an Online Course: What Changes From the Classroom | online course teaching | 3,600 · 19 | guide | todo |
+| 182 | AI Literacy for Educators: The Latest Programs and Frameworks | ai literacy for educators (secondary: ai literacy training for educators 30 · 10) | 50 · 25 | trends | todo |
+| 183 | Thinkific Free Trial: What You Can Test Before Paying | thinkific free trial | 50 · 30 | review | todo |
+| 184 | Problem-Based Learning: Examples and What the Evidence Shows | example problem based learning (secondary: problem based learning vs project based learning 70 · 30) | 260 · 20 | library | todo |
+| 185 | Skills Assessment for Workplace Training | skill assessment | 8,100 · 12 | guide | todo |
+| 186 | SCORM 2004 vs 1.2: Which to Export | scorm 2004 vs 1.2 (secondary: scorm 2004 70 · 28) | 260 · 15 | guide | todo |
+| 187 | LMS for K–12: Platforms Compared | lms for k 12 | 720 · 18 | comparison | todo |
+| 188 | Free LMS Options: What You Give Up | lms learning management system free | 1,000 · 22 | guide | todo |
+| 189 | Mastery Learning: Bloom's Idea and What Replicates | mastery learning definition (secondary: mastery learning is based on the premise that 40 · 19). Check against /library/behaviour-learning-theory/ (covers Kulik et al. 1990 on mastery learning) before writing | 40 · 21 | library | todo |
+| 190 | National AI Literacy Day: What Schools and Employers Did | national ai literacy day | 260 · 24 | trends | todo |
+| 191 | SCORM vs xAPI: What Each Tracks | scorm vs xapi. Check against /guides/elearning-and-lms/ (covers SCORM and xAPI briefly) before writing | 210 · 27 | guide | todo |
+| 192 | Teachable Integrations Reviewed | teachable integrations (secondary: shopify teachable integration 30 · 13, teachable hubspot integration 30 · 24) | 40 · 23 | review | todo |
+| 193 | Instructional Design vs Curriculum Development | instructional design vs curriculum development | 50 · 27 | guide | todo |
+| 194 | Self-Regulated Learning: What Zimmerman's Model Means for Self-Paced Courses | definition of self regulated learning (secondary: self regulating learning strategies 50 · 27) | 50 · 26 | library | todo |
+| 195 | Cost of an LMS: Pricing Models Explained | cost of lms | 480 · 28 | guide | todo |
+| 196 | LMS for Healthcare Training Compared | lms for healthcare | 480 · 22 | comparison | todo |
+| 197 | AI in the LMS: What the Platforms Shipped | ai lms | 390 · 23 | trends | todo |
+| 198 | What Is a SCORM Package? Packaging a Course for Any LMS | scorm packaging | 480 · 26 | guide | todo |
+| 199 | Visual Learning Strategies: What Helps Every Learner | visual learning strategies (secondary: tactile learning strategies 480 · 18, aural learning strategies 210 · 26, vark learning strategies 110 · 26). A myths angle: link /library/learning-styles/ | 390 · 29 | library | todo |
+| 200 | Training Needs Analysis Template, With a Worked Example | template training needs analysis (secondary: training needs analysis samples 50 · 8) | 110 · 9 | guide | todo |
+| 201 | Thinkific as an LMS: What It Does for Learning | thinkific lms | 110 · 27 | review | todo |
+| 202 | The Kirkpatrick Model: The Four Levels and What They Miss | what evaluation is part of the kirkpatrick model (row keyword "kirkpatrick model" is 4,400 · 54 US, too hard for now; kept as secondary) | 40 · 13 | guide | todo |
+| 203 | AI Tutors for Reading: What the New Studies Found | ai tutor for reading | 140 · 28 | trends | todo |
+| 204 | Books on Instructional Design Worth Reading | books on instructional design (secondary: books instructional design 140 · 28) | 110 · 23 | guide | todo |
+| 205 | Gestalt Learning Theory: Insight, Perception and Course Design | gestalt learning theory | 110 · 27 | library | todo |
+| 206 | Learning Analytics Platforms Compared | learning analytics platform | 50 · 21 | comparison | todo |
+| 207 | Corporate Blended Learning: Designing a Programme That Mixes Formats | corporate blended learning (secondary: training blended learning 40 · 18) | 40 · 14 | guide | todo |
+| 208 | AI Literacy Frameworks Compared | ai literacy frameworks (secondary: educause ai literacy framework 40 · 21, unesco ai literacy framework 30 · 30) | 320 · 26 | guide | todo |
+| 209 | Is Teachable Free? What the Free Plan Includes | free teachable (secondary: teachable free 30 · 17) | 40 · 22 | review | todo |
+| 210 | Blended Learning vs Hybrid Learning: The Difference | blended learning vs hybrid learning (secondary: hybrid learning vs blended learning 40 · 19) | 40 · 16 | guide | todo |
+| 211 | Digital Promise AI Literacy Framework: What's New | digital promise ai literacy framework | 110 · 18 | trends | todo |
+| 212 | Instructional Design Specialist: The Role and the Path | instructional design specialist | 70 · 24 | guide | todo |
+| 213 | PowerPoint to SCORM: Converting Slides Into a Course | ppt to scorm converter (secondary: powerpoint to scorm 50 · 20) | 110 · 24 | guide | todo |
+| 214 | SCORM-Compliant LMS Platforms Compared | scorm compliant learning management systems | 260 · 8 | comparison | todo |
+| 215 | Feature Checklist: What an LMS Needs for Learning | feature of lms | 720 · 24 | guide | todo |
+| 216 | Teachable Affiliate Program for Course Creators | teachable affiliate program | 70 · 30 | review | todo |
+| 217 | Metacognition Strategies to Build Into a Course | what are metacognition strategies. Check against the "what is metacognition" row above before writing; fold in as a secondary keyword if it would compete | 320 · 6 | guide | todo |
+| 218 | AI Literacy Training Programs for Employees: What's Launched | ai literacy training programs | 30 · 6 | trends | todo |
+| 219 | Articulate Storyline for Instructional Design | articulate storyline instructional design | 50 · 30 | guide | todo |
+| 220 | Blended Learning Platforms Compared | blended learning platform (secondary: blended learning tools 170 · 30, lms for blended learning 140 · 19) | 110 · 25 | comparison | todo |
+| 221 | Instructional Design Companies: Agency or In-House? | instructional design companies | 90 · 30 | guide | todo |
+| 222 | AI in Higher Education Conferences: What Was Announced | ai in higher education conference | 30 · 25 | trends | todo |
+| 223 | Corporate Learning Strategies That Hold Up | corporate learning strategies | 70 · 24 | guide | todo |
+| 224 | LMS on Premise vs Cloud: What to Choose | lms on premise | 390 · 17 | guide | todo |
+| 225 | LearnWorlds API: What You Can Build | learnworlds api | 50 · 25 | review | todo |
+| 226 | The Best AI Tutors, Judged on Learning | best ai tutor | 170 · 22 | comparison | todo |
+| 227 | AI Literacy Tests: What They Measure | ai literacy test | 50 · 14 | guide | todo |
+| 228 | Thinkific and HubSpot: How the Integration Works | thinkific hubspot integration | 30 · 22 | review | todo |
 
 Row 102 brief (from an idea Jim sent, 4 Nov 2026): a vendor-neutral guide for course designers whose learners have slow, costly or patchy connections. Cover what goes wrong (buffering video, large downloads, dropped live sessions, assessments that need a connection), then the design responses: lightweight pages and media, offline downloads with sync, adaptive or low-resolution video with audio, transcript and slide alternatives, mobile-first layouts, and what to check in a platform (offline apps, PWA support, download options) with `[TO VERIFY]` on every platform claim. Find primary sources on connectivity and mobile learning (for example ITU or GSMA data, and studies of low-bandwidth or offline course delivery). Write it fresh: don't reuse wording from the source article.
 
