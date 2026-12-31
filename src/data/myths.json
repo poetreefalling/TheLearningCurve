@@ -48,5 +48,25 @@
     "related": [
       "cognitive-load-theory"
     ]
+  },
+  {
+    "id": "maslow-pyramid",
+    "claim": "Learners can't learn until their basic needs are met, one level at a time, as Maslow's pyramid shows.",
+    "rating": "Overstated",
+    "summary": "Maslow never drew a pyramid: the first one found appeared in a 1960 business article. In his 1943 paper he wrote that the hierarchy was \"not nearly as rigid\" as he may have implied, and that most needs are partly met at the same time. Studies testing the hierarchy have been disappointing.",
+    "sources": [
+      {
+        "label": "Maslow (1943), A theory of human motivation",
+        "url": "https://psychclassics.yorku.ca/Maslow/motivation"
+      },
+      {
+        "label": "Bridgman, Cummings & Ballard (2019), Who built Maslow's pyramid?",
+        "url": "https://doi.org/10.5465/amle.2017.0351"
+      }
+    ],
+    "article": "humanist-learning-theory",
+    "related": [
+      "self-determination-theory"
+    ]
   }
 ]
