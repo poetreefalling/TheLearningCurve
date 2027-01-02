@@ -1,0 +1,25 @@
+{
+  "title": "Serious games taught more over several sessions (d = 0.54) than in one (d = 0.10)",
+  "subtitle": "Learning advantage of serious games over conventional instruction, by how the game was used and drawn (Cohen's d; each pair differed significantly). Mostly school and university students",
+  "type": "bar",
+  "unit": "effect size on learning (d) against conventional instruction",
+  "highlight": "Multiple sessions",
+  "series": [
+    { "label": "One session", "value": 0.10 },
+    { "label": "Multiple sessions", "value": 0.54 },
+    { "label": "Game on its own", "value": 0.20 },
+    { "label": "Game plus other instruction", "value": 0.41 },
+    { "label": "Played individually", "value": 0.22 },
+    { "label": "Played in groups", "value": 0.66 },
+    { "label": "Photorealistic visuals", "value": 0.14 },
+    { "label": "Schematic visuals", "value": 0.46 }
+  ],
+  "yMax": 0.8,
+  "source": {
+    "authors": "Wouters, P., van Nimwegen, C., van Oostendorp, H., & van der Spek, E. D.",
+    "year": 2013,
+    "doi": "10.1037/a0031311",
+    "url": "https://ocw.metu.edu.tr/mod/resource/view.php?id=5403",
+    "figureOrTable": "Table 4, learning column (moderator analyses)"
+  }
+}
