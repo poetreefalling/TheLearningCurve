@@ -1,0 +1,19 @@
+{
+  "title": "Self-assessment with explicit feedback on performance had three times the effect of self-assessment with implicit feedback only (g = 0.66 against 0.21)",
+  "subtitle": "Mean effect of self-assessment interventions on academic performance, by whether students got explicit feedback on their performance or only implicit feedback. Meta-analysis of 26 higher-education studies (98 effect sizes); k is the number of effect sizes in each group.",
+  "type": "bar",
+  "unit": "Effect size on academic performance (Hedges' g)",
+  "highlight": "With explicit feedback (k = 40)",
+  "series": [
+    { "label": "With explicit feedback (k = 40)", "value": 0.664 },
+    { "label": "Implicit feedback only (k = 58)", "value": 0.213 }
+  ],
+  "yMax": 1,
+  "source": {
+    "authors": "Yan, Z., Wang, X., Boud, D., & Lao, H.",
+    "year": 2021,
+    "doi": "10.1080/02602938.2021.2012644",
+    "url": "https://peda.net/id/24c363a28b0:file/download/e613b58b380b3675ee3c905706d68fd04196f9cb/2021-yan-et-sa-effect-on-academic-performance-author-pre-print-copy.pdf",
+    "figureOrTable": "Table 1"
+  }
+}
