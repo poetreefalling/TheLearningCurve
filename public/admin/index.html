@@ -41,6 +41,12 @@
   p { margin: 0 0 12px; }
   .muted { color: var(--muted); }
   .small { font-size: 14px; }
+  .sub-bulk { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 14px 0; padding: 10px 16px; border: 1px solid var(--rule); border-radius: 12px; background: var(--surface); }
+  .sub-acts { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+  .sub-bulk .danger { color: var(--bad); border-color: var(--bad); }
+  .sub-bulk label, .sub-pick { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; font-size: 14px; font-weight: 600; cursor: pointer; }
+  .sub-pick { float: right; margin: -8px 0 0 12px; }
+  .sub-bulk input, .sub-pick input { width: 18px; height: 18px; margin: 0; }
   a { color: var(--accent); }
   button, .btn {
     font: 600 15px var(--sans); border-radius: 8px; padding: 10px 16px; cursor: pointer;
@@ -674,7 +680,17 @@ window.addEventListener('beforeunload', (ev) => { if (changeDirty()) { ev.preven
 // Platform submissions from /submit, stored in D1 by functions/api/submit.ts (docs/submissions.md).
 // Set a status and a private note; reply to the vendor by email (the address links straight to it).
 const SUB_LABELS = { new: ['New', 'bad'], reviewing: ['Reviewing', 'warn'], accepted: ['Accepted', 'ok'], declined: ['Declined', ''] };
-let subs = { items: [], filter: 'open' };
+// Tick entries to decline or delete several at once. Neither emails anyone.
+let subs = { items: [], filter: 'open', selected: new Set(), drafts: {} };
+const subOpen = (s) => s.status === 'new' || s.status === 'reviewing';
+// Keep notes that are typed but not saved when the list redraws
+function keepSubNotes() {
+  app.querySelectorAll('[data-id] textarea').forEach((t) => {
+    const s = subs.items.find((x) => x.id === t.closest('[data-id]').dataset.id);
+    if (!s) return;
+    if (t.value === (s.editor_note || '')) delete subs.drafts[s.id]; else subs.drafts[s.id] = t.value;
+  });
+}
 
 async function loadSubmissions() {
   clearTimeout(state.pollTimer);
@@ -683,6 +699,8 @@ async function loadSubmissions() {
   try {
     const data = await api('submissions');
     subs.items = data.items || [];
+    subs.selected.clear();
+    subs.drafts = {};
     renderSubmissions();
   } catch (e) {
     if (e.message === 'signed-out') return;
@@ -691,7 +709,7 @@ async function loadSubmissions() {
 }
 
 function renderSubmissions() {
-  const shown = subs.items.filter((s) => subs.filter === 'all' || (subs.filter === 'open' ? (s.status === 'new' || s.status === 'reviewing') : s.status === subs.filter));
+  const shown = subs.items.filter((s) => subs.filter === 'all' || (subs.filter === 'open' ? subOpen(s) : s.status === subs.filter));
   const count = (k) => subs.items.filter((s) => s.status === k).length;
   const fmt = (t) => new Date(Number(t)).toLocaleString('en-AU', { timeZone: 'Australia/Sydney', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' });
   const filters = [['open', `Open (${count('new') + count('reviewing')})`], ['accepted', `Accepted (${count('accepted')})`], ['declined', `Declined (${count('declined')})`], ['all', `All (${subs.items.length})`]];
@@ -700,11 +718,18 @@ function renderSubmissions() {
     <p class="muted">Platforms put forward at /submit. We promise a reply within 3 working days.</p>
     <div class="choice">${filters.map(([k, l]) => `<button type="button" data-f="${k}" aria-pressed="${subs.filter === k}">${esc(l)}</button>`).join('')}</div>
     ${shown.length ? '' : '<div class="card muted">Nothing here.</div>'}
+    ${shown.length ? `<div class="sub-bulk" role="group" aria-label="Decline or delete several submissions">
+      <label><input type="checkbox" id="sub-all" /> Select all ${shown.length}</label>
+      <span class="small muted" id="sub-count" aria-live="polite"></span>
+      <span class="sub-acts"><button type="button" id="sub-decline" disabled>Decline selected</button>
+      <button type="button" id="sub-delete" class="danger" disabled>Delete selected</button></span>
+    </div>` : ''}
     ${shown.map((s) => {
       const [label, kind] = SUB_LABELS[s.status] || [s.status, ''];
       const age = (Date.now() - Number(s.at)) / 86400000;
       const late = s.status === 'new' && age > 3 ? '<span class="pill bad">Reply overdue</span>' : '';
       return `<div class="card" data-id="${esc(s.id)}">
+        <label class="sub-pick"><input type="checkbox" data-pick="${esc(s.id)}" ${subs.selected.has(s.id) ? 'checked' : ''} aria-label="Select ${esc(s.product)}" /> Select</label>
         <div class="slot">${esc(fmt(s.at))} · ${esc(s.category)}${s.stage ? ' · ' + esc(s.stage) : ''}</div>
         <h3 style="font-family:var(--serif);font-size:20px;margin:4px 0 8px">${esc(s.product)} <span class="muted small">— ${esc(s.organisation)}${s.org_type ? ' (' + esc(s.org_type) + ')' : ''}</span></h3>
         <p><span class="pill ${kind}">${esc(label)}</span>${late}</p>
@@ -717,11 +742,69 @@ function renderSubmissions() {
         ${s.access ? `<p class="small"><strong>Reviewer access:</strong> ${esc(s.access)}</p>` : ''}
         ${s.notes ? `<p class="small"><strong>Anything else:</strong> ${esc(s.notes)}</p>` : ''}
         <label class="small" style="font-weight:600;display:block;margin:12px 0 6px" for="note-${esc(s.id)}">Private note</label>
-        <textarea id="note-${esc(s.id)}" rows="2">${esc(s.editor_note || '')}</textarea>
+        <textarea id="note-${esc(s.id)}" rows="2">${esc(subs.drafts[s.id] ?? (s.editor_note || ''))}</textarea>
         <div class="choice" style="margin-top:10px">${Object.entries(SUB_LABELS).map(([k, [l]]) => `<button type="button" data-status="${k}" aria-pressed="${s.status === k}">${esc(l)}</button>`).join('')}</div>
       </div>`;
     }).join('')}`;
-  app.querySelectorAll('[data-f]').forEach((b) => b.onclick = () => { subs.filter = b.dataset.f; renderSubmissions(); });
+  app.querySelectorAll('[data-f]').forEach((b) => b.onclick = () => { keepSubNotes(); subs.selected.clear(); subs.filter = b.dataset.f; renderSubmissions(); });
+  const picks = [...app.querySelectorAll('[data-pick]')];
+  const el = (id) => document.getElementById(id);
+  const chosenSubs = () => subs.items.filter((s) => subs.selected.has(s.id));
+  const names = (list) => list.map((s) => `${s.product} (${SUB_LABELS[s.status]?.[0] || s.status})`).join('\n');
+  const these = (n) => n === 1 ? 'this submission' : `these ${n} submissions`;
+  const syncPicks = () => {
+    if (!picks.length) return;
+    const n = subs.selected.size;
+    picks.forEach((c) => { c.checked = subs.selected.has(c.dataset.pick); });
+    el('sub-all').checked = n === picks.length;
+    el('sub-all').indeterminate = n > 0 && n < picks.length;
+    el('sub-count').textContent = n ? `${n} selected` : '';
+    el('sub-decline').disabled = !chosenSubs().some(subOpen);
+    el('sub-delete').disabled = !n;
+  };
+  const runBulk = async (work) => {
+    keepSubNotes();
+    el('sub-decline').disabled = el('sub-delete').disabled = true;
+    try {
+      state.notice = await work();
+      subs.selected.clear();
+    } catch (e) {
+      if (e.message === 'signed-out') return;
+      state.notice = { kind: 'bad', text: e.message };
+    }
+    renderSubmissions();
+    scrollTo({ top: 0 });
+  };
+  picks.forEach((c) => c.onchange = () => { subs.selected[c.checked ? 'add' : 'delete'](c.dataset.pick); syncPicks(); });
+  if (picks.length) {
+    el('sub-all').onchange = (e) => { const on = e.target.checked; picks.forEach((c) => subs.selected[on ? 'add' : 'delete'](c.dataset.pick)); syncPicks(); };
+    el('sub-decline').onclick = () => {
+      const list = chosenSubs().filter(subOpen);
+      if (!confirm(`Decline ${these(list.length)}? No one is emailed.\n\n${names(list)}`)) return;
+      runBulk(async () => {
+        const notes = Object.fromEntries(list.filter((s) => s.id in subs.drafts).map((s) => [s.id, subs.drafts[s.id]]));
+        const { declined } = await api('submissions/decline', { method: 'POST', body: { ids: list.map((s) => s.id), notes } });
+        declined.forEach((id) => {
+          const item = subs.items.find((x) => x.id === id);
+          item.status = 'declined';
+          if (id in notes) { item.editor_note = notes[id]; delete subs.drafts[id]; }
+        });
+        const missed = list.length - declined.length;
+        return { kind: missed ? 'warn' : 'ok', text: `Declined ${declined.length}. No one was emailed.${missed ? ` ${missed} had already changed, so reload the tab to see the latest.` : ''}` };
+      });
+    };
+    el('sub-delete').onclick = () => {
+      const list = chosenSubs();
+      if (!confirm(`Delete ${these(list.length)} for good? This can't be undone. No one is emailed.\n\n${names(list)}`)) return;
+      runBulk(async () => {
+        const { deleted } = await api('submissions/delete', { method: 'POST', body: { ids: list.map((s) => s.id) } });
+        subs.items = subs.items.filter((s) => !list.includes(s));
+        list.forEach((s) => delete subs.drafts[s.id]);
+        return { kind: 'ok', text: `Deleted ${deleted.length}. No one was emailed.` };
+      });
+    };
+  }
+  syncPicks();
   app.querySelectorAll('[data-status]').forEach((b) => b.onclick = async () => {
     const card = b.closest('[data-id]');
     const id = card.dataset.id;
@@ -731,11 +814,13 @@ function renderSubmissions() {
       await api('submissions/status', { method: 'POST', body: { id, status: b.dataset.status, note } });
       const item = subs.items.find((x) => x.id === id);
       item.status = b.dataset.status; item.editor_note = note;
+      subs.selected.delete(id);
       state.notice = { kind: 'ok', text: `Saved: ${item.product} is now ${SUB_LABELS[item.status][0].toLowerCase()}.` };
     } catch (e) {
       if (e.message === 'signed-out') return;
       state.notice = { kind: 'bad', text: e.message };
     }
+    keepSubNotes();
     renderSubmissions();
   });
 }

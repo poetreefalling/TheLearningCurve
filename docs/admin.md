@@ -69,7 +69,9 @@ the same token.
 
 Platforms put forward at /submit. Filter by status, open the vendor's site, email them, add a
 private note, and set New, Reviewing, Accepted or Declined. New entries older than 3 days are
-flagged as overdue. Setup and storage: `docs/submissions.md`.
+flagged as overdue. To decline several at once, tick them (or **Select all**) and choose **Decline
+selected**; it asks first, keeps any notes you've typed, and emails no one. **Delete
+selected** removes entries for good (spam, tests). It doesn't touch directory profiles. Setup and storage: `docs/submissions.md`.
 
 ## Sharing tab (review links)
 

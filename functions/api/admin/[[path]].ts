@@ -106,6 +106,8 @@ export const onRequest = async (ctx: Ctx): Promise<Response> => {
     if (route === 'facts/save' && request.method === 'POST') return json(200, await saveFacts(gh, await request.json()));
     if (route === 'submissions' && request.method === 'GET') return json(200, await listSubmissions(env));
     if (route === 'submissions/status' && request.method === 'POST') return json(200, await setSubmission(env, await request.json()));
+    if (route === 'submissions/decline' && request.method === 'POST') return json(200, await declineSubmissions(env, await request.json()));
+    if (route === 'submissions/delete' && request.method === 'POST') return json(200, await deleteSubmissions(env, await request.json()));
     if (route === 'comments' && request.method === 'GET') return json(200, await listComments(env));
     if (route === 'comments/status' && request.method === 'POST') return json(200, await setComment(env, await request.json()));
     if (route === 'shares' && request.method === 'GET') return json(200, await listShares(env, gh));
@@ -153,6 +155,39 @@ async function setSubmission(env: Env, body: { id?: string; status?: string; not
   await db.prepare('UPDATE submissions SET status = ?, editor_note = ? WHERE id = ?')
     .bind(String(body.status), String(body.note ?? '').slice(0, 2000), String(body.id)).run();
   return { ok: true };
+}
+
+function selectedIds(raw: unknown): string[] {
+  const ids = [...new Set((Array.isArray(raw) ? raw : []).map(String))];
+  if (!ids.length) throw new Problem(400, 'Select at least one submission.');
+  if (ids.length > 90) throw new Problem(400, 'That\'s a lot at once. Select 90 or fewer.'); // D1 allows 100 bound values
+  return ids;
+}
+
+// "Delete selected": removes entries for good. Directory profiles are separate files and aren't touched.
+async function deleteSubmissions(env: Env, body: { ids?: unknown }) {
+  const db = subDb(env);
+  const ids = selectedIds(body.ids);
+  const { results } = await db.prepare(`DELETE FROM submissions WHERE id IN (${ids.map(() => '?').join(', ')}) RETURNING id`)
+    .bind(...ids).all<{ id: string }>();
+  return { ok: true, deleted: results.map((r) => r.id) };
+}
+
+// "Decline selected": only entries still New or Reviewing change, so a tab left open can't undo an
+// Accepted one. Notes typed but not yet saved come along in `notes`. Nobody is emailed.
+async function declineSubmissions(env: Env, body: { ids?: unknown; notes?: Record<string, unknown> }) {
+  const db = subDb(env);
+  const ids = selectedIds(body.ids);
+  const { results } = await db.prepare(
+    `UPDATE submissions SET status = 'declined' WHERE status IN ('new', 'reviewing') AND id IN (${ids.map(() => '?').join(', ')}) RETURNING id`,
+  ).bind(...ids).all<{ id: string }>();
+  const declined = results.map((r) => r.id);
+  for (const id of declined) {
+    const note = body.notes?.[id];
+    if (note === undefined) continue;
+    await db.prepare('UPDATE submissions SET editor_note = ? WHERE id = ?').bind(String(note).slice(0, 2000), id).run();
+  }
+  return { ok: true, declined };
 }
 
 // ---------- Listening Post notes (/api/comments/<slug>) ----------
