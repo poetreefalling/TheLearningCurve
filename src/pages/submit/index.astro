@@ -35,6 +35,10 @@ const failed = Astro.url.searchParams.get('error');
   <div class="wrap sub-layout">
     <form class="sub-form" method="post" action="/api/submit" data-submit aria-labelledby="form-h" novalidate>
       <h2 id="form-h">Tell us about your platform</h2>
+      <p class="sub-fit">
+        <strong>Is it a fit?</strong> We only take tools made mainly for building, delivering or assessing learning. General
+        AI, video, design and marketing tools aren't a fit, even when teachers could use them.
+      </p>
       <input type="hidden" name="page" value="/submit/" />
       <div class="nl-hp" aria-hidden="true"><label>Website address <input name="website_confirm" tabindex="-1" autocomplete="off" /></label></div>
 
@@ -90,6 +94,11 @@ const failed = Astro.url.searchParams.get('error');
           <label for="f-learn">How does it help people learn? <span class="sub-opt">Optional</span></label>
           <textarea id="f-learn" name="learning" rows="3" maxlength="1600" placeholder="Practice, feedback, assessment, analytics, credentials…"></textarea>
           <span class="sub-hint">Learning design carries 60% of our score, so this is worth a few lines.</span>
+        </div>
+        <div class="sub-field">
+          <label for="f-used">Who uses it to teach or train?</label>
+          <textarea id="f-used" name="usedBy" rows="3" required maxlength="1000" aria-describedby="f-used-h" placeholder="A school, a training team, a course creator, and what they use it for"></textarea>
+          <span class="sub-hint" id="f-used-h">A real example is best. If no one does yet, say so and tell us who it's made for.</span>
         </div>
       </fieldset>
 

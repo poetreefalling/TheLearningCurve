@@ -1172,6 +1172,7 @@ main > .ink-band:first-child, main > .hwe-band:first-child { margin-top: 0; }
 .sub-form select { appearance: none; -webkit-appearance: none; cursor: pointer; padding-right: 42px; background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%236a6660' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 18px center / 12px 8px; }
 .sub-form textarea { padding: 14px 20px; resize: vertical; border-radius: 20px; }
 .sub-form input:hover, .sub-form select:hover, .sub-form textarea:hover { border-color: var(--ink-2); }
+.sub-fit { margin: 0; padding: 14px 16px; border-left: 3px solid var(--accent); font: 400 15px/1.55 var(--sans); color: var(--ink-2); }
 .sub-hint { font: 400 13px/1.4 var(--sans); color: var(--muted); }
 .sub-chips { display: flex; flex-wrap: wrap; gap: 10px; }
 .sub-chip { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--rule-strong); border-radius: 999px; font: 600 14px/1 var(--sans); cursor: pointer; }

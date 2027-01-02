@@ -712,6 +712,7 @@ function renderSubmissions() {
         <p class="small">${esc(s.name)}${s.role ? ', ' + esc(s.role) : ''} · <a href="mailto:${esc(s.email)}?subject=${encodeURIComponent('Your Learning Curve submission: ' + s.product)}">${esc(s.email)}</a></p>
         ${s.audience ? `<p class="small muted">Built for: ${esc(s.audience)}</p>` : ''}
         <div class="context">${esc(s.description)}</div>
+        ${s.used_by ? `<p class="small"><strong>Who uses it to teach or train:</strong> ${esc(s.used_by)}</p>` : ''}
         ${s.learning ? `<p class="small"><strong>How it helps people learn:</strong> ${esc(s.learning)}</p>` : ''}
         ${s.access ? `<p class="small"><strong>Reviewer access:</strong> ${esc(s.access)}</p>` : ''}
         ${s.notes ? `<p class="small"><strong>Anything else:</strong> ${esc(s.notes)}</p>` : ''}
