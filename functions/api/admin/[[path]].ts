@@ -131,7 +131,7 @@ const SUB_TABLE = `CREATE TABLE IF NOT EXISTS submissions (
   id TEXT PRIMARY KEY, at INTEGER NOT NULL, status TEXT NOT NULL DEFAULT 'new',
   name TEXT, email TEXT, organisation TEXT, role TEXT, org_type TEXT,
   product TEXT, url TEXT, category TEXT, stage TEXT, audience TEXT,
-  description TEXT, learning TEXT, access TEXT, notes TEXT, editor_note TEXT
+  description TEXT, learning TEXT, access TEXT, notes TEXT, editor_note TEXT, used_by TEXT
 )`;
 
 function subDb(env: Env) {

@@ -9,6 +9,12 @@ Each entry is **stored** in Cloudflare D1, where the **Submissions** tab at /adm
 - Endpoint: `functions/api/submit.ts`
 - Review: the Submissions tab in `public/admin/index.html`, backed by `functions/api/admin/[[path]].ts`
 
+## Who it's for
+
+The form says we only take tools made mainly for building, delivering or assessing learning, and asks
+"Who uses it to teach or train?" (required; stored as `used_by`). The column is added to the existing
+table on the next submission, and older entries simply don't show an answer.
+
 ## Setup in Cloudflare (Pages → thelearningcurve → Settings)
 
 1. **Storage.** Bindings → Add → D1 database. Variable name **`SUBMISSIONS_DB`**. You can pick the

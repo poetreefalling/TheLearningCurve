@@ -27,13 +27,16 @@ const SUBMISSIONS_TABLE = `CREATE TABLE IF NOT EXISTS submissions (
   id TEXT PRIMARY KEY, at INTEGER NOT NULL, status TEXT NOT NULL DEFAULT 'new',
   name TEXT, email TEXT, organisation TEXT, role TEXT, org_type TEXT,
   product TEXT, url TEXT, category TEXT, stage TEXT, audience TEXT,
-  description TEXT, learning TEXT, access TEXT, notes TEXT, editor_note TEXT
+  description TEXT, learning TEXT, access TEXT, notes TEXT, editor_note TEXT, used_by TEXT
 )`;
+// Tables made before the "Who uses it to teach or train?" question (January 2027) don't have this
+// column. Adding it again fails with "duplicate column", which is safe to ignore.
+const ADD_USED_BY = 'ALTER TABLE submissions ADD COLUMN used_by TEXT';
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 const LIMITS: Record<string, number> = {
   name: 120, email: 254, organisation: 160, role: 120, orgType: 60, product: 160, url: 300,
-  category: 60, stage: 60, description: 2400, learning: 1600, access: 60, notes: 1600,
+  category: 60, stage: 60, description: 2400, learning: 1600, access: 60, notes: 1600, usedBy: 1000,
 };
 
 export const onRequestPost = async ({ request, env }: { request: Request; env: Env }): Promise<Response> => {
@@ -68,6 +71,7 @@ export const onRequestPost = async ({ request, env }: { request: Request; env: E
   if (d.url && !/^https?:\/\//i.test(d.url)) d.url = `https://${d.url}`;
   if (!/^https?:\/\/[^\s.]+\.[^\s]{2,}$/i.test(d.url)) return reply(isJson, 400, 'Please check the platform\'s website address, for example yourplatform.com');
   if (!d.category) return reply(isJson, 400, 'Please choose a category.');
+  if (!d.usedBy) return reply(isJson, 400, 'Please tell us who uses it to teach or train. If no one does yet, say so.');
   if (raw.consent !== 'yes' && raw.consent !== 'on' && raw.consent !== true) return reply(isJson, 400, 'Please tick the box to confirm you understand how reviews work.');
 
   const id = crypto.randomUUID();
@@ -79,10 +83,11 @@ export const onRequestPost = async ({ request, env }: { request: Request; env: E
   if (db) {
     try {
       await db.prepare(SUBMISSIONS_TABLE).run();
+      await db.prepare(ADD_USED_BY).run().catch(() => {});
       await db.prepare(
-        `INSERT INTO submissions (id, at, status, name, email, organisation, role, org_type, product, url, category, stage, audience, description, learning, access, notes)
-         VALUES (?, ?, 'new', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-      ).bind(id, at, d.name, d.email, d.organisation, d.role, d.orgType, d.product, d.url, d.category, d.stage, audience, d.description, d.learning, d.access, d.notes).run();
+        `INSERT INTO submissions (id, at, status, name, email, organisation, role, org_type, product, url, category, stage, audience, description, learning, access, notes, used_by)
+         VALUES (?, ?, 'new', ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      ).bind(id, at, d.name, d.email, d.organisation, d.role, d.orgType, d.product, d.url, d.category, d.stage, audience, d.description, d.learning, d.access, d.notes, d.usedBy).run();
       stored = true;
     } catch (e) {
       console.log('Submission store failed', e instanceof Error ? e.message : e);
@@ -101,6 +106,7 @@ export const onRequestPost = async ({ request, env }: { request: Request; env: E
       `New platform submission: ${d.product}`, '',
       ...rows.filter(([, v]) => v).map(([k, v]) => `${k}: ${v}`), '',
       'What it does:', d.description, '',
+      'Who uses it to teach or train:', d.usedBy, '',
       ...(d.learning ? ['How it helps people learn:', d.learning, ''] : []),
       ...(d.notes ? ['Anything else:', d.notes, ''] : []),
       stored ? 'Review it in the Submissions tab: https://thelearningcurve.net/admin/#submissions' : 'Not stored: the D1 binding is missing (docs/submissions.md).',
